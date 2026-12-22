@@ -1,35 +1,126 @@
-﻿id;name;short;type;scope;region;athletes;team_format;season
-1;Igrzyska Olimpijskie;IO;OLYMPIC_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER
-2;Zimowe Igrzyska Olimpijskie;ZIO;OLYMPIC_GAMES;WORLD;;SENIOR;NATIONAL;WINTER
-3;Igrzyska Paraolimpijskie;IPOl;OLYMPIC_GAMES;WORLD;;PARA;NATIONAL;SUMMER
-4;Zimowe Igrzyska Paraolimpijskie;IPOz;OLYMPIC_GAMES;WORLD;;PARA;NATIONAL;WINTER
-5;Igrzyska Europejskie;IE;OLYMPIC_GAMES;CONTINENTAL;EUROPE;SENIOR;NATIONAL;SUMMER
-6;World Games;WG;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER
-7;Igrzyska Alternatywne;IA;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER
-8;Igrzyska Dobrej Woli;IDW;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;
-9;Igrzyska Małych Państw Europy;IMP;OTHER_GAMES;SMALL_STATES;EUROPE;SENIOR;NATIONAL;SUMMER
-10;Mistrzostwa Świata;MŚ;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;
-11;Halowe Mistrzostwa Świata;HMŚ;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR
-12;Mistrzostwa Europy;ME;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-13;Halowe Mistrzostwa Europy;EIH/HME;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR
-14;Mistrzostwa Małych Państw Europy w LA;MMP;CHAMPIONSHIP;SMALL_STATES;EUROPE;SENIOR;NATIONAL;SUMMER
-15;Puchar Świata w hokeju;CC/PŚ;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-16;Puchar 3/4 Narodów w hokeju;3/4 NC;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-17;Puchar Świata / Kontynentalny;PŚ/PK;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-18;World Relays;WR;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-19;Ultimate Championship;UCh;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-20;Mundialito;Mundialito'80;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-21;Puchar Konfederacji;PK;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-22;WXV;WXV;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-23;Nations Championship;NCh;HIGHER_TOUR;WORLD;;SENIOR;NATIONAL;
-24;Liga Narodów Europy;LNE;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-25;Mistrzostwa LIHG;M.LIHG;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-26;Puchar Izwiestii;P.Izw;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-27;Euro Hockey Tour;EHT;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-28;Puchar Europy / Drużynowe ME;PE/DME;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-29;Puchar 6 Narodów;P6N;HIGHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;
-30;Puchar Europy Środkowej;pe_śr;LOWER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;
-31;Mistrzostwa Brytyjskie;m.b;LOWER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;
-32;Mistrzostwa Nordyckie;m.no;LOWER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;
-33;Puchar Bałtycki;p.bł;LOWER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;
-34;Puchar Bałkański;p.bk;LOWER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;
+﻿id;name;short;type;scope;region;athletes;team_format;season;discipline_id;gender
+1;Igrzyska Olimpijskie;IO;OLYMPIC_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER;;
+2;Zimowe Igrzyska Olimpijskie;ZIO;OLYMPIC_GAMES;WORLD;;SENIOR;NATIONAL;WINTER;;
+3;Igrzyska Paraolimpijskie;IPOl;OLYMPIC_GAMES;WORLD;;PARA;NATIONAL;SUMMER;;
+4;Zimowe Igrzyska Paraolimpijskie;IPOz;OLYMPIC_GAMES;WORLD;;PARA;NATIONAL;WINTER;;
+5;Igrzyska Europejskie;IE;OLYMPIC_GAMES;CONTINENTAL;EUROPE;SENIOR;NATIONAL;SUMMER;;
+6;World Games;WG;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER;;
+7;Igrzyska Alternatywne;IA;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;SUMMER;;
+8;Igrzyska Dobrej Woli;IDW;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;;;
+9;Igrzyska Małych Państw Europy;IMP;OLYMPIC_GAMES;SMALL_STATES;EUROPE;SENIOR;NATIONAL;SUMMER;;
+10;Mistrzostwa Świata w hokeju na lodzie mężczyzn;MŚ hokej na lodzie M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;77;M
+11;Mistrzostwa Świata w hokeju na lodzie kobiet;MŚ hokej na lodzie K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;77;W
+12;Mistrzostwa Świata IIHF w hokeju inline;MŚ hokej na lodzie inline M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;77;M
+13;Mistrzostwa Świata w bandy mężczyzn;MŚ bandy M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;73;M
+14;Mistrzostwa Świata w bandy kobiet;MŚ bandy K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;73;W
+15;Mistrzostwa Świata w curlingu bawarskim;MŚ curling bawarski;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;76;
+16;Mistrzostwa Świata w curlingu mężczyzn;MŚ curling M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;75;M
+17;Mistrzostwa Świata w curlingu kobiet;MŚ curling K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;75;W
+18;Mistrzostwa Świata w curlingu mikstów;MŚ curling mikst X;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;75;X
+19;Mistrzostwa Świata w curlingu par mieszanych;MŚ curling pary X;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;75;X
+20;Mistrzostwa Świata w curlingu na wózkach;MŚ curling na wózkach X;CHAMPIONSHIP;WORLD;;PARA;NATIONAL;;75;X
+21;Mistrzostwa Świata w biathlonie;MŚ biathlon;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;70;
+22;Letnie Mistrzostwa Świata w biathlonie;LMŚ biathlon;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;70;
+23;Mistrzostwa Świata w piłce nożnej mężczyzn;MŚ piłka nożna M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;43;M
+24;Mistrzostwa Świata w piłce nożnej kobiet;MŚ piłka nożna K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;43;W
+25;Mistrzostwa Świata w piłce nożnej kobiet FIEFF;MŚ piłka nożna FIEFF K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;44;W
+26;Mistrzostwa Świata w rugby union mężczyzn;MŚ rugby union M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;54;M
+27;Mistrzostwa Świata w rugby union kobiet;MŚ rugby union K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;54;W
+28;Mistrzostwa Świata w rugby 7;MŚ rugby union 7;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;54;
+29;Mistrzostwa Świata w rugby league mężczyzn;MŚ rugby league M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;53;M
+30;Mistrzostwa Świata w rugby league kobiet;MŚ rugby league K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;53;W
+31;Mistrzostwa Świata w rugby league na wózkach;MŚ rugby league na wózkach X;CHAMPIONSHIP;WORLD;;PARA;NATIONAL;INDOOR;53;X
+32;Mistrzostwa Świata w rugby league 9;MŚ rugby league 9;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;53;
+33;Mistrzostwa Świata w piłce ręcznej na boisku mężczyzn;MŚ piłka ręczna 11 M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;46;M
+34;Mistrzostwa Świata w piłce ręcznej na boisku kobiet;MŚ piłka ręczna 11 K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;46;W
+35;Mistrzostwa Świata w piłce ręcznej mężczyzn;MŚ piłka ręczna M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;46;M
+36;Mistrzostwa Świata w piłce ręcznej kobiet;MŚ piłka ręczna K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;46;W
+37;Mistrzostwa Świata w piłce ręcznej plażowej;MŚ piłka ręczna plażowa;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;BEACH;46;
+38;Mistrzostwa Świata w piłce ręcznej na wózkach;MŚ piłka ręczna na wózkach X;CHAMPIONSHIP;WORLD;;PARA;NATIONAL;INDOOR;46;X
+39;Mistrzostwa Świata w piłce ręcznej na wózkach 6-osobowej;MŚ piłka ręczna na wózkach 6-osobowa X;CHAMPIONSHIP;WORLD;;PARA;NATIONAL;INDOOR;46;X
+40;Mistrzostwa Świata w futsalu mężczyzn;MŚ piłka nożna futsal M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;43;M
+41;Mistrzostwa Świata w futsalu kobiet;MŚ piłka nożna futsal K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;43;W
+42;Mistrzostwa Świata BSWW w piłce nożnej plażowej;MŚ BSWW piłka nożna plażowa M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;BEACH;44;M
+43;Mistrzostwa Świata w piłce nożnej plażowej;MŚ piłka nożna plażowa M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;BEACH;43;M
+44;Mistrzostwa Świata FIFUSA w futsalu mężczyzn;MŚ FIFUSA piłka nożna futsal M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;44;M
+45;Mistrzostwa Świata FIFUSA w futsalu kobiet;MŚ FIFUSA piłka nożna futsal K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;44;W
+46;Mistrzostwa Świata AMF w futsalu mężczyzn;MŚ AMF piłka nożna futsal M;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;44;M
+47;Mistrzostwa Świata AMF w futsalu kobiet;MŚ AMF piłka nożna futsal K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;44;W
+48;Mistrzostwa Świata w lekkoatletyce;MŚ LA;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;37;
+49;Halowe Mistrzostwa Świata;HMŚ LA;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;INDOOR;37;
+50;Mistrzostwa Europy w hokeju na lodzie mężczyzn;ME hokej na lodzie M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;77;M
+51;Mistrzostwa Europy w hokeju na lodzie kobiet;ME hokej na lodzie K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;77;W
+52;Mistrzostwa Europy w piłce nożnej mężczyzn;ME piłka nożna M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;43;M
+53;Mistrzostwa Europy w piłce nożnej kobiet;ME piłka nożna K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;43;W
+54;Mistrzostwa Europy w piłce nożnej UIAFA;ME piłka nożna UIAFA M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;44;M
+55;Mistrzostwa Europy w rugby union mężczyzn;ME rugby union M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;M
+56;Mistrzostwa Europy w rugby union kobiet;ME rugby union K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;W
+57;Mistrzostwa Europy w rugby 7 mężczyzn;ME rugby union 7 M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;M
+58;Mistrzostwa Europy w rugby 7 kobiet;ME rugby union 7 K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;W
+59;Mistrzostwa Europy w rugby league mężczyzn;ME rugby league M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;53;M
+60;Mistrzostwa Europy w rugby league kobiet;ME rugby league K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;53;W
+61;Mistrzostwa Europy w rugby league na wózkach;ME rugby league na wózkach X;CHAMPIONSHIP;CONTINENTAL;EUROPE;PARA;NATIONAL;INDOOR;53;X
+62;Mistrzostwa Europy w piłce ręcznej mężczyzn;ME piłka ręczna M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;46;M
+63;Mistrzostwa Europy w piłce ręcznej kobiet;ME piłka ręczna K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;46;W
+64;Mistrzostwa Europy w piłce ręcznej plażowej;ME piłka ręczna plażowa;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;BEACH;46;
+65;Mistrzostwa Europy w piłce ręcznej na wózkach;ME piłka ręczna na wózkach X;CHAMPIONSHIP;CONTINENTAL;EUROPE;PARA;NATIONAL;INDOOR;46;X
+66;Mistrzostwa Europy w futsalu mężczyzn;ME piłka nożna futsal M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;43;M
+67;Mistrzostwa Europy w futsalu kobiet;ME piłka nożna futsal K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;43;W
+68;Mistrzostwa Europy w piłce nożnej plażowej mężczyzn;ME piłka nożna plażowa M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;BEACH;44;M
+69;Mistrzostwa Europy w piłce nożnej plażowej kobiet;ME piłka nożna plażowa K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;BEACH;44;W
+70;Mistrzostwa Europy UEFS w futsalu mężczyzn;ME UEFS piłka nożna futsal M;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;44;M
+71;Mistrzostwa Europy UEFS w futsalu kobiet;ME UEFS piłka nożna futsal K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;44;W
+72;Mistrzostwa Europy AFEFS w futsalu kobiet;ME AFEFS piłka nożna futsal K;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;44;W
+73;Mistrzostwa Europy w curlingu bawarskim;ME curling bawarski;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;76;
+74;Mistrzostwa Europy w curlingu;ME curling;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;75;
+75;Mistrzostwa Europy w curlingu mikstów;ME curling mikst X;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;75;X
+76;Mistrzostwa Europy w biathlonie;ME biathlon;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;70;
+77;Mistrzostwa Europy w lekkoatletyce;ME LA;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;37;
+78;Halowe Mistrzostwa Europy;EIH/HME LA;CHAMPIONSHIP;CONTINENTAL;EUROPE;SENIOR;NATIONAL;INDOOR;37;
+79;Mistrzostwa Małych Państw Europy w LA;MMP LA;CHAMPIONSHIP;SMALL_STATES;EUROPE;SENIOR;NATIONAL;SUMMER;37;
+80;Canada Cup / Puchar Świata w hokeju;CC/PŚ hokej na lodzie M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;77;M
+81;Puchar 3/4 Narodów w hokeju kobiet;P3/4N hokej na lodzie K;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;77;W
+82;Puchar Świata / Puchar Kontynentalny w lekkoatletyce;PŚ/PK LA;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;37;
+83;World Relays;WR LA;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;37;
+84;Ultimate Championship;UCh LA;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;37;
+85;Mundialito;Mundialito'80 piłka nożna M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;43;M
+86;Puchar Konfederacji;P.Konf piłka nożna M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;43;M
+87;Światowy turniej kobiet (WXV);WXV rugby union K;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;54;W
+88;Nations Championship;NCh rugby union M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;54;M
+89;Supercup;Supercup piłka ręczna M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;INDOOR;46;M
+90;Puchar Świata;PŚ piłka ręczna M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;INDOOR;46;M
+91;Mundialito kobiet;Mundialito piłka nożna K;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;43;W
+92;Seria Światowa (SVNS);SVNS rugby union 7;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;54;
+93;Hong Kong Sevens;HK Sevens rugby union 7 M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;54;M
+94;Finalissima w futsalu;Finalissima piłka nożna futsal M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;INDOOR;43;M
+95;Grand Prix de Futsal;GP piłka nożna futsal M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;INDOOR;43;M
+96;Puchar Konfederacji w futsalu;F.Konf piłka nożna futsal M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;INDOOR;43;M
+97;Puchar Interkontynentalny w piłce nożnej plażowej;P.Interk piłka nożna plażowa M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;BEACH;44;M
+98;Breaking the Ice Tour;BtIT hokej na lodzie 3x3 M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;77;M
+99;Turniej Rossija / Puchar Rządu Rosji;Rossija/PRR bandy M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;73;M
+100;Puchar Świata w curlingu;PŚ curling;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;75;
+101;Puchar Świata w biathlonie;PŚ biathlon;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;70;
+102;Puchar 3/4 Narodów w rugby league;P3/4N rugby league M;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;53;M
+103;Liga Narodów Europy w piłce nożnej mężczyzn;LNE piłka nożna M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;43;M
+104;Liga Narodów Europy w piłce nożnej kobiet;LNE piłka nożna K;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;43;W
+105;Europejski Turniej Narodów;ETN piłka ręczna na wózkach 6/7-osobowa X;OTHER_TOUR;CONTINENTAL;EUROPE;PARA;NATIONAL;INDOOR;46;X
+106;Euro Hand 4 All;EH4A piłka ręczna na wózkach X;OTHER_TOUR;CONTINENTAL;EUROPE;PARA;NATIONAL;INDOOR;46;X
+107;Euro Beach Soccer League;EBSL piłka nożna plażowa M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;BEACH;44;M
+108;Euro Beach Soccer League kobiet;EBSL piłka nożna plażowa K;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;BEACH;44;W
+109;Mistrzostwa LIHG;M.LIHG hokej na lodzie M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;77;M
+110;Puchar Izwiestii;P.Izw hokej na lodzie M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;77;M
+111;Euro Hockey Tour;EHT hokej na lodzie M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;77;M
+112;Puchar Europy / Drużynowe ME w lekkoatletyce;PE/DME LA;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;37;
+113;Puchar Europy / Puchar IBU w biathlonie;PE/P.IBU biathlon;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;70;
+114;Puchar 6 Narodów w rugby union mężczyzn;P6N rugby union M;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;M
+115;Puchar 6 Narodów w rugby union kobiet;P6N rugby union K;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;54;W
+116;Puchar Europy Środkowej;p.e.śr piłka nożna M;OTHER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;;43;M
+117;Mistrzostwa Brytyjskie;m.br piłka nożna M;OTHER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;;43;M
+118;Mistrzostwa Nordyckie;m.no piłka nożna M;OTHER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;;43;M
+119;Puchar Bałtycki;p.bł piłka nożna M;OTHER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;;43;M
+120;Puchar Bałkański;p.bk piłka nożna M;OTHER_TOUR;REGIONAL;EUROPE;SENIOR;NATIONAL;;43;M
+121;Mistrzostwa Świata FIS w patrolu wojskowym;MŚ FIS patrol wojskowy;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;80;
+122;World Beach Games;WBG;OTHER_GAMES;WORLD;;SENIOR;NATIONAL;BEACH;;
+123;Coppa Europa;Coppa Europa piłka nożna K;OTHER_TOUR;CONTINENTAL;EUROPE;SENIOR;NATIONAL;;44;W
+124;Mistrzostwa Świata w ringette kobiet;MŚ ringette K;CHAMPIONSHIP;WORLD;;SENIOR;NATIONAL;;81;W
+125;Summit Series w ringette;Summit ringette K;OTHER_TOUR;WORLD;;SENIOR;NATIONAL;;81;W

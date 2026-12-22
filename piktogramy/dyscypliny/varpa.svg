@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Varpa (gra gotlandzka) – rzut płaskim kamieniem jak najbliżej palika</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M4 56 L60 56" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M50 56 L50 40" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 44 Q24 18 40 30" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2.5" opacity="0.8"/>
+  <ellipse cx="42" cy="33" rx="7" ry="3" fill="#ffffff" transform="rotate(25 42 33)"/>
+  <rect x="39.8" y="5" width="20.2" height="13" rx="3.5" fill="#f2a23a"/>
+  <text x="49.9" y="14.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.00" font-weight="bold" fill="#000000">FGI</text>
+</svg>

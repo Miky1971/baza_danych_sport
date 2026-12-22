@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Strzelanie z armaty (IO 1900 Paryż: 17 konkurencji, tylko Francuzi. Brak wyników dla pozostałych 16 konkurencji)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M4 58 L60 58" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M10.8 41.52 L38.8 21.52 L45.2 30.48 L17.2 50.48 Z" fill="#ffffff"/>
+  <circle cx="14" cy="46" r="5.5" fill="#ffffff"/>
+  <circle cx="22" cy="48" r="9" fill="#2196f3" stroke="#ffffff" stroke-width="2.6"/>
+  <g stroke="#ffffff" stroke-width="1.4"><line x1="22" y1="48" x2="31.0" y2="48.0"/><line x1="22" y1="48" x2="26.5" y2="55.8"/><line x1="22" y1="48" x2="17.5" y2="55.8"/><line x1="22" y1="48" x2="13.0" y2="48.0"/><line x1="22" y1="48" x2="17.5" y2="40.2"/><line x1="22" y1="48" x2="26.5" y2="40.2"/></g>
+  <path d="M47 22.4 L51.5 19.2" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 2" opacity="0.8"/>
+  <circle cx="55" cy="16.8" r="3.5" fill="#ffffff"/>
+</svg>

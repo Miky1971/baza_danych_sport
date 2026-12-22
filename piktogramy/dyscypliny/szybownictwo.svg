@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Szybownictwo – pokaz na IO 1936 (Berlin)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <g transform="rotate(45 32 32)">
+  <path d="M29 12 Q32 4 35 12 L33.6 54 L30.4 54 Z" fill="#ffffff"/>
+  <path d="M3 28.5 L32 24 L61 28.5 L61 30.5 L32 31.5 L3 30.5 Z" fill="#ffffff"/>
+  <path d="M24 52 L32 51 L40 52 L40 54.5 L32 54 L24 54.5 Z" fill="#ffffff"/>
+  </g>
+</svg>

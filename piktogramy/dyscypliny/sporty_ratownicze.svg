@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Sporty ratownicze – pokaz na IO 1900 (Paryż, 12 konkurencji, wyniki nieznane)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <circle cx="32" cy="33" r="14" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <rect x="39.5" y="38.3" width="4.8" height="9.2" fill="#2196f3" transform="rotate(135 41.9 42.9)"/>
+  <rect x="19.7" y="38.3" width="4.8" height="9.2" fill="#2196f3" transform="rotate(225 22.1 42.9)"/>
+  <rect x="19.7" y="18.5" width="4.8" height="9.2" fill="#2196f3" transform="rotate(315 22.1 23.1)"/>
+  <rect x="39.5" y="18.5" width="4.8" height="9.2" fill="#2196f3" transform="rotate(405 41.9 23.1)"/>
+  <rect x="14" y="45" width="36" height="8" fill="#2196f3"/>
+  <path d="M2 45 q3 -2.5 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2 52 q3 -2.5 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</svg>

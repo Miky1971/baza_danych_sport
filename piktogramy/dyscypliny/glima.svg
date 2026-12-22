@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Glíma – zapasy islandzkie (chwyt za pasy), pokaz na IO 1908 (Londyn) i 1912 (Sztokholm)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <g transform="translate(0 6)">
+  <circle cx="26" cy="20" r="3.8" fill="#ffffff"/>
+  <circle cx="38" cy="20" r="3.8" fill="#ffffff"/>
+  <path d="M24 24 L18 38 M18 38 L10 52 M18 38 L23 52" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 24 L46 38 M46 38 L54 52 M46 38 L41 52" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.5 35 L22.5 38.4" fill="none" stroke="#f2a23a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49.5 35 L41.5 38.4" fill="none" stroke="#f2a23a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 28 L33 31 L42 37" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 28 L31 31 L22 37" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

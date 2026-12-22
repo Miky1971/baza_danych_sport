@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Narciarstwo na orientację (ski-O) – bieg narciarski z mapą przez punkty kontrolne</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M8 12 L8 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 12 L8 17" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="8" cy="43" rx="3.6" ry="1.4" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M17 12 L17 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 12 L17 17" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="17" cy="43" rx="3.6" ry="1.4" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M44 14 L44 45" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 14 L44 14 L44 28 L30 28 Z" fill="#ffffff"/>
+  <path d="M44 14 L44 28 L30 28 Z" fill="#f2a23a"/>
+  <path d="M6 55 L52 55 Q57 55 58 51" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 51 L50 51 Q55 51 56 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+</svg>

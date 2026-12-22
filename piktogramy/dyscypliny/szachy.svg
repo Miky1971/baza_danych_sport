@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Szachy – pokaz na IO 2000 (Sydney, Anand – Szirow), nieoficjalne olimpiady szachowe przy IO 1924 (Paryż) i 1936 (Monachium), 2. olimpiada FIDE w Hadze w czasie IO 1928</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <rect x="22" y="52" width="20" height="4.5" rx="1.5" fill="#ffffff"/>
+  <rect x="24" y="48.5" width="16" height="4" rx="1.5" fill="#ffffff"/>
+  <path d="M26 49 Q29.4 37 29 26 L35 26 Q34.6 37 38 49 Z" fill="#ffffff"/>
+  <rect x="25.5" y="22.5" width="13" height="3.5" rx="1.5" fill="#ffffff"/>
+  <path d="M26.5 23 L24.5 14.5 Q32 12 39.5 14.5 L37.5 23 Z" fill="#ffffff"/>
+  <path d="M32 3.5 L32 12.5 M28.5 7 L35.5 7" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

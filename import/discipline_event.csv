@@ -1,296 +1,368 @@
 ﻿id;discipline_id;name;category;season;para;tags;olympic_debut;note
 1;1;halowa;TEAM;INDOOR;false;{};;Klasyfikacja medalowa – halowa (HMŚ i HME LA)
-2;1;letnia;TEAM;SUMMER;false;"{""io"",""ie"",""wg"",""ia"",""idw""}";1896;Klasyfikacja medalowa – letnia (IO, IE, WG, igrzyska alternatywne, MŚ i ME LA)
-3;1;sztafety;RELAY;SUMMER;false;{};;Klasyfikacja medalowa – sztafety (medale tylko w sztafetach danej imprezy, wszystkie dyscypliny)
-4;1;plażowa;TEAM;BEACH;false;{};;Klasyfikacja medalowa – plażowa (igrzyska plażowe, np. ANOC World Beach Games – na przyszłość)
-5;1;zimowa;TEAM;WINTER;false;"{""io"",""idw""}";1924;Klasyfikacja medalowa – zimowa (ZIO, zimowe IDW)
-6;1;letnia para;TEAM;SUMMER;true;{};;Klasyfikacja medalowa – letnia para (letnie igrzyska paraolimpijskie – na przyszłość)
-7;1;zimowa para;TEAM;WINTER;true;{};;Klasyfikacja medalowa – zimowa para (zimowe igrzyska paraolimpijskie – na przyszłość)
-8;2;Baseball5;GAME;SUMMER;false;{};;Baseball5 – drużyny 5-osobowe, bez kija (piłkę odbija się ręką), IOM 2026
-9;2;Baseball;GAME;SUMMER;false;"{""io"",""wg"",""ia"",""idw""}";1984;Baseball – drużyny 9-osobowe, rzut nad ramieniem
-10;2;Softball;GAME;SUMMER;false;"{""io"",""wg""}";1996;Softball – drużyny 9-osobowe, rzut od dołu
-11;2;slowpitch;GAME;SUMMER;false;{};;Softball slowpitch – drużyny 10-osobowe, wolny rzut wysokim łukiem, często mieszany
-12;3;Pesäpallo;GAME;SUMMER;false;"{""ioe""}";;Pesäpallo (fiński baseball) – drużyny 9-osobowe
-13;4;halowy;GAME;INDOOR;false;{};;Faustball halowy (indoor fistball) – drużyny 5-osobowe, w hali
-14;4;Faustball;GAME;SUMMER;false;"{""wg""}";;Faustball (fistball) – drużyny 5-osobowe, odbijanie piłki pięścią nad taśmą
-15;5;klasyfikacja konstruktorów;TEAM;SUMMER;false;{};;Formuła 1 – klasyfikacja drużynowa (konstruktorów)
-16;5;klasyfikacja kierowców;INDIVIDUAL;SUMMER;false;{};;Formuła 1 – klasyfikacja indywidualna (kierowców)
-17;6;flagowy;GAME;SUMMER;false;"{""io"",""wg""}";2028;Futbol flagowy (flag football) – drużyny 5-osobowe, bezkontaktowy
-18;6;Futbol amerykański;GAME;SUMMER;false;"{""wg"",""ioe""}";;Futbol amerykański (American football) – drużyny 11-osobowe
-19;7;Futbol australijski;GAME;SUMMER;false;"{""ioe""}";;Futbol australijski (Australian rules football) – drużyny 18-osobowe
-20;8;International Rules;GAME;SUMMER;false;{};;International Rules (compromise rules) – drużyny 15-osobowe (Irlandia – Australia), okrągła piłka, przepisy GAA i AFL
-21;9;Futbol gaelicki;GAME;SUMMER;false;{};;Futbol gaelicki (Gaelic football) – drużyny 15-osobowe, bramka w kształcie H
-22;9;Hurling;GAME;SUMMER;false;{};;Hurling – drużyny 15-osobowe, kij (hurley) i mała piłka (sliotar), bramka w kształcie H
-23;9;rounders;GAME;SUMMER;false;{};;Rounders (GAA) – gra drużynowa kijem i piłką
-24;9;piłka ręczna debel;IND_CREW;SUMMER;false;{};;Gaelicka piłka ręczna – debel (GAA)
-25;9;piłka ręczna singiel;INDIVIDUAL;SUMMER;false;{};;Gaelicka piłka ręczna – singiel (GAA)
-26;10;camogie;GAME;SUMMER;false;{};;Camogie – hurling kobiet, drużyny 15-osobowe
-27;11;Skater hockey;GAME;SUMMER;false;{};;Skater hockey (inline skater hockey) – drużyny 5-osobowe, na rolkach, twarda plastikowa piłka
-28;12;hokej na rolkach (inline);GAME;SUMMER;false;"{""wg""}";;Hokej na rolkach (inline hockey) – drużyny 5-osobowe, krążek
-29;12;hokej na wrotkach (rink);GAME;SUMMER;false;"{""io"",""wg""}";1992;Hokej na wrotkach (roller hockey / rink hockey) – drużyny 5-osobowe, piłka
-30;12;roller derby;GAME;SUMMER;false;{};;Roller derby – drużyny 5-osobowe na wrotkach, owalny tor, punkty zdobywa jammer wyprzedzając rywali
-31;12;wrotkarstwo szybkie sztafeta;RELAY;SUMMER;false;{};;Wrotkarstwo szybkie – sztafeta (World Skate), MŚ
-32;13;halowy (6);GAME;INDOOR;false;"{""wg""}";;Hokej na trawie halowy (indoor hockey) – drużyny 6-osobowe, w hali z bandami
-33;13;5 (hockey5s);GAME;SUMMER;false;{};;Hokej na trawie 5 (hockey5s) – drużyny 5-osobowe
-34;13;Hokej na trawie;GAME;SUMMER;false;"{""io"",""wg"",""ia""}";1908;Hokej na trawie – drużyny 11-osobowe
-35;14;Unihokej;GAME;SUMMER;false;"{""wg""}";;Unihokej (floorball) – drużyny 6-osobowe
-36;15;Kaatsen;GAME;SUMMER;false;"{""ioe""}";;Kaatsen (fryzyjska gra w piłkę ręką, Frisian handball) – drużyny 3-osobowe, piłkę odbija się dłonią w rękawicy
-37;16;okrężne;GAME;SUMMER;false;"{""ioe""}";;Kabaddi okrężne (circle style, pendżabskie) – drużyny 8-osobowe, okrągłe boisko o promieniu 22 m
-38;17;Kabaddi;GAME;SUMMER;false;{};;Kabaddi – drużyny 7-osobowe
-39;17;plażowe;GAME;BEACH;false;{};;Kabaddi plażowe – drużyny 4-osobowe, na piasku
-40;18;kajak-polo;GAME;SUMMER;false;"{""wg""}";;Kajak-polo (canoe polo) – drużyny 5-osobowe
-41;19;Piłka rowerowa;GAME;SUMMER;false;"{""wg""}";;Piłka rowerowa (cycle-ball, Radball) – drużyny 2-osobowe
-42;19;Szosa drużynowa jazda na czas 100 km;TEAM;SUMMER;false;"{""io"",""ia"",""fav""}";1960;Kolarstwo szosowe – drużynowa jazda na czas (4 zawodników), IO 1960–1992: 100 km
-43;19;Tor wyścig drużynowy na dochodzenie;TEAM;SUMMER;false;"{""io"",""ie"",""ia"",""idw""}";1908;Kolarstwo torowe – wyścig drużynowy na dochodzenie (team pursuit, 4 zawodników)
-44;19;Szosa sztafeta na czas 3+3;RELAY;SUMMER;false;"{""fav""}";;Kolarstwo szosowe – sztafeta na czas (2 grupy po 3 zawodników kolejno)
-45;19;Tor sprint drużynowy;RELAY;SUMMER;false;"{""io"",""ie""}";2000;Kolarstwo torowe – sprint drużynowy (3 zawodników, każdy prowadzi 1 okrążenie)
-46;19;Tor madison;RELAY_CREW;SUMMER;false;"{""io"",""ie""}";2000;Kolarstwo torowe – madison (pary, zawodnicy zmieniają się na trasie)
-47;20;Korfball;GAME;SUMMER;false;"{""wg"",""ioe""}";;Korfball – drużyny 8-osobowe (4 kobiety + 4 mężczyzn)
-48;20;plażowy (4 na 4);GAME;BEACH;false;"{""wg""}";;Korfball plażowy (beach korfball) – drużyny 4-osobowe (2 kobiety + 2 mężczyzn), WG 2025
-49;21;Fast5;GAME;SUMMER;false;{};;Netball Fast5 – drużyny 5-osobowe, skrócony netball
-50;21;Netball;GAME;SUMMER;false;"{""wg""}";;Netball – drużyny 7-osobowe, kosz bez tablicy
-51;22;3x3;GAME;SUMMER;false;"{""io"",""ie"",""fav""}";2020;Koszykówka 3x3 – drużyny 3-osobowe, jeden kosz
-52;22;Koszykówka;GAME;SUMMER;false;"{""io"",""ia"",""idw""}";1936;Koszykówka – drużyny 5-osobowe
-53;23;Krykiet;GAME;SUMMER;false;"{""io""}";1900;Krykiet (cricket) – drużyny 11-osobowe
-54;23;ODI;GAME;SUMMER;false;{};;Krykiet ODI (One Day International) – drużyny 11-osobowe, mecz po 50 overów na drużynę
-55;23;T20;GAME;SUMMER;false;"{""io""}";2028;Krykiet T20 (Twenty20) – drużyny 11-osobowe, mecz po 20 overów na drużynę, IO 2028
-56;24;halowy (box);GAME;INDOOR;false;{};;Lacrosse halowy (box lacrosse) – drużyny 6-osobowe (5 + bramkarz), w hali z bandami
-57;24;Lacrosse;GAME;SUMMER;false;"{""io"",""wg""}";1904;Lacrosse – drużyny 10-osobowe, kij z siatką
-58;24;sixes;GAME;SUMMER;false;"{""io"",""wg""}";2028;Lacrosse sixes – drużyny 6-osobowe, mniejsze boisko, zegar 30 s na akcję
-59;25;4×1 okr.;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×1 okrążenie (ME 1966–1970)
-60;25;4×2 okr.;RELAY;INDOOR;false;"{""cla"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×2 okrążenia (ME 1966–1975)
-61;25;800+200+200+400 hala;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa szwedzka 800+200+200+400 m (HMŚ 1993 Toronto, poza klasyfikacją medalową)
-62;25;4× zm;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa o zmiennych odcinkach 1+2+3+4 / 2+3+4+5 okrążeń (ME 1966–1970)
-63;25;3×1000;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 3×1000 m (ME 1967–1969)
-64;25;4×4 okr.;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×4 okrążenia (ME 1971–1973)
-65;25;zawody drużynowe;TEAM;SUMMER;false;"{""new"",""ie"",""fav""}";;Lekkoatletyka – zawody drużynowe (klasyfikacja drużynowa całych zawodów): Puchar Świata / Kontynentalny, Puchar Europy / Drużynowe ME, IE 2015, DNA na IE 2019
-66;25;bieg drużynowy;TEAM;SUMMER;false;"{""io"",""old"",""fav""}";1900;Lekkoatletyka – bieg drużynowy (klasyfikacja drużynowa wg miejsc zawodników, IO 1900–1924: 5000 m, 4 mile, 3 mile, 3000 m)
-67;25;przełaj drużynowy;TEAM;SUMMER;false;"{""io""}";1912;Lekkoatletyka – przełaj drużynowy (klasyfikacja drużynowa biegu przełajowego, IO 1912–1924)
-68;25;4×100;RELAY;SUMMER;false;"{""io"",""cla"",""ie"",""ia"",""idw"",""fav""}";1912;Lekkoatletyka – sztafeta 4×100 m
-69;25;4×200;RELAY;SUMMER;false;"{""old"",""new"",""ia"",""fav""}";;Lekkoatletyka – sztafeta 4×200 m
-70;25;100+200+300+400;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta szwedzka 100+200+300+400 m
-71;25;2×2×400;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 2×2×400 m
-72;25;4×400;RELAY;SUMMER;false;"{""io"",""cla"",""ie"",""ia"",""idw"",""fav""}";1912;Lekkoatletyka – sztafeta 4×400 m
-73;25;200+200+400+800;RELAY;SUMMER;false;"{""io"",""old"",""fav""}";1908;Lekkoatletyka – sztafeta 200+200+400+800 m (IO 1908)
-74;25;800+600+400+200;RELAY;SUMMER;false;"{""new"",""ie"",""fav""}";;Lekkoatletyka – sztafeta mieszana 800+600+400+200 m (The Hunt, IE 2019)
-75;25;200+400+800+1600;RELAY;SUMMER;false;"{""old"",""ia"",""fav""}";;Lekkoatletyka – sztafeta mieszana 200+400+800+1600 m (Igrzyska Międzysojusznicze 1919)
-76;25;4×800;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 4×800 m
-77;25;1200+400+800+1600;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta dystansowa 1200+400+800+1600 m (distance medley)
-78;25;4×1500;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 4×1500 m
-79;25;4×100/110 ppł;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta płotkarska 4×100 m ppł (K) / 4×110 m ppł (M)
-80;25;4×2 km;RELAY;SUMMER;false;{};;Lekkoatletyka – sztafeta przełajowa 4×2 km
-81;25;5+10+5+10+5+7,195;RELAY;SUMMER;false;{};;Lekkoatletyka – sztafeta maratońska (ekiden) 5+10+5+10+5+7,195 km
-82;25;12,195+10+10+10;RELAY;SUMMER;false;"{""io""}";2024;Lekkoatletyka – sztafeta maratońska w chodzie 12,195+10+10+10 km
-83;26;cesta;IND_CREW;SUMMER;false;"{""io""}";1900;Pelota baskijska – cesta (wiklinowy kosz: cesta punta, remonte), zwykle pary, IO 1900: jedyny mecz Hiszpania – Francja skreślony (Francja wycofała się), Hiszpania zwycięzcą walkowerem – MKOl liczy jako oficjalne złoto dla Hiszpanii
-84;26;paleta;IND_CREW;SUMMER;false;"{""io""}";1968;Pelota baskijska – paleta (drewniana łopatka, piłka skórzana lub gumowa), zwykle pary
-85;26;ręką;IND_CREW;SUMMER;false;"{""io""}";1968;Pelota baskijska – ręką w parach (pelota a mano)
-86;26;ręką indywidualnie;INDIVIDUAL;SUMMER;false;{};;Pelota baskijska – ręką indywidualnie (mano individual)
-87;27;drużynowo;TEAM;SUMMER;false;"{""io""}";1952;Pięciobój nowoczesny – drużynowo, IO 1952–1992, MŚ
-88;27;sztafeta;RELAY_CREW;SUMMER;false;{};;Pięciobój nowoczesny – sztafeta (dziś 2 zawodników: mężczyźni, kobiety, mix, dawniej 3), MŚ
-89;27;indywidualnie;INDIVIDUAL;SUMMER;false;"{""io""}";1912;Pięciobój nowoczesny – indywidualnie (bieg, pływanie, strzelanie, szermierka, jazda konna), IO od 1912
-90;27;tetrathlon;INDIVIDUAL;SUMMER;false;{};;Tetrathlon – bieg, pływanie, strzelanie, szermierka (UIPM)
-91;27;triathle;INDIVIDUAL;SUMMER;false;{};;Triathle – bieg, pływanie, strzelanie (UIPM), MŚ
-92;27;biathle;INDIVIDUAL;SUMMER;false;{};;Biathle – bieg i pływanie (UIPM), MŚ
-93;27;laser run;INDIVIDUAL;SUMMER;false;{};;Laser run – bieg ze strzelaniem (UIPM), MŚ
-94;27;beach triathle;INDIVIDUAL;BEACH;false;{};;Beach triathle – bieg, pływanie, strzelanie na plaży (UIPM, m.in. Azjatyckie Igrzyska Plażowe)
-95;27;pięciobój zimowy;INDIVIDUAL;WINTER;false;"{""io""}";1948;Pięciobój zimowy – bieg narciarski, zjazd, strzelanie, szermierka, jazda konna, pokaz IO 1948
-96;28;FIEFF;GAME;SUMMER;false;{};;Piłka nożna FIEFF (Fédération Internationale Européenne de Football Féminin) – drużyny 11-osobowe kobiet, związek niezależny od FIFA, MŚ 1970 i 1971
-97;28;UIAFA;GAME;SUMMER;false;{};;Piłka nożna UIAFA (Union Internationale Amateur de Football Association) – drużyny 11-osobowe, związek konkurencyjny wobec FIFA, ME 1911
-98;29;futsal;GAME;INDOOR;false;{};;Futsal FIFA – drużyny 5-osobowe
-99;29;Piłka nożna;GAME;SUMMER;false;"{""io"",""cla"",""ia"",""idw"",""fav""}";1900;Piłka nożna – drużyny 11-osobowe
-100;29;plażowa;GAME;BEACH;false;"{""ie""}";;Piłka nożna plażowa (beach soccer) – drużyny 5-osobowe
-101;30;futsal FIFUSA;GAME;INDOOR;false;{};;Futsal FIFUSA (Federación Internacional de Fútbol de Salón) – drużyny 5-osobowe, MŚ 1982–2000 i od 2022 (FIFUSA reaktywowana)
-102;30;futsal AMF;GAME;INDOOR;false;{};;Futsal AMF (Asociación Mundial de Futsal) – drużyny 5-osobowe, MŚ od 2003
-103;31;Házená;GAME;SUMMER;false;{};;Házená (czeska piłka ręczna) – drużyny 7-osobowe
-104;32;11-osobowa;GAME;SUMMER;false;"{""io"",""old""}";1936;Piłka ręczna 11-osobowa (field handball) – drużyny 11-osobowe, na otwartym boisku
-105;32;Piłka ręczna;GAME;SUMMER;false;"{""io"",""ia"",""idw""}";1972;Piłka ręczna – drużyny 7-osobowe
-106;32;plażowa;GAME;BEACH;false;"{""ie"",""wg""}";;Piłka ręczna plażowa (beach handball) – drużyny 4-osobowe
-107;32;na wózkach;GAME;SUMMER;true;{};;Piłka ręczna na wózkach (wheelchair handball) – drużyny 4-osobowe
-108;33;Piłka wodna;GAME;SUMMER;false;"{""io"",""ie"",""wg"",""ia"",""idw""}";1900;Piłka wodna – drużyny 7-osobowe
-109;33;4×50 yd;RELAY;SUMMER;false;"{""io""}";1904;Pływanie – sztafeta 4×50 jardów stylem dowolnym (1904)
-110;33;4×50 dow;RELAY;SUMMER;false;{};;Pływanie – sztafeta 4×50 m stylem dowolnym
-111;33;4×50 zm;RELAY;SUMMER;false;{};;Pływanie – sztafeta 4×50 m stylem zmiennym
-112;33;4×100 dow;RELAY;SUMMER;false;"{""io"",""ie"",""ia"",""idw""}";1912;Pływanie – sztafeta 4×100 m stylem dowolnym
-113;33;4×100 zm;RELAY;SUMMER;false;"{""io"",""ie"",""ia"",""idw""}";1960;Pływanie – sztafeta 4×100 m stylem zmiennym
-114;33;4×200 dow;RELAY;SUMMER;false;"{""io"",""ie"",""ia"",""idw""}";1908;Pływanie – sztafeta 4×200 m stylem dowolnym
-115;33;4×250 dow;RELAY;SUMMER;false;"{""ia""}";;Pływanie – sztafeta 4×250 m stylem dowolnym (1906)
-116;33;wody otwarte 4×1,5 km;RELAY;SUMMER;false;{};;Pływanie na wodach otwartych – sztafeta 4×1,5 km
-117;33;Piłka wodna plażowa;GAME;BEACH;false;{};;Piłka wodna plażowa (beach water polo) – drużyny 5-osobowe, w morzu
-118;34;na arenie;GAME;SUMMER;false;{};;Polo na arenie (arena polo) – drużyny 3-osobowe, ogrodzony plac ok. 90 × 45 m, większa miękka piłka
-119;34;Polo;GAME;SUMMER;false;"{""io""}";1900;Polo – drużyny 4-osobowe, gra konna
-120;35;Polo rowerowe;GAME;SUMMER;false;"{""ioe""}";;Polo rowerowe (bicycle polo) – polo na rowerach, kij do polo, dziś drużyny 3-osobowe (hardcourt)
-121;36;w hali;TEAM;INDOOR;false;{};;Przeciąganie liny w hali (TWIF)
-122;36;Przeciąganie liny;TEAM;SUMMER;false;"{""io"",""wg"",""ia""}";1900;Przeciąganie liny (tug of war) – drużyny 8-osobowe
-123;37;9;GAME;SUMMER;false;{};;Rugby league 9 (rugby league nines) – drużyny 9-osobowe
-124;37;Rugby league;GAME;SUMMER;false;{};;Rugby league (International Rugby League) – drużyny 13-osobowe
-125;37;na wózkach;GAME;SUMMER;true;{};;Rugby league na wózkach (wheelchair rugby league) – drużyny 5-osobowe, piłka jajowata
-126;38;7;GAME;SUMMER;false;"{""io"",""ie"",""wg""}";2016;Rugby 7 (rugby sevens, World Rugby) – drużyny 7-osobowe
-127;38;Rugby union;GAME;SUMMER;false;"{""io"",""old"",""ia""}";1900;Rugby union (World Rugby) – drużyny 15-osobowe
-128;39;Sepak takraw;GAME;SUMMER;false;{};;Sepak takraw (regu) – drużyny 3-osobowe, siatkonoga z rattanową piłką
-129;39;kwadrant;GAME;SUMMER;false;{};;Sepak takraw kwadrant (quadrant) – drużyny 4-osobowe
-130;39;drużynowo (team regu);GAME;SUMMER;false;{};;Sepak takraw drużynowo (team regu) – mecz trzech różnych trójek (regu), wygrywa drużyna z 2 zwycięstwami
-131;39;debel;GAME_CREW;SUMMER;false;{};;Sepak takraw debel (doubles) – drużyny 2-osobowe
-132;40;Siatkówka;GAME;SUMMER;false;"{""io"",""ie"",""ia"",""idw""}";1964;Siatkówka – drużyny 6-osobowe
-133;40;plażowa 4x4;GAME;BEACH;false;{};;Siatkówka plażowa 4x4 – drużyny 4-osobowe
-134;40;plażowa;GAME_CREW;BEACH;false;"{""io"",""ie"",""wg"",""ia"",""idw""}";1996;Siatkówka plażowa – pary (drużyny 2-osobowe)
-135;40;na śniegu;GAME;WINTER;false;{};;Siatkówka na śniegu (snow volleyball) – drużyny 3-osobowe
-136;41;Motoball;GAME;SUMMER;false;"{""ia"",""idw""}";;Motoball – drużyny 5-osobowe, piłka nożna na motocyklach
-137;41;Żużel drużynowo;TEAM;SUMMER;false;"{""fav""}";;Żużel – drużynowo (po 1 zawodniku z drużyny w biegu)
-138;41;Żużel mecz;TEAM;SUMMER;false;{};;Żużel – mecz (drużyna na drużynę, po 2 zawodników z drużyny w biegu)
-139;41;Żużel pary;TEAM_CREW;SUMMER;false;"{""fav""}";;Żużel – w parach (po 2 zawodników z drużyny w biegu)
-140;41;Żużel indywidualnie;INDIVIDUAL;SUMMER;false;{};;Żużel – indywidualnie (konkurencja indywidualna, np. Grand Prix, IMŚ)
-141;42;aquathlon sztafeta;RELAY;SUMMER;false;{};;Aquathlon – sztafeta mieszana (World Triathlon)
-142;42;duathlon sztafeta;RELAY;SUMMER;false;{};;Duathlon – sztafeta mieszana (World Triathlon)
-143;42;sztafeta;RELAY;SUMMER;false;"{""io"",""ie""}";2020;Triathlon – sztafeta (4 zawodników, każdy: pływanie + rower + bieg)
-144;42;indywidualnie;INDIVIDUAL;SUMMER;false;"{""io""}";2000;Triathlon – indywidualnie, IO od 2000
-145;43;Ultimate;GAME;SUMMER;false;"{""wg""}";;Ultimate (ultimate frisbee) – drużyny 7-osobowe, bezkontaktowe
-146;43;plażowe;GAME;BEACH;false;{};;Ultimate plażowe (beach ultimate) – drużyny 5-osobowe
-147;44;letni, nartorolki;RELAY;SUMMER;false;{};;Biathlon letni – sztafeta na nartorolkach (MŚ od 2006)
-148;44;letni, 2×2;RELAY_CREW;SUMMER;false;{};;Biathlon letni na nartorolkach – sztafeta krótka (2 zawodników)
-149;44;letni, super sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – super sprint
-150;44;letni, sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – sprint
-151;44;letni, bieg pościgowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – bieg pościgowy
-152;44;letni, bieg masowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – bieg masowy
-153;44;letni, bieg;RELAY;SUMMER;false;{};;Biathlon letni – sztafeta biegowa, cross (MŚ 1996–2009)
-154;44;letni cross, sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni, cross – sprint
-155;44;letni cross, bieg pościgowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni, cross – bieg pościgowy
-156;44;bieg drużynowy;TEAM;WINTER;false;"{""fav""}";;Biathlon – bieg drużynowy (4 zawodników biegnie razem)
-157;44;4×6/7,5;RELAY;WINTER;false;"{""io"",""fav""}";1968;Biathlon – sztafeta 4×6 km (K) / 4×7,5 km (M)
-158;44;2×2;RELAY_CREW;WINTER;false;"{""fav""}";;Biathlon – sztafeta krótka / sprinterska (2 zawodników × 2 odcinki)
-159;44;super sprint;INDIVIDUAL;WINTER;false;{};;Biathlon – super sprint (kwalifikacja + finał ze startu wspólnego)
-160;44;sprint;INDIVIDUAL;WINTER;false;"{""io""}";1980;Biathlon – sprint 10 km (M) / 7,5 km (K), IO od 1980
-161;44;bieg pościgowy;INDIVIDUAL;WINTER;false;"{""io""}";2002;Biathlon – bieg pościgowy 12,5 km (M) / 10 km (K), IO od 2002
-162;44;bieg masowy;INDIVIDUAL;WINTER;false;"{""io""}";2006;Biathlon – bieg masowy 15 km (M) / 12,5 km (K), IO od 2006
-163;44;krótki bieg indywidualny;INDIVIDUAL;WINTER;false;{};;Biathlon – krótki bieg indywidualny 15 km (M) / 12,5 km (K), PŚ od 2024
-164;44;bieg indywidualny;INDIVIDUAL;WINTER;false;"{""io""}";1960;Biathlon – bieg indywidualny 20 km (M) / 15 km (K), IO od 1960
-165;45;Skoki letnie druż. 90;TEAM;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – konkurs drużynowy na skoczni normalnej (4 zawodników), FIS Grand Prix (Hinterzarten 2004–2015, mieszany 2013)
-166;45;Skoki letnie druż. 120;TEAM;SUMMER;false;{};;Skoki narciarskie letnie (igielit) – konkurs drużynowy na skoczni dużej (4 zawodników), FIS Grand Prix od 1994, mieszany od 2012
-167;45;Skoki letnie pary 120;TEAM_CREW;SUMMER;false;{};;Skoki narciarskie letnie (igielit) – konkurs par (super team), skocznia duża, FIS Grand Prix od 2025
-168;45;Skoki letnie ind. 90;INDIVIDUAL;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – indywidualnie, skocznia normalna, FIS Grand Prix (kobiety od 2012)
-169;45;Skoki letnie ind. 120;INDIVIDUAL;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – indywidualnie, skocznia duża, FIS Grand Prix od 1994
-170;45;Trawiaste slalom;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – slalom, MŚ FIS od 1979
-171;45;Trawiaste slalom gigant;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – slalom gigant, MŚ FIS od 1979
-172;45;Trawiaste supergigant;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – supergigant, MŚ FIS
-173;45;Trawiaste superkombinacja;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – superkombinacja, MŚ FIS
-174;45;Skoki druż. 90;TEAM;WINTER;false;"{""io""}";2022;Skoki narciarskie – konkurs drużynowy na skoczni normalnej (4 zawodników), MŚ: mężczyźni 2001, 2005, 2011, kobiety od 2019, mieszane 2013–2023, IO mieszane od 2022
-175;45;Skoki druż. 120;TEAM;WINTER;false;"{""io"",""idw""}";1988;Skoki narciarskie – konkurs drużynowy na skoczni dużej (4 zawodników), MŚ mężczyzn od 1978 (1978 i 1984 Engelberg liczone jak zwykłe MŚ), mieszane od 2025, IO mężczyzn 1988–2022
-176;45;Skoki druż. 200;TEAM;WINTER;false;{};;Skoki narciarskie – konkurs drużynowy na skoczni mamuciej (4 zawodników), MŚ w lotach od 2004
-177;45;Skoki pary 120;TEAM_CREW;WINTER;false;"{""io""}";2026;Skoki narciarskie – konkurs par (super team, 2 zawodników), skocznia duża, IO od 2026
-178;45;Skoki ind. 90;INDIVIDUAL;WINTER;false;"{""io""}";1924;Skoki narciarskie – indywidualnie, skocznia normalna (od 1924 jedyna, dawniej mała, ok. 40–100 m), IO od 1924
-179;45;Skoki ind. 120;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1964;Skoki narciarskie – indywidualnie, skocznia duża (wprowadzona w latach 60.), IO od 1964
-180;45;Skoki ind. 200;INDIVIDUAL;WINTER;false;{};;Skoki narciarskie – indywidualnie, skocznia mamucia (loty), MŚ w lotach od 1972
-181;45;Kombinacja n. drużynowo 4×5 km;RELAY;WINTER;false;"{""io"",""idw""}";1988;Kombinacja norweska – drużynowo (skoki + sztafeta biegowa 4×5 km)
-182;45;Kombinacja n. sprint drużynowy 2×7,5 km;RELAY_CREW;WINTER;false;"{""io""}";2026;Kombinacja norweska – sprint drużynowy (2 zawodników, bieg 2×7,5 km), MŚ od 2013, IO 2026
-183;45;Kombinacja n. sprint;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2002;Kombinacja norweska – sprint (skok + bieg 7,5 km), IO 2002–2006
-184;45;Kombinacja n. indywidualnie;INDIVIDUAL;WINTER;false;"{""io""}";1924;Kombinacja norweska – indywidualnie (Gundersen: skoki + bieg 18 km do 1952, 15 km 1956–2006, 10 km od 2010), IO od 1924
-185;45;Kombinacja n. start masowy;INDIVIDUAL;WINTER;false;{};;Kombinacja norweska – start masowy (bieg 10 km przed skokami), MŚ 2009
-186;45;Biegi sztafeta 4×5/10;RELAY;WINTER;false;"{""io""}";1936;Biegi narciarskie – sztafeta (4 zawodników: 2 odcinki stylem klasycznym, 2 dowolnym)
-187;45;Biegi sztafeta w parach;RELAY_CREW;WINTER;false;"{""io"",""idw""}";2006;Biegi narciarskie – sztafeta w parach (2 zawodników na zmianę), IDW 2000: 15 km M / 12 km K, od 2005 (MŚ) i 2006 (IO) jako sprint drużynowy, 2×3 po ok. 1,5 km
-188;45;Biegi sprint;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2002;Biegi narciarskie – sprint indywidualny (ok. 1,2–1,8 km), IO od 2002
-189;45;Biegi indywidualnie;INDIVIDUAL;WINTER;false;"{""io""}";1924;Biegi narciarskie – bieg indywidualny (start interwałowy), IO od 1924 (18 i 50 km), dystans zależny od imprezy
-190;45;Biegi bieg łączony;INDIVIDUAL;WINTER;false;"{""io""}";1992;Biegi narciarskie – bieg łączony / skiathlon (połowa klasycznie, połowa dowolnie), IO od 1992
-191;45;Biegi start masowy;INDIVIDUAL;WINTER;false;"{""io""}";2006;Biegi narciarskie – start masowy (np. 30 km K / 50 km M), MŚ od 2003, IO od 2006
-192;45;Alpejskie zawody drużynowe;TEAM;WINTER;false;"{""io""}";2018;Narciarstwo alpejskie – zawody drużynowe mieszane (slalom równoległy, mecze drużyn), IO 2018–2022
-193;45;Alpejskie kombinacja drużynowa;TEAM_CREW;WINTER;false;"{""io""}";2026;Narciarstwo alpejskie – kombinacja drużynowa (2 zawodników: zjazd + slalom, suma czasów), IO od 2026
-194;45;Alpejskie zawody równoległe;INDIVIDUAL;WINTER;false;{};;Narciarstwo alpejskie – zawody równoległe indywidualne, MŚ 2021–2023
-195;45;Alpejskie slalom;INDIVIDUAL;WINTER;false;"{""io""}";1948;Narciarstwo alpejskie – slalom, IO od 1948
-196;45;Alpejskie slalom gigant;INDIVIDUAL;WINTER;false;"{""io""}";1952;Narciarstwo alpejskie – slalom gigant, IO od 1952
-197;45;Alpejskie supergigant;INDIVIDUAL;WINTER;false;"{""io""}";1988;Narciarstwo alpejskie – supergigant (super-G), PŚ od 1982/83, MŚ od 1987, IO od 1988
-198;45;Alpejskie zjazd;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1948;Narciarstwo alpejskie – zjazd, IO od 1948
-199;45;Alpejskie (super)kombinacja;INDIVIDUAL;WINTER;false;"{""io""}";1936;Narciarstwo alpejskie – kombinacja (zjazd + slalom), na IO 2010–2018 jako superkombinacja, IO od 1936
-200;45;Skoki akrobatyczne drużynowe;TEAM;WINTER;false;"{""io""}";2022;Narciarstwo dowolne – skoki akrobatyczne drużynowe mieszane (3 zawodników, suma not), IO od 2022
-201;45;Dowolne jazda po muldach;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1988;Narciarstwo dowolne – jazda po muldach, pokaz IO 1988, IO od 1992
-202;45;Dowolne muldy podwójne;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2026;Narciarstwo dowolne – muldy podwójne (dual moguls), MŚ od 1999, IO 2026
-203;45;Dowolne skoki akrobatyczne;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1988;Narciarstwo dowolne – skoki akrobatyczne indywidualnie, pokaz IO 1988, IO od 1994
-204;45;Dowolne balet narciarski;INDIVIDUAL;WINTER;false;"{""io""}";1988;Narciarstwo dowolne – balet narciarski (acro), pokaz IO 1988 i 1992, MŚ do 1999
-205;45;Dowolne ski cross;INDIVIDUAL;WINTER;false;"{""io""}";2010;Narciarstwo dowolne – ski cross (zjazd po 4 zawodników), IO od 2010
-206;45;Dowolne halfpipe;INDIVIDUAL;WINTER;false;"{""io""}";2014;Narciarstwo dowolne – halfpipe (rynna), IO od 2014
-207;45;Dowolne slopestyle;INDIVIDUAL;WINTER;false;"{""io""}";2014;Narciarstwo dowolne – slopestyle (tor z poręczami i skoczniami), IO od 2014
-208;45;Dowolne big air;INDIVIDUAL;WINTER;false;"{""io""}";2022;Narciarstwo dowolne – big air (jeden duży skok), IO od 2022
-209;45;Snowboard drużynowo równoległy;TEAM;WINTER;false;{};;Snowboard – drużynowe zawody równoległe, MŚ
-210;45;Snowboard cross drużynowy;RELAY_CREW;WINTER;false;"{""io""}";2022;Snowboard – snowboard cross drużynowy mieszany (zawodnik i zawodniczka kolejno), IO od 2022
-211;45;Snowboard slalom równoległy;INDIVIDUAL;WINTER;false;"{""io""}";2014;Snowboard – slalom równoległy (PSL), IO 2014
-212;45;Snowboard slalom gigant równoległy;INDIVIDUAL;WINTER;false;"{""io""}";2002;Snowboard – slalom gigant równoległy (PGS), IO od 2002
-213;45;Snowboard slalom gigant;INDIVIDUAL;WINTER;false;"{""io""}";1998;Snowboard – slalom gigant, IO 1998
-214;45;Snowboard supergigant;INDIVIDUAL;WINTER;false;"{""idw""}";;Snowboard – supergigant (konkurencja z lat 90., m.in. zimowe IDW 2000)
-215;45;Snowboard cross;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2006;Snowboard – snowboard cross (zjazd po 4 zawodników), IO od 2006
-216;45;Snowboard big air;INDIVIDUAL;WINTER;false;"{""io""}";2018;Snowboard – big air (jeden duży skok), IO od 2018
-217;45;Snowboard halfpipe;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1998;Snowboard – halfpipe (rynna), IO od 1998
-218;45;Snowboard slopestyle;INDIVIDUAL;WINTER;false;"{""io""}";2014;Snowboard – slopestyle (tor z poręczami i skoczniami), IO od 2014
-219;45;Telemark drużynowo;TEAM;WINTER;false;{};;Telemark – drużynowy sprint równoległy, MŚ FIS
-220;45;Telemark classic;INDIVIDUAL;WINTER;false;{};;Telemark – classic (bramki, skok, odcinek łyżwowy), MŚ FIS
-221;45;Telemark sprint;INDIVIDUAL;WINTER;false;{};;Telemark – sprint (krótsza trasa classic), MŚ FIS
-222;45;Telemark sprint równoległy;INDIVIDUAL;WINTER;false;{};;Telemark – sprint równoległy (dwóch zawodników obok siebie), MŚ FIS
-223;45;Narciarstwo szybkie (KL);INDIVIDUAL;WINTER;false;"{""io""}";1992;Narciarstwo szybkie (KL – kilomètre lancé, pomiar prędkości na odcinku po rozbiegu), pokaz IO 1992
-224;46;rink bandy;GAME;INDOOR;false;{};;Rink bandy – drużyny 6-osobowe, bandy na lodowisku hokejowym z hokejowymi bramkami
-225;46;Bandy;GAME;WINTER;false;"{""io"",""ioe""}";1952;Bandy – drużyny 11-osobowe, hokej z piłką na dużym lodowisku
-226;47;dwójki;IND_CREW;WINTER;false;"{""io"",""idw""}";1932;Bobsleje – dwójki (2 zawodników)
-227;47;czwórki;IND_CREW;WINTER;false;"{""io"",""idw""}";1924;Bobsleje – czwórki (4 zawodników)
-228;47;piątki;IND_CREW;WINTER;false;"{""io""}";1928;Bobsleje – piątki (5 zawodników), IO 1928
-229;47;monobob;INDIVIDUAL;WINTER;false;"{""io""}";2022;Bobsleje – monobob (1 zawodnik), konkurencja indywidualna, IO od 2022 (kobiety)
-230;47;Skeleton drużyna mix;TEAM_CREW;WINTER;false;"{""io""}";2026;Skeleton – drużyna mix (zawodnik i zawodniczka, suma czasów), IO od 2026
-231;47;skeleton indywidualnie;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1928;Skeleton – indywidualnie, IO 1928, 1948 i od 2002
-232;47;para bobsleje;INDIVIDUAL;WINTER;true;{};;Bobsleje para (monobob para, prowadzi IBSF)
-233;48;Curling;GAME;WINTER;false;"{""io""}";1924;Curling – drużyny 4-osobowe
-234;48;pary;GAME_CREW;WINTER;false;"{""io""}";2018;Curling – pary (doubles)
-235;48;na wózkach;GAME;WINTER;true;{};;Curling na wózkach (wheelchair curling) – drużyny 4-osobowe, paraolimpijski
-236;48;na wózkach, pary;GAME;WINTER;true;{};;Curling na wózkach (wheelchair curling) – pary, paraolimpijski
-237;49;Curling bawarski (Eisstock);GAME;WINTER;false;"{""ioe""}";;Curling bawarski (Eisstock, ice stock sport) – drużyny 4-osobowe
-238;49;strzelanie do celu drużynowo;TEAM;WINTER;false;"{""ioe""}";;Curling bawarski (Eisstock) – strzelanie do celu drużynowo, pokaz IO 1964
-239;49;strzelanie na odległość drużynowo;TEAM;WINTER;false;"{""ioe""}";;Curling bawarski (Eisstock) – strzelanie na odległość drużynowo, pokaz IO 1936
-240;49;strzelanie do celu indywidualnie;INDIVIDUAL;WINTER;false;"{""ioe""}";;Curling bawarski (Eisstock) – strzelanie do celu indywidualnie, pokaz IO 1964
-241;49;strzelanie na odległość indywidualnie;INDIVIDUAL;WINTER;false;"{""ioe""}";;Curling bawarski (Eisstock) – strzelanie na odległość indywidualnie, pokaz IO 1936 i 1964
-242;50;inline;GAME;INDOOR;false;{};;Hokej inline IIHF (MŚ 1996–2017), hala
-243;50;3x3;GAME;WINTER;false;{};;Hokej na lodzie 3x3 – drużyny 3 na 3
-244;50;Hokej na lodzie;GAME;WINTER;false;"{""io"",""old"",""idw"",""fav""}";1920;Hokej na lodzie – drużyny 6-osobowe
-245;51;Figurowe zawody drużynowe;TEAM;WINTER;false;"{""io""}";2014;Łyżwiarstwo figurowe – zawody drużynowe (soliści, solistki, pary i taniec, suma punktów), IO od 2014
-246;51;Figurowe łyżwiarstwo synchroniczne;TEAM;WINTER;false;{};;Łyżwiarstwo synchroniczne (16 osób na lodzie), MŚ od 2000
-247;51;Figurowe pary sportowe;IND_CREW;WINTER;false;"{""io"",""idw""}";1908;Łyżwiarstwo figurowe – pary sportowe, IO od 1908
-248;51;Figurowe taniec na lodzie;IND_CREW;WINTER;false;"{""io"",""idw""}";1976;Łyżwiarstwo figurowe – taniec na lodzie (pary), IO od 1976
-249;51;Figurowe soliści / solistki;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1908;Łyżwiarstwo figurowe – soliści / solistki, IO od 1908
-250;51;Figurowe figury specjalne;INDIVIDUAL;WINTER;false;"{""io""}";1908;Łyżwiarstwo figurowe – figury specjalne, IO 1908
-251;51;Łyżwiarstwo bieg drużynowy;TEAM;WINTER;false;"{""io""}";2006;Łyżwiarstwo szybkie – bieg drużynowy (team pursuit, 3 zawodników)
-252;51;Łyżwiarstwo sprint drużynowy;RELAY;WINTER;false;{};;Łyżwiarstwo szybkie – sprint drużynowy (3 zawodników, każdy prowadzi okrążenie), MŚ od 2019
-253;51;Łyżwiarstwo 500 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 500 m, IO od 1924
-254;51;Łyżwiarstwo 1000 m;INDIVIDUAL;WINTER;false;"{""io""}";1960;Łyżwiarstwo szybkie – 1000 m, IO od 1976 (K od 1960)
-255;51;Łyżwiarstwo 1500 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 1500 m, IO od 1924
-256;51;Łyżwiarstwo 3000 m;INDIVIDUAL;WINTER;false;"{""io""}";1960;Łyżwiarstwo szybkie – 3000 m, IO od 1960 (K)
-257;51;Łyżwiarstwo 5000 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 5000 m, IO od 1924
-258;51;Łyżwiarstwo 10 000 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 10000 m, IO od 1924
-259;51;Łyżwiarstwo wielobój;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – wielobój (MŚ od 1889/1893), IO 1924
-260;51;Łyżwiarstwo wielobój sprinterski;INDIVIDUAL;WINTER;false;{};;Łyżwiarstwo szybkie – wielobój sprinterski, MŚ od 1970
-261;51;Łyżwiarstwo bieg masowy;INDIVIDUAL;WINTER;false;"{""io""}";2018;Łyżwiarstwo szybkie – bieg masowy, IO od 2018
-262;51;Short track sztafeta;RELAY;WINTER;false;"{""io"",""idw""}";1988;Short track – sztafeta 3000 m (K) / 5000 m (M) / 2000 m (mieszana)
-263;51;Short track 500 m;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1988;Short track – 500 m, pokaz IO 1988, IO od 1992 (K) / 1994 (M)
-264;51;Short track 1000 m;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1988;Short track – 1000 m, pokaz IO 1988, IO od 1992 (M) / 1994 (K)
-265;51;Short track 1500 m;INDIVIDUAL;WINTER;false;"{""io""}";1988;Short track – 1500 m, pokaz IO 1988, IO od 2002
-266;52;Patrol wojskowy;TEAM;WINTER;false;"{""io"",""fav""}";1924;Patrol wojskowy (military patrol) – bieg narciarski ze strzelaniem (4 zawodników), IO 1924, pokazowo 1928, 1936, 1948
-267;53;sztafeta drużynowa;RELAY;WINTER;false;"{""io""}";2014;Saneczkarstwo – sztafeta drużynowa (jedynki K, jedynki M i dwójki kolejno, od 2026 także dwójki K, zmiana przez dotknięcie tablicy na mecie), IO od 2014
-268;53;dwójki;IND_CREW;WINTER;false;"{""io"",""idw""}";1964;Saneczkarstwo – dwójki (2 zawodników na jednych sankach), IO od 1964, kobiety od 2026
-269;53;sprint dwójki;IND_CREW;WINTER;false;{};;Saneczkarstwo – sprint dwójki (skrócony tor), MŚ od 2016
-270;53;jedynki;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1964;Saneczkarstwo – jedynki, IO od 1964
-271;53;sprint jedynki;INDIVIDUAL;WINTER;false;{};;Saneczkarstwo – sprint jedynki (skrócony tor), MŚ od 2016
-272;53;tory naturalne sztafeta;RELAY;WINTER;false;{};;Saneczkarstwo na torach naturalnych – sztafeta drużynowa, MŚ od 2001
-273;53;tory naturalne dwójki;IND_CREW;WINTER;false;{};;Saneczkarstwo na torach naturalnych – dwójki, MŚ od 1979
-274;53;tory naturalne jedynki;INDIVIDUAL;WINTER;false;{};;Saneczkarstwo na torach naturalnych – jedynki, MŚ od 1979
-275;54;long distance;TEAM;WINTER;false;{};;Skialpinizm – long distance (drużyny, osobne MŚ)
-276;54;sztafeta;RELAY_CREW;WINTER;false;"{""io""}";2026;Skialpinizm – sztafeta: dziś mix (zawodniczka i zawodnik, po 2 odcinki), IO od 2026, wcześniej na MŚ sztafety mężczyzn i kobiet
-277;54;pary;IND_CREW;WINTER;false;{};;Skialpinizm – zawody par (para idzie razem całą trasę), MŚ
-278;54;bieg indywidualny;INDIVIDUAL;WINTER;false;{};;Skialpinizm – bieg indywidualny, MŚ
-279;54;sprint;INDIVIDUAL;WINTER;false;"{""io""}";2026;Skialpinizm – sprint, IO od 2026
-280;54;vertical;INDIVIDUAL;WINTER;false;{};;Skialpinizm – vertical (tylko podejście), MŚ
-281;55;psi zaprzęg;INDIVIDUAL;WINTER;false;"{""io""}";1932;Psi zaprzęg – wyścig zaprzęgów (maszer na saniach), pokaz IO 1932
-282;55;skijöring konny;INDIVIDUAL;WINTER;false;"{""io""}";1928;Skijöring konny – narciarz ciągnięty przez konia bez jeźdźca, pokaz IO 1928
-283;55;skijöring psi;INDIVIDUAL;WINTER;false;{};;Skijöring psi – narciarz ciągnięty przez psa (IFSS)
-284;56;Hokej na sledgach;GAME;WINTER;true;{};;Hokej na sledgach (para ice hockey) – drużyny 6-osobowe, paraolimpijski
-285;57;Amp futbol;GAME;SUMMER;true;"{""ie""}";;Amp futbol (amputee football) – drużyny 7-osobowe: 6 w polu po amputacji nogi, o kulach, bramkarz po amputacji ręki, IE 2023
-286;58;Piłka nożna (5 os.);GAME;SUMMER;true;{};;Piłka nożna dla niewidomych (blind football) – drużyny 5-osobowe, paraolimpijska
-287;58;Goalball (3 os.);GAME;SUMMER;true;{};;Goalball – drużyny 3-osobowe, paraolimpijski, dla niewidomych
-288;58;Torball (3 os.);GAME;SUMMER;true;{};;Torball – drużyny 3-osobowe, dla niewidomych, piłka z dzwoneczkami przetaczana pod 3 linkami nad boiskiem
-289;59;7-osobowa;GAME;SUMMER;true;{};;Piłka nożna CP (CP football) – drużyny 7-osobowe, zawodnicy z porażeniem mózgowym, paraolimpijska 1984–2016
-290;60;3x3;GAME;SUMMER;true;{};;Koszykówka na wózkach 3x3 – drużyny 3-osobowe, jeden kosz
-291;60;Koszykówka na wózkach;GAME;SUMMER;true;{};;Koszykówka na wózkach (wheelchair basketball) – drużyny 5-osobowe, paraolimpijska
-292;61;Rugby na wózkach;GAME;SUMMER;true;{};;Rugby na wózkach (wheelchair rugby) – drużyny 4-osobowe, paraolimpijskie
-293;62;na siedząco;GAME;SUMMER;true;{};;Siatkówka na siedząco (sitting volleyball) – drużyny 6-osobowe, paraolimpijska
-294;62;na stojąco;GAME;SUMMER;true;{};;Siatkówka na stojąco (standing volleyball) – drużyny 6-osobowe, paraolimpijska 1976–2000
-295;62;plażowa;GAME;BEACH;true;{};;Siatkówka plażowa para (Beach ParaVolley) – drużyny 3-osobowe, na stojąco, na piasku
+2;1;letnia;TEAM;SUMMER;false;"{""io"",""ia"",""wg"",""idw"",""ie""}";1896;Klasyfikacja medalowa – letnia (IO, IE, WG, igrzyska alternatywne, MŚ i ME LA, letnie MŚ w biathlonie)
+3;1;sztafety;RELAY;SUMMER;false;"{""io""}";1904;Klasyfikacja medalowa – sztafety (medale tylko w sztafetach danej imprezy, wszystkie dyscypliny)
+4;1;plażowa;TEAM;BEACH;false;"{""wbg""}";;Klasyfikacja medalowa – plażowa (igrzyska plażowe: ANOC World Beach Games 2019)
+5;1;zimowa;TEAM;WINTER;false;"{""io"",""idw""}";1924;Klasyfikacja medalowa – zimowa (ZIO, zimowe IDW, MŚ i ME w biathlonie, Puchar Narodów PŚ i PE/P.IBU w biathlonie – punkty)
+6;1;letnia para;TEAM;SUMMER;true;"{""par""}";1960;Klasyfikacja medalowa – letnia para (letnie igrzyska paraolimpijskie – na przyszłość)
+7;1;zimowa para;TEAM;WINTER;true;"{""par""}";1976;Klasyfikacja medalowa – zimowa para (zimowe igrzyska paraolimpijskie – na przyszłość)
+8;2;drużynowo;TEAM;SUMMER;false;{};;Badminton – drużynowo (Thomas Cup, Uber Cup, Sudirman Cup)
+9;2;debel;IND_CREW;SUMMER;false;"{""io"",""wg"",""ie""}";1992;Badminton – debel, IO od 1992 (mikst od 1996)
+10;2;singiel;INDIVIDUAL;SUMMER;false;"{""io"",""wg"",""ie""}";1992;Badminton – singiel, IO od 1992 (pokaz 1972, 1988)
+11;3;Baseball;GAME;SUMMER;false;"{""io"",""ia"",""wg"",""idw""}";1984;Baseball – drużyny 9-osobowe, rzut nad ramieniem
+12;3;Softball;GAME;SUMMER;false;"{""io"",""wg""}";1996;Softball – drużyny 9-osobowe, rzut od dołu
+13;3;slowpitch;GAME;SUMMER;false;{};;Softball slowpitch – drużyny 10-osobowe, wolny rzut wysokim łukiem, często mieszany
+14;3;Baseball5;GAME;SUMMER;false;{};;Baseball5 – drużyny 5-osobowe, bez kija (piłkę odbija się ręką), IOM 2026. Na liście sportów opcjonalnych Igrzysk Pacyfiku (gospodarz może włączyć), dotąd nierozgrywany
+15;4;Pesäpallo;GAME;SUMMER;false;"{""ioe"",""wg""}";1952;Pesäpallo (fiński baseball) – drużyny 9-osobowe
+16;5;Bocce;INDIVIDUAL;SUMMER;false;"{""wg""}";;Bocce – tor z bandami, kule i pallino
+17;6;drużynowo;TEAM;SUMMER;false;{};;Boks – drużynowo (World Series of Boxing, ligi klubowe)
+18;6;Boks;INDIVIDUAL;SUMMER;false;"{""io"",""ie""}";1904;Boks – indywidualnie, IO od 1904
+19;7;Boule lyonnaise;INDIVIDUAL;SUMMER;false;"{""ioe"",""wg""}";1900;Boule lyonnaise (sport boules) – konkurs przy IO 1900 (Paryż)
+20;8;Bowls;INDIVIDUAL;SUMMER;false;{};;Bowls (lawn bowls) – kula z obciążeniem (bias) toczona po łuku do jacka
+21;9;Ćwiczenia wojskowe;TEAM;SUMMER;false;"{""ioe"",""cur""}";1900;Ćwiczenia wojskowe – zawody stowarzyszeń przysposobienia wojskowego przy IO 1900 (Paryż, Vincennes 3–4 VI), klasyfikacja stowarzyszeń (wygrało L'Abeille-Lorraine z Nancy) i szkół
+22;10;halowy;GAME;INDOOR;false;{};;Faustball halowy (indoor fistball) – drużyny 5-osobowe, w hali
+23;10;Faustball;GAME;SUMMER;false;"{""wg""}";;Faustball (fistball) – drużyny 5-osobowe, odbijanie piłki pięścią nad taśmą
+24;11;Futbol amerykański;GAME;SUMMER;false;"{""ioe"",""ia?"",""wg""}";1932;Futbol amerykański (American football) – drużyny 11-osobowe
+25;11;flagowy;GAME;SUMMER;false;"{""io"",""wg""}";2028;Futbol flagowy (flag football) – drużyny 5-osobowe, bezkontaktowy
+26;12;Futbol australijski;GAME;SUMMER;false;"{""ioe""}";1956;Futbol australijski (Australian rules football) – drużyny 18-osobowe
+27;13;International Rules;GAME;SUMMER;false;{};;International Rules (compromise rules) – drużyny 15-osobowe (Irlandia – Australia), okrągła piłka, przepisy GAA i AFL
+28;14;Glíma;INDIVIDUAL;SUMMER;false;"{""ioe""}";1908;Glíma – zapasy islandzkie (chwyt za pasy), pokaz na IO 1908 (Londyn) i 1912 (Sztokholm)
+29;15;Futbol gaelicki;GAME;SUMMER;false;"{""ioe""}";1904;Futbol gaelicki (Gaelic football) – drużyny 15-osobowe, bramka w kształcie H
+30;15;Hurling;GAME;SUMMER;false;"{""ioe""}";1904;Hurling – drużyny 15-osobowe, kij (hurley) i mała piłka (sliotar), bramka w kształcie H
+31;15;rounders;GAME;SUMMER;false;{};;Rounders (GAA) – gra drużynowa kijem i piłką
+32;15;piłka ręczna debel;IND_CREW;SUMMER;false;{};;Gaelicka piłka ręczna – debel (GAA)
+33;15;piłka ręczna singiel;INDIVIDUAL;SUMMER;false;{};;Gaelicka piłka ręczna – singiel (GAA)
+34;16;camogie;GAME;SUMMER;false;{};;Camogie – hurling kobiet, drużyny 15-osobowe
+35;17;pärk;GAME;SUMMER;false;"{""ioe""}";1912;Pärk (gra gotlandzka) – gra drużynowa, piłkę odbija się ręką lub nogą
+36;17;stångstörtning;INDIVIDUAL;SUMMER;false;"{""ioe""}";1912;Stångstörtning (gra gotlandzka) – rzut długim palem, który ma przewrócić się przez koniec (jak szkocki caber toss)
+37;17;varpa;INDIVIDUAL;SUMMER;false;"{""ioe""}";1912;Varpa (gra gotlandzka) – rzut płaskim kamieniem jak najbliżej palika
+38;18;longue paume;GAME;SUMMER;false;"{""ioe""}";1900;Longue paume – drużyny 4–6-osobowe na otwartym boisku, piłkę odbija się rakietą
+39;18;kaatsen;GAME;SUMMER;false;"{""ioe""}";1928;Kaatsen (fryzyjska gra w piłkę ręką, Frisian handball) – drużyny 3-osobowe, piłkę odbija się dłonią w rękawicy
+40;18;balle pelote;GAME;SUMMER;false;{};;Balle pelote (belgijska gra w piłkę ręką) – drużyny 5-osobowe, piłkę odbija się dłonią w rękawicy
+41;18;international game;GAME;SUMMER;false;{};;International game (jeu international) – drużyny 5-osobowe, wspólne przepisy mistrzostw CIJB, piłkę odbija się dłonią
+42;18;llargues;GAME;SUMMER;false;{};;Llargues (walencka gra na długim boisku) – gra drużynowa, piłkę odbija się dłonią
+43;18;pallapugno;GAME;SUMMER;false;{};;Pallapugno (włoska piłka pięściowa) – drużyny 4-osobowe, piłkę odbija się pięścią owiniętą bandażem
+44;18;pilota valenciana;GAME;SUMMER;false;{};;Pilota valenciana (piłka walencka) – drużyny 1–3-osobowe, piłkę odbija się dłonią
+45;18;fronton debel;IND_CREW;SUMMER;false;{};;Fronton (frontón internacional, gra przy ścianie frontonu) – debel
+46;18;one wall debel;IND_CREW;SUMMER;false;{};;One wall (gra o jedną ścianę) – debel
+47;18;one wall singiel;INDIVIDUAL;SUMMER;false;"{""wg""}";;One wall (gra o jedną ścianę) – singiel
+48;18;fronton singiel;INDIVIDUAL;SUMMER;false;{};;Fronton (frontón internacional, gra przy ścianie frontonu) – singiel
+49;19;Skater hockey;GAME;SUMMER;false;{};;Skater hockey (inline skater hockey) – drużyny 5-osobowe, na rolkach, twarda plastikowa piłka
+50;20;hokej na wrotkach (rink);GAME;SUMMER;false;"{""iod"",""wg""}";1992;Hokej na wrotkach (roller hockey / rink hockey) – drużyny 5-osobowe, piłka. Na Igrzyskach Panamerykańskich 1979–2003 (bez 1983)
+51;20;hokej na rolkach (inline);GAME;SUMMER;false;"{""wg""}";;Hokej na rolkach (inline hockey) – drużyny 5-osobowe, krążek
+52;20;roller derby;GAME;SUMMER;false;{};;Roller derby – drużyny 5-osobowe na wrotkach, owalny tor, punkty zdobywa jammer wyprzedzając rywali
+53;20;wrotkarstwo szybkie sztafeta;RELAY;SUMMER;false;{};;Wrotkarstwo szybkie – sztafeta (World Skate), MŚ
+54;21;halowy (6);GAME;INDOOR;false;"{""wg""}";;Hokej na trawie halowy (indoor hockey) – drużyny 6-osobowe, w hali z bandami
+55;21;Hokej na trawie;GAME;SUMMER;false;"{""io"",""ia""}";1908;Hokej na trawie – drużyny 11-osobowe
+56;21;5 (hockey5s);GAME;SUMMER;false;"{""ik""}";;Hokej na trawie 5 (hockey5s) – drużyny 5-osobowe. Na Igrzyskach Pacyfiku 2015 i 2023 (kobiety i mężczyźni)
+57;22;Unihokej;GAME;SUMMER;false;"{""wg""}";;Unihokej (floorball) – drużyny 6-osobowe
+58;23;Jeu de paume;INDIVIDUAL;SUMMER;false;"{""io""}";1908;Jeu de paume (real tennis, courte paume) – kryta sala, rakieta, singiel lub debel
+59;24;Judo;INDIVIDUAL;SUMMER;false;"{""io"",""ie""}";1964;Judo – IO od 1964 (kobiety od 1992)
+60;25;okrężne;GAME;SUMMER;false;"{""ioe""}";1936;Kabaddi okrężne (circle style, pendżabskie) – drużyny 8-osobowe, okrągłe boisko o promieniu 22 m. Pokaz kabaddi na IO 1936 (Berlin) dali Hindusi, ale nie wiadomo, która to była odmiana ani kto go organizował – dlatego ioe mają obie odmiany
+61;26;halowe;GAME;INDOOR;false;"{""ik""}";;Kabaddi halowe – drużyny 5-osobowe, mniejsze boisko (wg en.wikipedia: przepisy AKFI). Na Azjatyckich Igrzyskach Halowych 2007 (Makau), 2009 (Hanoi) i Halowych i Sztuk Walki 2013 (Inczon, kobiety pierwszy raz)
+62;26;Kabaddi;GAME;SUMMER;false;"{""ioe"",""ik""}";1936;Kabaddi – drużyny 7-osobowe. Na Igrzyskach Azjatyckich od 1990 (kobiety od 2010, pokaz 1982). Pokaz kabaddi na IO 1936 (Berlin) dali Hindusi, ale nie wiadomo, która to była odmiana ani kto go organizował – dlatego ioe mają obie odmiany
+63;26;plażowe;GAME;BEACH;false;"{""ik""}";;Kabaddi plażowe – drużyny 4-osobowe, na piasku. Na Azjatyckich Igrzyskach Plażowych 2008–2016 i 2026
+64;27;kajak-polo;GAME;SUMMER;false;"{""wg""}";;Kajak-polo (canoe polo) – drużyny 5-osobowe
+65;28;Karate;INDIVIDUAL;SUMMER;false;"{""io"",""wg"",""ie""}";2020;Karate – kumite i kata, IO 2020 (Tokio)
+66;29;Korfball;GAME;SUMMER;false;"{""ioe"",""wg""}";1920;Korfball – drużyny 8-osobowe (4 kobiety + 4 mężczyzn)
+67;29;plażowy (4 na 4);GAME;BEACH;false;"{""wg""}";;Korfball plażowy (beach korfball) – drużyny 4-osobowe (2 kobiety + 2 mężczyzn), WG 2025
+68;30;Netball;GAME;SUMMER;false;"{""wg""}";;Netball – drużyny 7-osobowe, kosz bez tablicy
+69;30;Fast5;GAME;SUMMER;false;{};;Netball Fast5 – drużyny 5-osobowe, skrócony netball
+70;31;Koszykówka;GAME;SUMMER;false;"{""io"",""ia"",""idw""}";1936;Koszykówka – drużyny 5-osobowe
+71;31;3x3;GAME;SUMMER;false;"{""io"",""wbg"",""ie"",""fav""}";2020;Koszykówka 3x3 – drużyny 3-osobowe, jeden kosz
+72;32;bowling;INDIVIDUAL;SUMMER;false;"{""ioe"",""wg""}";1988;Kręgle – bowling (10 kręgli), pokaz na IO 1988 (Seul)
+73;33;klasyczne;INDIVIDUAL;SUMMER;false;"{""wg""}";;Kręgle klasyczne – 9 kręgli
+74;34;Krykiet;GAME;SUMMER;false;"{""io""}";1900;Krykiet (cricket) – drużyny 11-osobowe
+75;34;T20;GAME;SUMMER;false;"{""io""}";2028;Krykiet T20 (Twenty20) – drużyny 11-osobowe, mecz po 20 overów na drużynę, IO 2028
+76;34;ODI;GAME;SUMMER;false;"{""ik""}";;Krykiet ODI (One Day International) – drużyny 11-osobowe, mecz po 50 overów na drużynę. Format 50 overów na Igrzyskach Pacyfiku 1979–2007 (bez statusu ODI ICC, od 2011 T20)
+77;35;halowy (box);GAME;INDOOR;false;{};;Lacrosse halowy (box lacrosse) – drużyny 6-osobowe (5 + bramkarz), w hali z bandami
+78;35;Lacrosse;GAME;SUMMER;false;"{""io"",""wg""}";1904;Lacrosse – drużyny 10-osobowe, kij z siatką
+79;35;sixes;GAME;SUMMER;false;"{""io"",""wg""}";2028;Lacrosse sixes – drużyny 6-osobowe, mniejsze boisko, zegar 30 s na akcję
+80;36;Latawce;INDIVIDUAL;SUMMER;false;"{""ioe"",""cur""}";1900;Latawce – konkursy przy IO 1900 (Paryż, w programie baloniarstwa), nieuznawane przez MKOl
+81;37;4×2 okr.;RELAY;INDOOR;false;"{""cla"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×2 okrążenia (ME 1966–1975)
+82;37;4×1 okr.;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×1 okrążenie (ME 1966–1970)
+83;37;800+200+200+400 hala;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa szwedzka 800+200+200+400 m (HMŚ 1993 Toronto, poza klasyfikacją medalową)
+84;37;4× zm;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa o zmiennych odcinkach 1+2+3+4 / 2+3+4+5 okrążeń (ME 1966–1970)
+85;37;3×1000;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 3×1000 m (ME 1967–1969)
+86;37;4×4 okr.;RELAY;INDOOR;false;"{""old"",""fav""}";;Lekkoatletyka – sztafeta halowa 4×4 okrążenia (ME 1971–1973)
+87;37;bieg drużynowy;TEAM;SUMMER;false;"{""io"",""old"",""fav""}";1900;Lekkoatletyka – bieg drużynowy (klasyfikacja drużynowa wg miejsc zawodników, IO 1900–1924: 5000 m, 4 mile, 3 mile, 3000 m)
+88;37;zawody drużynowe;TEAM;SUMMER;false;"{""ie"",""new"",""fav""}";;Lekkoatletyka – zawody drużynowe (klasyfikacja drużynowa całych zawodów): Puchar Świata / Kontynentalny, Puchar Europy / Drużynowe ME, IE 2015, DNA na IE 2019
+89;37;200+200+400+800;RELAY;SUMMER;false;"{""io"",""old"",""fav""}";1908;Lekkoatletyka – sztafeta 200+200+400+800 m (IO 1908)
+90;37;4×100;RELAY;SUMMER;false;"{""io"",""ia"",""idw"",""ie"",""cla"",""fav""}";1912;Lekkoatletyka – sztafeta 4×100 m
+91;37;4×400;RELAY;SUMMER;false;"{""io"",""ia"",""idw"",""ie"",""cla"",""fav""}";1912;Lekkoatletyka – sztafeta 4×400 m
+92;37;4×200;RELAY;SUMMER;false;"{""ia"",""old"",""new"",""fav""}";;Lekkoatletyka – sztafeta 4×200 m
+93;37;200+400+800+1600;RELAY;SUMMER;false;"{""ia"",""old"",""fav""}";;Lekkoatletyka – sztafeta mieszana 200+400+800+1600 m (Igrzyska Międzysojusznicze 1919)
+94;37;800+600+400+200;RELAY;SUMMER;false;"{""ie"",""new"",""fav""}";;Lekkoatletyka – sztafeta mieszana 800+600+400+200 m (The Hunt, IE 2019)
+95;37;100+200+300+400;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta szwedzka 100+200+300+400 m
+96;37;2×2×400;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 2×2×400 m
+97;37;4×800;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 4×800 m
+98;37;1200+400+800+1600;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta dystansowa 1200+400+800+1600 m (distance medley)
+99;37;4×1500;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta 4×1500 m
+100;37;4×100/110 ppł;RELAY;SUMMER;false;"{""new"",""fav""}";;Lekkoatletyka – sztafeta płotkarska 4×100 m ppł (K) / 4×110 m ppł (M)
+101;37;rzut granatem;INDIVIDUAL;SUMMER;false;"{""ia"",""cur""}";;Lekkoatletyka – rzut granatem (Igrzyska Międzysojusznicze 1919, rekord świata 74,93 m)
+102;37;przełaj drużynowy;TEAM;SUMMER;false;"{""io"",""ia?""}";1912;Lekkoatletyka – przełaj drużynowy (klasyfikacja drużynowa biegu przełajowego, IO 1912–1924)
+103;37;12,195+10+10+10;RELAY;SUMMER;false;"{""io""}";2024;Lekkoatletyka – sztafeta maratońska w chodzie 12,195+10+10+10 km
+104;37;4×2 km;RELAY;SUMMER;false;{};;Lekkoatletyka – sztafeta przełajowa 4×2 km
+105;37;5+10+5+10+5+7,195;RELAY;SUMMER;false;{};;Lekkoatletyka – sztafeta maratońska (ekiden) 5+10+5+10+5+7,195 km
+106;38;Motoball;GAME;SUMMER;false;"{""idw""}";;Motoball – drużyny 5-osobowe, piłka nożna na motocyklach
+107;38;Żużel drużynowo;TEAM;SUMMER;false;"{""fav""}";;Żużel – drużynowo (po 1 zawodniku z drużyny w biegu)
+108;38;Żużel mecz;TEAM;SUMMER;false;{};;Żużel – mecz (drużyna na drużynę, po 2 zawodników z drużyny w biegu)
+109;38;Żużel pary;TEAM_CREW;SUMMER;false;"{""wg"",""fav""}";;Żużel – w parach (po 2 zawodników z drużyny w biegu)
+110;38;Wyścigi motocyklowe;INDIVIDUAL;SUMMER;false;"{""ioe""}";1900;Wyścigi motocyklowe – pokaz na IO 1900 (Paryż – Tuluza – Paryż)
+111;38;Motocross;INDIVIDUAL;SUMMER;false;"{""wg""}";;Motocross – pokaz na WG 1985 (Londyn)
+112;38;Żużel indywidualnie;INDIVIDUAL;SUMMER;false;{};;Żużel – indywidualnie (konkurencja indywidualna, np. Grand Prix, IMŚ)
+113;39;MotoSurf sztafeta;RELAY_CREW;SUMMER;false;"{""wg""}";;MotoSurf – sztafeta (Puchar Narodów, mężczyzna + kobieta, deski elektryczne), WG 2025 (Chengdu)
+114;39;klasa A;IND_CREW;SUMMER;false;"{""io""}";1908;Motorowe sporty wodne – klasa A (open), IO 1908 (Southampton Water)
+115;39;klasa B;IND_CREW;SUMMER;false;"{""io""}";1908;Motorowe sporty wodne – klasa B (do 60 stóp), IO 1908 (Southampton Water)
+116;39;klasa C;IND_CREW;SUMMER;false;"{""io""}";1908;Motorowe sporty wodne – klasa C (6,5–8 m), IO 1908 (Southampton Water)
+117;39;MotoSurf;INDIVIDUAL;SUMMER;false;"{""wg""}";;MotoSurf – deska surfingowa z silnikiem (UIM), WG 2025 (Chengdu)
+118;40;cesta;IND_CREW;SUMMER;false;"{""io""}";1900;Pelota baskijska – cesta (wiklinowy kosz: cesta punta, remonte), zwykle pary, IO 1900: jedyny mecz Hiszpania – Francja skreślony (Francja wycofała się), Hiszpania zwycięzcą walkowerem – MKOl liczy jako oficjalne złoto dla Hiszpanii
+119;40;paleta;IND_CREW;SUMMER;false;"{""ioe"",""ik""}";1924;Pelota baskijska – paleta (drewniana łopatka, piłka skórzana lub gumowa), zwykle pary. Na Igrzyskach Panamerykańskich 1995, 2003, 2011, 2019, 2023
+120;40;ręką;IND_CREW;SUMMER;false;"{""ioe"",""ik""}";1924;Pelota baskijska – ręką w parach (pelota a mano). Na Igrzyskach Panamerykańskich 1995, 2003, 2011
+121;40;frontenis;IND_CREW;SUMMER;false;"{""ioe"",""ik""}";1968;Pelota baskijska – frontenis (rakieta i gumowa piłka), pary. Na Igrzyskach Panamerykańskich 1995, 2003, 2011, 2019, 2023
+122;40;ręką indywidualnie;INDIVIDUAL;SUMMER;false;"{""ioe"",""ik""}";1992;Pelota baskijska – ręką indywidualnie (mano individual). Na Igrzyskach Panamerykańskich 1995, 2003, 2011, 2019
+123;41;Pétanque;INDIVIDUAL;SUMMER;false;"{""wg""}";;Pétanque – rzut od dołu z koła, stopy razem
+124;42;drużynowo;TEAM;SUMMER;false;"{""io"",""ia"",""id?"",""ie""}";1952;Pięciobój nowoczesny – drużynowo, IO 1952–1992, MŚ
+125;42;sztafeta;RELAY_CREW;SUMMER;false;"{""ie""}";;Pięciobój nowoczesny – sztafeta (dziś 2 zawodników: mężczyźni, kobiety, mieszana, dawniej 3), MŚ
+126;42;indywidualnie;INDIVIDUAL;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1912;Pięciobój nowoczesny – indywidualnie (bieg, pływanie, strzelanie, szermierka, jazda konna), IO od 1912
+127;42;tetrathlon;INDIVIDUAL;SUMMER;false;{};;Tetrathlon – bieg, pływanie, strzelanie, szermierka (UIPM)
+128;42;triathle;INDIVIDUAL;SUMMER;false;{};;Triathle – bieg, pływanie, strzelanie (UIPM), MŚ
+129;42;biathle;INDIVIDUAL;SUMMER;false;{};;Biathle – bieg i pływanie (UIPM), MŚ
+130;42;laser run;INDIVIDUAL;SUMMER;false;{};;Laser run – bieg ze strzelaniem (UIPM), MŚ
+131;42;beach triathle;INDIVIDUAL;BEACH;false;{};;Beach triathle – bieg, pływanie, strzelanie na plaży (UIPM, m.in. Azjatyckie Igrzyska Plażowe)
+132;42;pięciobój zimowy;INDIVIDUAL;WINTER;false;"{""ioe""}";1948;Pięciobój zimowy – bieg narciarski, zjazd, strzelanie, szermierka, jazda konna, pokaz IO 1948
+133;43;futsal;GAME;INDOOR;false;"{""ik""}";;Futsal FIFA – drużyny 5-osobowe. Na Azjatyckich Igrzyskach Halowych (od 2013 Halowych i Sztuk Walki) 2005, 2007, 2009, 2013, 2017
+134;43;Piłka nożna;GAME;SUMMER;false;"{""io"",""ia"",""idw"",""cla"",""fav""}";1900;Piłka nożna – drużyny 11-osobowe
+135;43;plażowa;GAME;BEACH;false;{};;Piłka nożna plażowa (beach soccer) – drużyny 5-osobowe
+136;44;futsal;GAME;INDOOR;false;"{""wg""}";;Futsal – drużyny 5-osobowe
+137;44;Piłka nożna;GAME;SUMMER;false;"{""ia""}";;Piłka nożna – drużyny 11-osobowe
+138;44;plażowa;GAME;BEACH;false;"{""wbg"",""ie""}";;Piłka nożna plażowa (beach soccer) – drużyny 5-osobowe
+139;45;Házená;GAME;SUMMER;false;"{""ia""}";;Házená (czeska piłka ręczna) – drużyny 7-osobowe
+140;46;11-osobowa;GAME;SUMMER;false;"{""io"",""ia"",""old""}";1936;Piłka ręczna 11-osobowa (field handball) – drużyny 11-osobowe, na otwartym boisku
+141;46;Piłka ręczna;GAME;SUMMER;false;"{""io"",""ia"",""idw""}";1972;Piłka ręczna – drużyny 7-osobowe
+142;46;plażowa;GAME;BEACH;false;"{""wg"",""wbg"",""ie""}";;Piłka ręczna plażowa (beach handball) – drużyny 4-osobowe
+143;46;na wózkach 6/7-osobowa;GAME;SUMMER;true;"{""ik""}";;Piłka ręczna na wózkach (wheelchair handball) – drużyny 6-osobowe (świat, Europa) i 7-osobowe (Ameryki)
+144;46;na wózkach;GAME;SUMMER;true;{};;Piłka ręczna na wózkach (wheelchair handball) – drużyny 4-osobowe
+145;47;Piłka rowerowa;GAME;SUMMER;false;"{""wg""}";;Piłka rowerowa (cycle-ball, Radball) – drużyny 2-osobowe
+146;47;Tor wyścig drużynowy na dochodzenie;TEAM;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1908;Kolarstwo torowe – wyścig drużynowy na dochodzenie (team pursuit, 4 zawodników)
+147;47;Szosa drużynowa jazda na czas 100 km;TEAM;SUMMER;false;"{""io"",""ia"",""fav""}";1960;Kolarstwo szosowe – drużynowa jazda na czas (4 zawodników), IO 1960–1992: 100 km
+148;47;Tor sprint drużynowy;RELAY;SUMMER;false;"{""io"",""ie""}";2000;Kolarstwo torowe – sprint drużynowy (3 zawodników, każdy prowadzi 1 okrążenie)
+149;47;Szosa sztafeta na czas 3+3;RELAY;SUMMER;false;"{""fav""}";;Kolarstwo szosowe – sztafeta na czas (2 grupy po 3 zawodników kolejno)
+150;47;Tor madison;RELAY_CREW;SUMMER;false;"{""io"",""ie""}";2000;Kolarstwo torowe – madison (pary, zawodnicy zmieniają się na trasie)
+151;48;Piłka wodna;GAME;SUMMER;false;"{""io"",""ia"",""wg"",""idw"",""ie""}";1900;Piłka wodna – drużyny 7-osobowe
+152;48;4×50 yd;RELAY;SUMMER;false;"{""io""}";1904;Pływanie – sztafeta 4×50 jardów stylem dowolnym (1904)
+153;48;4×200 dow;RELAY;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1908;Pływanie – sztafeta 4×200 m stylem dowolnym
+154;48;4×100 dow;RELAY;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1912;Pływanie – sztafeta 4×100 m stylem dowolnym
+155;48;4×100 zm;RELAY;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1960;Pływanie – sztafeta 4×100 m stylem zmiennym
+156;48;4×250 dow;RELAY;SUMMER;false;"{""ia""}";;Pływanie – sztafeta 4×250 m stylem dowolnym (1906)
+157;48;4×50 dow;RELAY;SUMMER;false;{};;Pływanie – sztafeta 4×50 m stylem dowolnym
+158;48;4×50 zm;RELAY;SUMMER;false;{};;Pływanie – sztafeta 4×50 m stylem zmiennym
+159;48;wody otwarte 4×1,5 km;RELAY;SUMMER;false;{};;Pływanie na wodach otwartych – sztafeta 4×1,5 km
+160;48;Piłka wodna plażowa;GAME;BEACH;false;"{""ik""}";;Piłka wodna plażowa (beach water polo) – drużyny 5-osobowe, w morzu. Na Azjatyckich Igrzyskach Plażowych 2008, 2010, 2014, 2016 (mężczyźni) i 2026 (jako 4x4, także kobiety)
+161;49;Pojedynki na pistolety;INDIVIDUAL;SUMMER;false;"{""ioe"",""cur""}";1908;Pojedynki na pistolety – IO 1906 (Ateny, strzelanie do manekinów, igrzyska nieuznawane przez MKOl), pokaz 1908 (Londyn, kule woskowe, przy Wystawie Francusko-Brytyjskiej)
+162;50;Polo;GAME;SUMMER;false;"{""io""}";1900;Polo – drużyny 4-osobowe, gra konna
+163;50;na arenie;GAME;SUMMER;false;{};;Polo na arenie (arena polo) – drużyny 3-osobowe, ogrodzony plac ok. 90 × 45 m, większa miękka piłka
+164;51;Polo rowerowe;GAME;SUMMER;false;"{""ioe""}";1908;Polo rowerowe (bicycle polo) – polo na rowerach, kij do polo, dziś drużyny 3-osobowe (hardcourt)
+165;52;w hali;TEAM;INDOOR;false;"{""wg"",""fas""}";;Przeciąganie liny w hali (TWIF)
+166;52;Przeciąganie liny;TEAM;SUMMER;false;"{""io"",""ia"",""wg"",""fas""}";1900;Przeciąganie liny (tug of war) – drużyny 8-osobowe
+167;53;9;GAME;SUMMER;false;"{""ik""}";;Rugby league 9 (rugby league nines) – drużyny 9-osobowe. Na Igrzyskach Pacyfiku 2019 (Apia) i 2023 (Honiara)
+168;53;Rugby league;GAME;SUMMER;false;{};;Rugby league (International Rugby League) – drużyny 13-osobowe
+169;53;na wózkach;GAME;SUMMER;true;{};;Rugby league na wózkach (wheelchair rugby league) – drużyny 5-osobowe, piłka jajowata
+170;54;Rugby union;GAME;SUMMER;false;"{""io"",""ia"",""old""}";1900;Rugby union (World Rugby) – drużyny 15-osobowe
+171;54;7;GAME;SUMMER;false;"{""io"",""wg"",""ie""}";2016;Rugby 7 (rugby sevens, World Rugby) – drużyny 7-osobowe
+172;55;drużynowo (team regu);GAME;SUMMER;false;"{""ik""}";;Sepak takraw drużynowo (team regu) – mecz trzech różnych trójek (regu), wygrywa drużyna z 2 zwycięstwami. Na Igrzyskach Azjatyckich
+173;55;kwadrant;GAME;SUMMER;false;"{""ik""}";;Sepak takraw kwadrant (quadrant) – drużyny 4-osobowe. Na Igrzyskach Azjatyckich od 2018
+174;55;Sepak takraw;GAME;SUMMER;false;"{""ik""}";;Sepak takraw (regu) – drużyny 3-osobowe, siatkonoga z rattanową piłką. Na Igrzyskach Azjatyckich od 1990
+175;55;debel;GAME_CREW;SUMMER;false;"{""ik""}";;Sepak takraw debel (doubles) – drużyny 2-osobowe. Na Igrzyskach Azjatyckich
+176;55;plażowy;GAME;BEACH;false;"{""ik""}";;Sepak takraw plażowy (regu) – drużyny 3-osobowe, na piasku. Na Azjatyckich Igrzyskach Plażowych 2008–2016
+177;56;Siatkówka;GAME;SUMMER;false;"{""io"",""ia"",""idw"",""ie""}";1964;Siatkówka – drużyny 6-osobowe
+178;56;plażowa 4x4;GAME;BEACH;false;"{""wbg""}";;Siatkówka plażowa 4x4 – drużyny 4-osobowe
+179;56;plażowa;GAME_CREW;BEACH;false;"{""io"",""wg"",""idw"",""ie""}";1996;Siatkówka plażowa – pary (drużyny 2-osobowe)
+180;56;na śniegu;GAME;WINTER;false;{};;Siatkówka na śniegu (snow volleyball) – drużyny 3-osobowe
+181;57;baloniarstwo;IND_CREW;SUMMER;false;"{""ioe""}";1900;Baloniarstwo – konkursy balonów (IO 1900 Paryż)
+182;57;lotnictwo;INDIVIDUAL;SUMMER;false;"{""io""}";1936;Lotnictwo – nagroda olimpijska za osiągnięcia lotnicze (IO 1936)
+183;57;szybownictwo;INDIVIDUAL;SUMMER;false;"{""ioe"",""wg""}";1936;Szybownictwo – pokaz na IO 1936 (Berlin)
+184;58;Sporty ratownicze;INDIVIDUAL;SUMMER;false;"{""ioe"",""wg"",""cur""}";1900;Sporty ratownicze – pokaz na IO 1900 (Paryż, 12 konkurencji, wyniki nieznane)
+185;59;Formuła 1 konstruktorzy;TEAM;SUMMER;false;{};;Formuła 1 – klasyfikacja drużynowa (konstruktorów)
+186;59;Wyścigi samochodowe;IND_CREW;SUMMER;false;"{""ioe""}";1900;Wyścigi samochodowe – pokaz na IO 1900 (Paryż – Tuluza – Paryż) i 1936 (rajd gwiaździsty do Berlina)
+187;59;Rajdy samochodowe;IND_CREW;SUMMER;false;"{""ioe""}";1936;Rajdy samochodowe – pokaz na IO 1936 (rajd gwiaździsty do Berlina)
+188;59;Formuła 1 kierowcy;INDIVIDUAL;SUMMER;false;{};;Formuła 1 – klasyfikacja indywidualna (kierowców)
+189;60;Sporty strażackie;TEAM;SUMMER;false;"{""ioe"",""cur""}";1900;Sporty strażackie – pokaz na IO 1900 (Paryż, Bois de Vincennes)
+190;61;Strzelanie z armaty;IND_CREW;SUMMER;false;"{""ioe"",""cur""}";1900;Strzelanie z armaty (IO 1900 Paryż: 17 konkurencji, tylko Francuzi. Brak wyników dla pozostałych 16 konkurencji)
+191;62;drużynowe;TEAM;SUMMER;false;{};;Szachy – drużynowo – olimpiada szachowa od 1927 (kobiety od 1957)
+192;62;Szachy;INDIVIDUAL;SUMMER;false;"{""ioe""}";2000;Szachy – pokaz na IO 2000 (Sydney, Anand – Szirow), nieoficjalne olimpiady szachowe przy IO 1924 (Paryż) i 1936 (Monachium), 2. olimpiada FIDE w Hadze w czasie IO 1928
+193;62;klasyczne;INDIVIDUAL;SUMMER;false;{};;Szachy – szachy klasyczne – MŚ od 1886 (kobiety od 1927)
+194;62;szybkie;INDIVIDUAL;SUMMER;false;{};;Szachy – szachy szybkie – MŚ od 1988 (FIDE regularnie od 2012)
+195;62;błyskawiczne;INDIVIDUAL;SUMMER;false;{};;Szachy – szachy błyskawiczne – MŚ FIDE od 2006
+196;62;Freestyle;INDIVIDUAL;SUMMER;false;{};;Szachy – Freestyle (szachy Fischera, 960) – MŚ od 2026
+197;62;PCA;INDIVIDUAL;SUMMER;false;{};;Szachy – PCA – klasyczna linia mistrzów świata poza FIDE 1993–2006
+198;63;drużynowo;TEAM;SUMMER;false;{};;Tenis – drużynowo (Puchar Davisa, Puchar Billie Jean King)
+199;63;debel;IND_CREW;SUMMER;false;"{""io""}";1896;Tenis – debel, IO 1896–1924 i od 1988
+200;63;singiel;INDIVIDUAL;SUMMER;false;"{""io"",""ia""}";1896;Tenis – singiel, IO 1896–1924 i od 1988
+201;64;drużynowo;TEAM;SUMMER;false;"{""io"",""ie""}";2008;Tenis stołowy – drużynowo, IO od 2008
+202;64;debel;IND_CREW;SUMMER;false;"{""io"",""ie""}";1988;Tenis stołowy – debel, IO 1988–2004 (mikst od 2020)
+203;64;singiel;INDIVIDUAL;SUMMER;false;"{""io"",""ie""}";1988;Tenis stołowy – singiel, IO od 1988
+204;65;sztafeta;RELAY;SUMMER;false;"{""io"",""ie""}";2020;Triathlon – sztafeta (4 zawodników, każdy: pływanie + rower + bieg)
+205;65;duathlon sztafeta;RELAY;SUMMER;false;"{""wg""}";;Duathlon – sztafeta mieszana (World Triathlon)
+206;65;aquathlon sztafeta;RELAY;SUMMER;false;{};;Aquathlon – sztafeta mieszana (World Triathlon)
+207;65;indywidualnie;INDIVIDUAL;SUMMER;false;"{""io"",""wg"",""idw"",""ie""}";2000;Triathlon – indywidualnie, IO od 2000
+208;66;Ultimate;GAME;SUMMER;false;"{""wg""}";;Ultimate (ultimate frisbee) – drużyny 7-osobowe, bezkontaktowe
+209;66;plażowe;GAME;BEACH;false;{};;Ultimate plażowe (beach ultimate) – drużyny 5-osobowe
+210;67;Wędkarstwo;INDIVIDUAL;SUMMER;false;"{""ioe"",""cur""}";1900;Wędkarstwo – zawody przy IO 1900 (Paryż, Sekwana, ok. 600 wędkarzy), nieuznawane przez MKOl
+211;68;Wyścigi gołębi;TEAM;SUMMER;false;"{""ioe"",""cur""}";1900;Wyścigi gołębi – przy IO 1900 (Paryż, 6 lotów z Vincennes, 7721 gołębi), klasyfikowane towarzystwa gołębiarskie, bez zwycięzców
+212;69;styl klasyczny drużynowo;TEAM;SUMMER;false;{};;Zapasy – styl klasyczny drużynowo (Puchar Świata, ligi klubowe)
+213;69;styl wolny drużynowo;TEAM;SUMMER;false;{};;Zapasy – styl wolny drużynowo (Puchar Świata, ligi klubowe)
+214;69;Zapasy;INDIVIDUAL;SUMMER;false;"{""io"",""ie""}";1896;Zapasy – indywidualnie (styl klasyczny IO od 1896, wolny od 1904)
+215;70;letni, nartorolki;RELAY;SUMMER;false;{};;Biathlon letni – sztafeta mieszana na nartorolkach (letnie MŚ 2008–2018)
+216;70;letni, super sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – super sprint
+217;70;letni, sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – sprint
+218;70;letni, bieg pościgowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – bieg pościgowy
+219;70;letni, bieg masowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni na nartorolkach – bieg masowy
+220;70;letni, bieg;RELAY;SUMMER;false;{};;Biathlon letni – sztafeta biegowa, cross (letnie MŚ: M i K 1997–2005, mieszana 2006–2007)
+221;70;letni cross, sprint;INDIVIDUAL;SUMMER;false;{};;Biathlon letni, cross – sprint
+222;70;letni cross, bieg pościgowy;INDIVIDUAL;SUMMER;false;{};;Biathlon letni, cross – bieg pościgowy
+223;70;bieg drużynowy;TEAM;WINTER;false;"{""fav""}";;Biathlon – bieg drużynowy (4 zawodników biegnie razem)
+224;70;4×6/7,5;RELAY;WINTER;false;"{""io"",""fav""}";1968;Biathlon – sztafeta 4×6 km (K) / 4×7,5 km (M)
+225;70;2×2;RELAY_CREW;WINTER;false;"{""fav""}";;Biathlon – sztafeta krótka / sprinterska (2 zawodników × 2 odcinki)
+226;70;bieg indywidualny;INDIVIDUAL;WINTER;false;"{""io""}";1960;Biathlon – bieg indywidualny 20 km (M) / 15 km (K), IO od 1960
+227;70;sprint;INDIVIDUAL;WINTER;false;"{""io""}";1980;Biathlon – sprint 10 km (M) / 7,5 km (K), IO od 1980
+228;70;bieg pościgowy;INDIVIDUAL;WINTER;false;"{""io""}";2002;Biathlon – bieg pościgowy 12,5 km (M) / 10 km (K), IO od 2002
+229;70;bieg masowy;INDIVIDUAL;WINTER;false;"{""io""}";2006;Biathlon – bieg masowy 15 km (M) / 12,5 km (K), IO od 2006
+230;70;super sprint;INDIVIDUAL;WINTER;false;{};;Biathlon – super sprint (kwalifikacja + finał ze startu wspólnego)
+231;70;krótki bieg indywidualny;INDIVIDUAL;WINTER;false;{};;Biathlon – krótki bieg indywidualny 15 km (M) / 12,5 km (K), PŚ od 2024
+232;71;Skoki letnie druż. 90;TEAM;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – konkurs drużynowy na skoczni normalnej (4 zawodników), FIS Grand Prix (Hinterzarten 2004–2015, mieszany 2013)
+233;71;Skoki letnie druż. 120;TEAM;SUMMER;false;{};;Skoki narciarskie letnie (igielit) – konkurs drużynowy na skoczni dużej (4 zawodników), FIS Grand Prix od 1994, mieszany od 2012
+234;71;Skoki letnie pary 120;TEAM_CREW;SUMMER;false;{};;Skoki narciarskie letnie (igielit) – konkurs par (super team), skocznia duża, FIS Grand Prix od 2025
+235;71;Skoki letnie ind. 90;INDIVIDUAL;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – indywidualnie, skocznia normalna, FIS Grand Prix (kobiety od 2012)
+236;71;Skoki letnie ind. 120;INDIVIDUAL;SUMMER;false;"{""ie""}";;Skoki narciarskie letnie (igielit) – indywidualnie, skocznia duża, FIS Grand Prix od 1994
+237;71;Trawiaste slalom;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – slalom, MŚ FIS od 1979
+238;71;Trawiaste slalom gigant;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – slalom gigant, MŚ FIS od 1979
+239;71;Trawiaste supergigant;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – supergigant, MŚ FIS
+240;71;Trawiaste superkombinacja;INDIVIDUAL;SUMMER;false;{};;Narciarstwo trawiaste – superkombinacja, MŚ FIS
+241;71;Skoki druż. 120;TEAM;WINTER;false;"{""io"",""idw""}";1988;Skoki narciarskie – konkurs drużynowy na skoczni dużej (4 zawodników), MŚ mężczyzn od 1978 (1978 i 1984 Engelberg liczone jak zwykłe MŚ), mieszane od 2025, IO mężczyzn 1988–2022
+242;71;Skoki druż. 90;TEAM;WINTER;false;"{""io""}";2022;Skoki narciarskie – konkurs drużynowy na skoczni normalnej (4 zawodników), MŚ: mężczyźni 2001, 2005, 2011, kobiety od 2019, mieszane 2013–2023, IO mieszane od 2022
+243;71;Skoki druż. 200;TEAM;WINTER;false;{};;Skoki narciarskie – konkurs drużynowy na skoczni mamuciej (4 zawodników), MŚ w lotach od 2004
+244;71;Skoki pary 120;TEAM_CREW;WINTER;false;"{""io""}";2026;Skoki narciarskie – konkurs par (super team, 2 zawodników), skocznia duża, IO od 2026
+245;71;Skoki ind. 90;INDIVIDUAL;WINTER;false;"{""io""}";1924;Skoki narciarskie – indywidualnie, skocznia normalna (od 1924 jedyna, dawniej mała, ok. 40–100 m), IO od 1924
+246;71;Skoki ind. 120;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1964;Skoki narciarskie – indywidualnie, skocznia duża (wprowadzona w latach 60.), IO od 1964
+247;71;Skoki ind. 200;INDIVIDUAL;WINTER;false;{};;Skoki narciarskie – indywidualnie, skocznia mamucia (loty), MŚ w lotach od 1972
+248;71;Kombinacja n. drużynowo 4×5 km;RELAY;WINTER;false;"{""io"",""idw""}";1988;Kombinacja norweska – drużynowo (skoki + sztafeta biegowa 4×5 km)
+249;71;Kombinacja n. sprint drużynowy 2×7,5 km;RELAY_CREW;WINTER;false;"{""io""}";2026;Kombinacja norweska – sprint drużynowy (2 zawodników, bieg 2×7,5 km), MŚ od 2013, IO 2026
+250;71;Kombinacja n. indywidualnie;INDIVIDUAL;WINTER;false;"{""io""}";1924;Kombinacja norweska – indywidualnie (Gundersen: skoki + bieg 18 km do 1952, 15 km 1956–2006, 10 km od 2010), IO od 1924
+251;71;Kombinacja n. sprint;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2002;Kombinacja norweska – sprint (skok + bieg 7,5 km), IO 2002–2006
+252;71;Kombinacja n. start masowy;INDIVIDUAL;WINTER;false;{};;Kombinacja norweska – start masowy (bieg 10 km przed skokami), MŚ 2009
+253;71;Biegi sztafeta 4×5/10;RELAY;WINTER;false;"{""io""}";1936;Biegi narciarskie – sztafeta (4 zawodników: 2 odcinki stylem klasycznym, 2 dowolnym)
+254;71;Biegi sztafeta w parach;RELAY_CREW;WINTER;false;"{""io"",""idw""}";2006;Biegi narciarskie – sztafeta w parach (2 zawodników na zmianę), IDW 2000: 15 km M / 12 km K, od 2005 (MŚ) i 2006 (IO) jako sprint drużynowy, 2×3 po ok. 1,5 km
+255;71;Biegi indywidualnie;INDIVIDUAL;WINTER;false;"{""io""}";1924;Biegi narciarskie – bieg indywidualny (start interwałowy), IO od 1924 (18 i 50 km), dystans zależny od imprezy
+256;71;Biegi bieg łączony;INDIVIDUAL;WINTER;false;"{""io""}";1992;Biegi narciarskie – bieg łączony / skiathlon (połowa klasycznie, połowa dowolnie), IO od 1992
+257;71;Biegi sprint;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2002;Biegi narciarskie – sprint indywidualny (ok. 1,2–1,8 km), IO od 2002
+258;71;Biegi start masowy;INDIVIDUAL;WINTER;false;"{""io""}";2002;Biegi narciarskie – start masowy (np. 30 km K / 50 km M), MŚ od 2003, IO od 2006
+259;71;Alpejskie zawody drużynowe;TEAM;WINTER;false;"{""io""}";2018;Narciarstwo alpejskie – zawody drużynowe mieszane (slalom równoległy, mecze drużyn), IO 2018–2022
+260;71;Alpejskie kombinacja drużynowa;TEAM_CREW;WINTER;false;"{""io""}";2026;Narciarstwo alpejskie – kombinacja drużynowa (2 zawodników: zjazd + slalom, suma czasów), IO od 2026
+261;71;Alpejskie (super)kombinacja;INDIVIDUAL;WINTER;false;"{""io""}";1936;Narciarstwo alpejskie – kombinacja (zjazd + slalom), na IO 2010–2018 jako superkombinacja, IO od 1936
+262;71;Alpejskie slalom;INDIVIDUAL;WINTER;false;"{""io""}";1948;Narciarstwo alpejskie – slalom, IO od 1948
+263;71;Alpejskie zjazd;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1948;Narciarstwo alpejskie – zjazd, IO od 1948
+264;71;Alpejskie slalom gigant;INDIVIDUAL;WINTER;false;"{""io""}";1952;Narciarstwo alpejskie – slalom gigant, IO od 1952
+265;71;Alpejskie supergigant;INDIVIDUAL;WINTER;false;"{""io""}";1988;Narciarstwo alpejskie – supergigant (super-G), PŚ od 1982/83, MŚ od 1987, IO od 1988
+266;71;Alpejskie zawody równoległe;INDIVIDUAL;WINTER;false;{};;Narciarstwo alpejskie – zawody równoległe indywidualne, MŚ 2021–2023
+267;71;Skoki akrobatyczne drużynowe;TEAM;WINTER;false;"{""io""}";2022;Narciarstwo dowolne – skoki akrobatyczne drużynowe mieszane (3 zawodników, suma not), IO od 2022
+268;71;Dowolne balet narciarski;INDIVIDUAL;WINTER;false;"{""ioe""}";1988;Narciarstwo dowolne – balet narciarski (acro), pokaz IO 1988 i 1992, MŚ do 1999
+269;71;Dowolne jazda po muldach;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1992;Narciarstwo dowolne – jazda po muldach, pokaz IO 1988, IO od 1992
+270;71;Dowolne skoki akrobatyczne;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1994;Narciarstwo dowolne – skoki akrobatyczne indywidualnie, pokaz IO 1988, IO od 1994
+271;71;Dowolne ski cross;INDIVIDUAL;WINTER;false;"{""io""}";2010;Narciarstwo dowolne – ski cross (zjazd po 4 zawodników), IO od 2010
+272;71;Dowolne halfpipe;INDIVIDUAL;WINTER;false;"{""io""}";2014;Narciarstwo dowolne – halfpipe (rynna), IO od 2014
+273;71;Dowolne slopestyle;INDIVIDUAL;WINTER;false;"{""io""}";2014;Narciarstwo dowolne – slopestyle (tor z poręczami i skoczniami), IO od 2014
+274;71;Dowolne big air;INDIVIDUAL;WINTER;false;"{""io""}";2022;Narciarstwo dowolne – big air (jeden duży skok), IO od 2022
+275;71;Dowolne muldy podwójne;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2026;Narciarstwo dowolne – muldy podwójne (dual moguls), MŚ od 1999, IO 2026
+276;71;Snowboard drużynowo równoległy;TEAM;WINTER;false;{};;Snowboard – drużynowe zawody równoległe, MŚ
+277;71;Snowboard cross drużynowy;RELAY_CREW;WINTER;false;"{""io""}";2022;Snowboard – snowboard cross drużynowy mieszany (zawodnik i zawodniczka kolejno), IO od 2022
+278;71;Snowboard halfpipe;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1998;Snowboard – halfpipe (rynna), IO od 1998
+279;71;Snowboard slalom gigant;INDIVIDUAL;WINTER;false;"{""io""}";1998;Snowboard – slalom gigant, IO 1998
+280;71;Snowboard slalom gigant równoległy;INDIVIDUAL;WINTER;false;"{""io""}";2002;Snowboard – slalom gigant równoległy (PGS), IO od 2002
+281;71;Snowboard cross;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";2006;Snowboard – snowboard cross (zjazd po 4 zawodników), IO od 2006
+282;71;Snowboard slalom równoległy;INDIVIDUAL;WINTER;false;"{""io""}";2014;Snowboard – slalom równoległy (PSL), IO 2014
+283;71;Snowboard slopestyle;INDIVIDUAL;WINTER;false;"{""io""}";2014;Snowboard – slopestyle (tor z poręczami i skoczniami), IO od 2014
+284;71;Snowboard big air;INDIVIDUAL;WINTER;false;"{""io""}";2018;Snowboard – big air (jeden duży skok), IO od 2018
+285;71;Snowboard supergigant;INDIVIDUAL;WINTER;false;"{""idw""}";;Snowboard – supergigant (konkurencja z lat 90., m.in. zimowe IDW 2000)
+286;71;Telemark drużynowo;TEAM;WINTER;false;{};;Telemark – drużynowy sprint równoległy, MŚ FIS
+287;71;Telemark sprint równoległy;INDIVIDUAL;WINTER;false;{};;Telemark – sprint równoległy (dwóch zawodników obok siebie), MŚ FIS
+288;71;Telemark sprint;INDIVIDUAL;WINTER;false;{};;Telemark – sprint (krótsza trasa classic), MŚ FIS
+289;71;Telemark classic;INDIVIDUAL;WINTER;false;{};;Telemark – classic (bramki, skok, odcinek łyżwowy), MŚ FIS
+290;71;Narciarstwo szybkie (KL);INDIVIDUAL;WINTER;false;"{""ioe""}";1992;Narciarstwo szybkie (KL – kilomètre lancé, pomiar prędkości na odcinku po rozbiegu), pokaz IO 1992
+291;72;Alpinizm;TEAM;WINTER;false;"{""io"",""fas""}";1924;Alpinizm – nagroda olimpijska za wyprawy (Prix olympique d'alpinisme): ZIO 1924, IO 1932 i 1936
+292;73;rink bandy;GAME;INDOOR;false;{};;Rink bandy – drużyny 6-osobowe, bandy na lodowisku hokejowym z hokejowymi bramkami
+293;73;Bandy;GAME;WINTER;false;"{""iod"",""ik""}";1952;Bandy – drużyny 11-osobowe, hokej z piłką na dużym lodowisku. Na Zimowych Igrzyskach Azjatyckich 2011 (Ałmaty)
+294;74;czwórki;IND_CREW;WINTER;false;"{""io"",""idw""}";1924;Bobsleje – czwórki (4 zawodników)
+295;74;piątki;IND_CREW;WINTER;false;"{""io""}";1928;Bobsleje – piątki (5 zawodników), IO 1928
+296;74;dwójki;IND_CREW;WINTER;false;"{""io"",""idw""}";1932;Bobsleje – dwójki (2 zawodników)
+297;74;monobob;INDIVIDUAL;WINTER;false;"{""io""}";2022;Bobsleje – monobob (1 zawodnik), konkurencja indywidualna, IO od 2022 (kobiety)
+298;74;Skeleton drużynowy;TEAM_CREW;WINTER;false;"{""io""}";2026;Skeleton – drużyna mieszana (zawodnik i zawodniczka, suma czasów), IO od 2026
+299;74;skeleton indywidualnie;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1928;Skeleton – indywidualnie, IO 1928, 1948 i od 2002
+300;74;para bobsleje;INDIVIDUAL;WINTER;true;{};;Bobsleje para (monobob para, prowadzi IBSF)
+301;75;Curling;GAME;WINTER;false;"{""io""}";1924;Curling – drużyny 4-osobowe
+302;75;pary;GAME_CREW;WINTER;false;"{""io""}";2018;Curling – pary (doubles)
+303;75;na wózkach;GAME;WINTER;true;"{""par""}";2006;Curling na wózkach (wheelchair curling) – drużyny 4-osobowe, paraolimpijski
+304;75;na wózkach, pary;GAME_CREW;WINTER;true;"{""par""}";2026;Curling na wózkach (wheelchair curling) – pary, paraolimpijski
+305;76;Curling bawarski (Eisstock);GAME;WINTER;false;"{""ioe""}";1936;Curling bawarski (Eisstock, ice stock sport) – drużyny 4-osobowe
+306;76;strzelanie do celu drużynowo;TEAM;WINTER;false;{};;Curling bawarski (Eisstock) – strzelanie do celu drużynowo, pokaz IO 1964
+307;76;strzelanie na odległość drużynowo;TEAM;WINTER;false;{};;Curling bawarski (Eisstock) – strzelanie na odległość drużynowo, pokaz IO 1936
+308;76;strzelanie do celu indywidualnie;INDIVIDUAL;WINTER;false;"{""ioe""}";1936;Curling bawarski (Eisstock) – strzelanie do celu indywidualnie, pokaz IO 1964
+309;76;strzelanie na odległość indywidualnie;INDIVIDUAL;WINTER;false;"{""ioe""}";1936;Curling bawarski (Eisstock) – strzelanie na odległość indywidualnie, pokaz IO 1936 i 1964
+310;77;inline;GAME;INDOOR;false;{};;Hokej inline IIHF (MŚ 1996–2017), hala
+311;77;Hokej na lodzie;GAME;WINTER;false;"{""io"",""idw"",""cla"",""fav""}";1920;Hokej na lodzie – drużyny 6-osobowe
+312;77;3x3;GAME;WINTER;false;{};;Hokej na lodzie 3x3 – drużyny 3 na 3. Zimowe IOM 2020 Lozanna (drużyny mieszane z zawodników różnych krajów) i 2024 Gangwon (reprezentacje, mężczyźni i kobiety)
+313;78;Figurowe zawody drużynowe;TEAM;WINTER;false;"{""io""}";2014;Łyżwiarstwo figurowe – zawody drużynowe (soliści, solistki, pary i taniec, suma punktów), IO od 2014
+314;78;Figurowe łyżwiarstwo synchroniczne;TEAM;WINTER;false;{};;Łyżwiarstwo synchroniczne (16 osób na lodzie), MŚ od 2000
+315;78;Figurowe pary sportowe;IND_CREW;WINTER;false;"{""io"",""idw""}";1908;Łyżwiarstwo figurowe – pary sportowe, IO od 1908
+316;78;Figurowe taniec na lodzie;IND_CREW;WINTER;false;"{""io"",""idw""}";1976;Łyżwiarstwo figurowe – taniec na lodzie (pary), IO od 1976
+317;78;Figurowe figury specjalne;INDIVIDUAL;WINTER;false;"{""io""}";1908;Łyżwiarstwo figurowe – figury specjalne, IO 1908
+318;78;Figurowe soliści / solistki;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1908;Łyżwiarstwo figurowe – soliści / solistki, IO od 1908
+319;78;Łyżwiarstwo bieg drużynowy;TEAM;WINTER;false;"{""io""}";2006;Łyżwiarstwo szybkie – bieg drużynowy (team pursuit, 3 zawodników)
+320;78;Łyżwiarstwo sprint drużynowy;RELAY;WINTER;false;{};;Łyżwiarstwo szybkie – sprint drużynowy (3 zawodników, każdy prowadzi okrążenie), MŚ od 2019
+321;78;Łyżwiarstwo 10 000 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 10000 m, IO od 1924
+322;78;Łyżwiarstwo 500 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 500 m, IO od 1924
+323;78;Łyżwiarstwo 1500 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 1500 m, IO od 1924
+324;78;Łyżwiarstwo 5000 m;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – 5000 m, IO od 1924
+325;78;Łyżwiarstwo wielobój;INDIVIDUAL;WINTER;false;"{""io""}";1924;Łyżwiarstwo szybkie – wielobój (MŚ od 1889/1893), IO 1924
+326;78;Łyżwiarstwo 1000 m;INDIVIDUAL;WINTER;false;"{""io""}";1960;Łyżwiarstwo szybkie – 1000 m, IO od 1976 (K od 1960)
+327;78;Łyżwiarstwo 3000 m;INDIVIDUAL;WINTER;false;"{""io""}";1960;Łyżwiarstwo szybkie – 3000 m, IO od 1960 (K)
+328;78;Łyżwiarstwo bieg masowy;INDIVIDUAL;WINTER;false;"{""io""}";2018;Łyżwiarstwo szybkie – bieg masowy, IO od 2018
+329;78;Łyżwiarstwo wielobój sprinterski;INDIVIDUAL;WINTER;false;{};;Łyżwiarstwo szybkie – wielobój sprinterski, MŚ od 1970
+330;78;Short track sztafeta;RELAY;WINTER;false;"{""io"",""idw""}";1988;Short track – sztafeta 3000 m (K) / 5000 m (M) / 2000 m (mieszana)
+331;78;Short track 500 m;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1992;Short track – 500 m, pokaz IO 1988, IO od 1992 (K) / 1994 (M)
+332;78;Short track 1000 m;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1992;Short track – 1000 m, pokaz IO 1988, IO od 1992 (M) / 1994 (K)
+333;78;Short track 1500 m;INDIVIDUAL;WINTER;false;"{""io""}";2002;Short track – 1500 m, pokaz IO 1988, IO od 2002
+334;79;Narciarstwo na orientację;INDIVIDUAL;WINTER;false;{};;Narciarstwo na orientację (ski-O) – bieg narciarski z mapą przez punkty kontrolne
+335;80;Patrol wojskowy;TEAM;WINTER;false;"{""io"",""fas""}";1924;Patrol wojskowy (military patrol) – bieg narciarski ze strzelaniem (4 zawodników), IO 1924, pokazowo 1928, 1936, 1948
+336;81;Ringette;GAME;WINTER;false;{};;Ringette – gra zespołowa na lodzie (kij bez łopatki, gumowy pierścień), MŚ od 1990
+337;82;sztafeta drużynowa;RELAY;WINTER;false;"{""io""}";2014;Saneczkarstwo – sztafeta drużynowa (jedynki K, jedynki M i dwójki kolejno, od 2026 także dwójki K, zmiana przez dotknięcie tablicy na mecie), IO od 2014
+338;82;dwójki;IND_CREW;WINTER;false;"{""io"",""idw""}";1964;Saneczkarstwo – dwójki (2 zawodników na jednych sankach), IO od 1964, kobiety od 2026
+339;82;sprint dwójki;IND_CREW;WINTER;false;{};;Saneczkarstwo – sprint dwójki (skrócony tor), MŚ od 2016
+340;82;jedynki;INDIVIDUAL;WINTER;false;"{""io"",""idw""}";1964;Saneczkarstwo – jedynki, IO od 1964
+341;82;sprint jedynki;INDIVIDUAL;WINTER;false;{};;Saneczkarstwo – sprint jedynki (skrócony tor), MŚ od 2016
+342;82;tory naturalne sztafeta;RELAY;WINTER;false;{};;Saneczkarstwo na torach naturalnych – sztafeta drużynowa, MŚ od 2001
+343;82;tory naturalne dwójki;IND_CREW;WINTER;false;{};;Saneczkarstwo na torach naturalnych – dwójki, MŚ od 1979
+344;82;tory naturalne jedynki;INDIVIDUAL;WINTER;false;{};;Saneczkarstwo na torach naturalnych – jedynki, MŚ od 1979
+345;83;long distance;TEAM;WINTER;false;{};;Skialpinizm – long distance (drużyny, osobne MŚ)
+346;83;sztafeta;RELAY_CREW;WINTER;false;"{""io""}";2026;Skialpinizm – sztafeta: dziś mieszana (zawodniczka i zawodnik, po 2 odcinki), IO od 2026, wcześniej na MŚ sztafety mężczyzn i kobiet
+347;83;pary;IND_CREW;WINTER;false;{};;Skialpinizm – zawody par (para idzie razem całą trasę), MŚ
+348;83;sprint;INDIVIDUAL;WINTER;false;"{""io""}";2026;Skialpinizm – sprint, IO od 2026
+349;83;vertical;INDIVIDUAL;WINTER;false;{};;Skialpinizm – vertical (tylko podejście), MŚ
+350;83;bieg indywidualny;INDIVIDUAL;WINTER;false;{};;Skialpinizm – bieg indywidualny, MŚ
+351;84;skijöring konny;INDIVIDUAL;WINTER;false;"{""ioe""}";1928;Skijöring konny – narciarz ciągnięty przez konia bez jeźdźca, pokaz IO 1928
+352;84;psi zaprzęg;INDIVIDUAL;WINTER;false;"{""ioe""}";1932;Psi zaprzęg – wyścig zaprzęgów (maszer na saniach), pokaz IO 1932
+353;84;skijöring psi;INDIVIDUAL;WINTER;false;{};;Skijöring psi – narciarz ciągnięty przez psa (IFSS)
+354;85;Narciarstwo para;INDIVIDUAL;WINTER;true;"{""ioe"",""par""}";1984;Narciarstwo para – slalom gigant i biegi (pokazy ZIO 1984 i 1988), paraolimpijskie
+355;86;Hokej na sledgach;GAME;WINTER;true;"{""par""}";1994;Hokej na sledgach (para ice hockey) – drużyny 6-osobowe, paraolimpijski
+356;87;Amp futbol;GAME;SUMMER;true;"{""ie""}";;Amp futbol (amputee football) – drużyny 7-osobowe: 6 w polu po amputacji nogi, o kulach, bramkarz po amputacji ręki, IE 2023
+357;88;Goalball (3 os.);GAME;SUMMER;true;"{""par""}";1972;Goalball – drużyny 3-osobowe, paraolimpijski, dla niewidomych
+358;88;Piłka nożna (5 os.);GAME;SUMMER;true;"{""par""}";2004;Piłka nożna dla niewidomych (blind football) – drużyny 5-osobowe, paraolimpijska
+359;88;Torball (3 os.);GAME;SUMMER;true;{};;Torball – drużyny 3-osobowe, dla niewidomych, piłka z dzwoneczkami przetaczana pod 3 linkami nad boiskiem
+360;89;7-osobowa;GAME;SUMMER;true;"{""par""}";1984;Piłka nożna CP (CP football) – drużyny 7-osobowe, zawodnicy z porażeniem mózgowym, paraolimpijska 1984–2016
+361;90;Koszykówka na wózkach;GAME;SUMMER;true;"{""par""}";1960;Koszykówka na wózkach (wheelchair basketball) – drużyny 5-osobowe, paraolimpijska
+362;90;3x3;GAME;SUMMER;true;{};;Koszykówka na wózkach 3x3 – drużyny 3-osobowe, jeden kosz
+363;91;wyścigi na wózkach;INDIVIDUAL;SUMMER;true;"{""ioe"",""par""}";1984;Wyścigi na wózkach – DEMO na IO 1984–2004 (1500 m M, 800 m K), paraolimpijskie od 1964
+364;92;Rugby na wózkach;GAME;SUMMER;true;"{""par"",""wg""}";1996;Rugby na wózkach (wheelchair rugby) – drużyny 4-osobowe, paraolimpijskie
+365;93;na siedząco;GAME;SUMMER;true;"{""par""}";1976;Siatkówka na siedząco (sitting volleyball) – drużyny 6-osobowe, paraolimpijska
+366;93;na stojąco;GAME;SUMMER;true;"{""par""}";1976;Siatkówka na stojąco (standing volleyball) – drużyny 6-osobowe, paraolimpijska 1976–2000
+367;93;plażowa;GAME;BEACH;true;{};;Siatkówka plażowa para (Beach ParaVolley) – drużyny 3-osobowe, na stojąco, na piasku

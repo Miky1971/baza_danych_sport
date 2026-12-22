@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Badminton – drużynowo (Thomas Cup, Uber Cup, Sudirman Cup)</title>
+  <rect width="64" height="64" rx="10" fill="#1d4e89"/>
+  <g transform="rotate(-40 22 20)"><ellipse cx="22" cy="17" rx="6.5" ry="8.5" fill="none" stroke="#ffffff" stroke-width="2.2"/><line x1="18" y1="10.3" x2="18" y2="23.7" stroke="#ffffff" stroke-width="0.7"/><line x1="20" y1="8.9" x2="20" y2="25.1" stroke="#ffffff" stroke-width="0.7"/><line x1="22" y1="8.5" x2="22" y2="25.5" stroke="#ffffff" stroke-width="0.7"/><line x1="24" y1="8.9" x2="24" y2="25.1" stroke="#ffffff" stroke-width="0.7"/><line x1="26" y1="10.3" x2="26" y2="23.7" stroke="#ffffff" stroke-width="0.7"/><line x1="16.7" y1="12" x2="27.3" y2="12" stroke="#ffffff" stroke-width="0.7"/><line x1="15.7" y1="15" x2="28.3" y2="15" stroke="#ffffff" stroke-width="0.7"/><line x1="15.5" y1="18" x2="28.5" y2="18" stroke="#ffffff" stroke-width="0.7"/><line x1="16.3" y1="21" x2="27.7" y2="21" stroke="#ffffff" stroke-width="0.7"/><line x1="18.3" y1="24" x2="25.7" y2="24" stroke="#ffffff" stroke-width="0.7"/><path d="M22 25.5 L22 38" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 37 L22 44" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M41.5 29.5 L47 20 L55 26.5 L44.5 32.5 Z" fill="#ffffff"/>
+  <path d="M43 31 L51 23.2 M42.5 30.5 L48.6 21.6 M44 32 L53.4 25" fill="none" stroke="#1d4e89" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42.2" cy="32.2" r="3.2" fill="#ffffff"/>
+  <path d="M6 40 L6 58 M58 40 L58 58" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 40.5 L58 40.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#ffffff" stroke-width="0.7" opacity="0.8"><line x1="10" y1="41" x2="10" y2="48"/><line x1="14" y1="41" x2="14" y2="48"/><line x1="18" y1="41" x2="18" y2="48"/><line x1="22" y1="41" x2="22" y2="48"/><line x1="26" y1="41" x2="26" y2="48"/><line x1="30" y1="41" x2="30" y2="48"/><line x1="34" y1="41" x2="34" y2="48"/><line x1="38" y1="41" x2="38" y2="48"/><line x1="42" y1="41" x2="42" y2="48"/><line x1="46" y1="41" x2="46" y2="48"/><line x1="50" y1="41" x2="50" y2="48"/><line x1="54" y1="41" x2="54" y2="48"/><line x1="6" y1="44" x2="58" y2="44"/><line x1="6" y1="47.5" x2="58" y2="47.5"/></g>
+  <rect x="36.1" y="5" width="23.9" height="13" rx="3.5" fill="#f2a23a"/>
+  <text x="48.0" y="14.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.50" font-weight="bold" fill="#000000">druż.</text>
+</svg>

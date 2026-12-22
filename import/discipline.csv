@@ -1,63 +1,94 @@
-﻿id;name;fed_world;fed_world_old;fed_world_year;fed_europe;fed_europe_old;fed_europe_year;fed_poland;fed_poland_old;fed_poland_year;fed_poland_year_into_fed_world;fed_poland_year_into_fed_europe;note
-1;Klasyfikacja medalowa;;;;;;;;;;;;Umowna dyscyplina (bez federacji): klasyfikacja medalowa całej imprezy – igrzyska (wszystkie sporty) i zawody LA. Medale w result.score jako zł-sr-br, stan na dzień w competition.note.
-2;Baseball i softball;WBSC;"{""IBAF""}";1938;WBSC Europe;"{""CEB""}";1953;;;;;;
-3;Pesäpallo;IPA;;;;;;;;;;;
-4;Faustball;IFA;"{""IFV""}";1960;EFA;"{""EFV""}";2015;;;;;;
-5;Formuła 1;FIA;"{""AIACR""}";1904;;;;;;;;;
-6;Futbol amerykański;IFAF;;1998;IFAF Europe;"{""EFAF""}";1976;;;;;;
-7;Futbol australijski;AFL;"{""VFL"",""IAFC""}";1896;;;;;;;;;Dotyczy federacji krajowej Australii (brak federacji międzynarodowej), jako VFL (1896–1990) / federacja międzynarodowa, IAFC (International Australian Football Council), istniała w latach 1995–2002. Rozwiązano ją, bo AFL jej nie uznała.
-8;International Rules;GAA + AFL;;;;;;;;;;;Przepisy ustalają wspólnie GAA (Irlandia) i AFL (Australia), mecze Irlandia – Australia od 1967, seria International Rules od 1984 (brak osobnej federacji).
-9;Gry gaelickie;GAA;;1884;;;;;;;;;Dotyczy irlandzkiej GAA (Gaelic Athletic Association), która zarządza grami gaelickimi także poza Irlandią (brak osobnej federacji międzynarodowej).
-10;Gry gaelickie;Camogie Association;;1904;;;;;;;;;Dotyczy irlandzkiego Camogie Association (An Cumann Camógaíochta) – camogie, czyli hurling kobiet, ma osobne stowarzyszenie niż GAA (brak federacji międzynarodowej).
-11;Skater hockey;IISHF;;;;;;;;;;;IISHF = International Inline Skater Hockey Federation (skater hockey, inny związek niż World Skate).
-12;Sporty wrotkarskie;World Skate;"{""FIRS""}";1924;World Skate Europe;"{""CERS""}";;;;;;;
-13;Hokej na trawie;FIH;;1924;EHF;;1969;;;;;;
-14;Unihokej;IFF;;1986;;;;;;;;;
-15;Kaatsen;KNKB;;1897;;;;;;;;;Dotyczy federacji krajowej Holandii: KNKB (Koninklijke Nederlandse Kaatsbond), brak federacji międzynarodowej.
-16;Kabaddi;ACKFI;;1978;;;;;;;;;Dotyczy federacji krajowej Indii (Amateur Circle Kabaddi Federation of India), brak federacji międzynarodowej kabaddi okrężnego. Puchary Świata w kabaddi okrężnym 2010–2016 organizował rząd Pendżabu.
-17;Kabaddi;IKF;;2004;;;;;;;;;
-18;Kajakarstwo;ICF;"{""IRK""}";1924;ECA;;1993;;;;;;
-19;Kolarstwo;UCI;;1900;UEC;;1990;;;;;;
-20;Korfball;IKF;"{""IKB""}";1933;IKF Europe;;2011;;;;;;IKF Europe ponownie ustanowiona w X 2023
-21;Netball;World Netball;"{""IFNA"",""INF""}";1960;Europe Netball;;1989;;;;;;
-22;Koszykówka;FIBA;;1932;FIBA Europe;;1957;;;;;;
-23;Krykiet;ICC;;1909;ECC;;1997;;;;;;
-24;Lacrosse;World Lacrosse;"{""ILF"",""FIL""}";1974;European Lacrosse;"{""ELF""}";1995;;;;;;
-25;Lekkoatletyka;World Athletics;"{""IAAF""}";1912;European Athletics;"{""EAA""}";1969;PZLA;;1919;1921;1969;PZLA w IAAF od 1921 wg en.wikipedii (pl.wikipedia w tekście podaje 1919)
-26;Pelota baskijska;FIPV;;1929;;;;;;;;;
-27;Pięciobój nowoczesny;UIPM;;1948;;;;;;;;;
-28;Piłka nożna;UIAFA + FIEFF;;1909;;;;ZFP;;1911;1911;;Federacje historyczne niezależne od FIFA, połączone w jedną dyscyplinę (rok 1909 = założenie UIAFA): UIAFA – 1909–1912 (wg Olympedii rozwiązana 1913), rozgrywki amatorskie mężczyzn, FIEFF – federacja piłki nożnej kobiet, wg RSSSF założona II 1970, wg innych źródeł 1969, MŚ kobiet 1970 i 1971. | ZFP = Związek Footballistów Polskich (Galicja i Lodomeria, Austro-Węgry), założony w V 1911, w UIAFA w miejsce Wisły Kraków (członek od XII 1910), rozwiązany po ok. 2 miesiącach. FIEFF – polski członek nieznany (Polski nie było w MŚ 1970–1971)
-29;Piłka nożna;FIFA;;1904;UEFA;;1954;PZPN;;1919;1923;1955;
-30;Piłka nożna;AMF + FIFUSA;;1971;UEFS;;1985;;;;;;Futsal „de salón” (inne przepisy niż futsal FIFA) – jedna linia federacji: FIFUSA (1971–2002, MŚ 1982–2000), od 2003 następczyni AMF (uznaje MŚ FIFUSA za swoje), w 2022 FIFUSA reaktywowana po rozłamie w AMF – od tej pory obie organizują osobne MŚ (FIFUSA: kobiety 2023, mężczyźni 2024). Konkurencja „futsal FIFUSA” = MŚ do 2000 i od 2022, „futsal AMF” = od 2003., UEFS wg innych źródeł 1988
-31;Házená;SNH;"{""ČSHŽS"",""ČSH""}";1905;;;;;;;;;Dotyczy federacji krajowej Czech (brak federacji międzynarodowej), 1905 SNH (Svaz národní házené), 1920: Československý svaz házené a ženských sportů, 1938: Československý svaz házené, 1939: Český svaz házené
-32;Piłka ręczna;IHF;"{""IAHF""}";1928;EHF;;1991;ZPRP;"{""PZPiGR"",""PZGR"",""PZGS"",""PZPR"",""PZKSS""}";1925;1928;1991;ZPRP pod tą nazwą od 1956, rok wg najstarszego poprzednika (PZPiGR, Katowice 1925), w IAHF od założenia 1928, w IHF od 1946 (współzałożyciel), w EHF od 1991 (współzałożyciel)
-33;Pływanie i piłka wodna;World Aquatics;"{""FINA""}";1908;LEN;;1926;;;;;;
-34;Polo;FIP;;1982;;;;;;;;;
-35;Polo rowerowe;IBPF;;;;;;;;;;;IBPF = International Bicycle Polo Federation. Pierwsze zasady 1891 (R. J. Mecredy, Irlandia), pierwszy związek: Bicycle Polo Association of Great Britain (1897).
-36;Przeciąganie liny;TWIF;;1960;;;;;;;;;
-37;Rugby league;IRL;"{""IRLB"",""RLIF""}";1948;ERL;;2003;;;;;;
-38;Rugby union;World Rugby;"{""IRFB"",""IRB""}";1886;Rugby Europe;"{""FIRA"",""FIRA-AER""}";1934;PZR;;1957;1988;1957;
-39;Sepak takraw;ISTAF;;1988;;;;;;;;;
-40;Siatkówka;FIVB;;1947;CEV;;1963;;;;;;
-41;Sporty motorowe;FIM;"{""FICM""}";1904;FIM Europe;"{""UEM""}";1996;;;;;;UEM (FIM Europe) formalnie utworzona 17 II 1996 w Paryżu, spotkanie założycielskie 5 IX 1995 w Monachium
-42;Triathlon;World Triathlon;"{""ITU""}";1989;Europe Triathlon;"{""ETU""}";1984;;;;;;
-43;Ultimate;WFDF;;1985;EUF;;2009;;;;;;
-44;Biathlon;IBU;"{""UIPMB""}";1948;;;;;;;;;
-45;Narciarstwo i snowboard;FIS;;1924;;;;;;;;;
-46;Bandy;FIB;"{""IBF""}";1955;;;;;;;;;
-47;Bobsleje i skeleton;IBSF;"{""FIBT""}";1923;;;;;;;;;
-48;Curling;WCF;"{""ICF""}";1966;ECF;;1975;;;;;;
-49;Curling bawarski (Eisstock);IFI;;1950;;;;;;;;;IFI wg en.wikipedii 1983
-50;Hokej na lodzie;IIHF;"{""LIHG""}";1908;;;;PZHL;;1925;1926;;
-51;Łyżwiarstwo i short track;ISU;;1892;;;;;;;;;
-52;Patrol wojskowy;CISM;"{""FIS""}";1948;;;;;;;;;Rozgrywana na IO i MŚ FIS pod auspicjami FIS-u, zanim powstała federacja światowa.
-53;Saneczkarstwo;FIL;;1957;;;;;;;;;
-54;Skialpinizm;ISMF;;2008;;;;;;;;;ISMF wg Olympedii 2007
-55;Skijöring i psi zaprzęg;IFSS;;1985;;;;;;;;;
-56;Hokej na sledgach;World Para Ice Hockey;"{""IPC""}";1989;;;;;;;;;1989 to rok powstania całego MKOl Paraolimpijskiego (IPC), a nie tej federacji
-57;Amp futbol;WAFF;"{""ASI""}";1985;EAFF;;2015;;;;;;Wyjątek od zasady para (tylko dyscypliny paraolimpijskie): drużynowa dyscyplina para na Igrzyskach Europejskich 2023. ASI = Amputee Soccer International (1985), później WAFF.
-58;Gry z piłką dla niewidomych;IBSA;;1981;IBSA Europe;;;;;;;;
-59;Piłka nożna CP;IFCPF;"{""CPISRA""}";2015;;;;;;;;;IFCPF od 1 I 2015, wcześniej piłkę CP prowadziła CPISRA (od 1978)
-60;Koszykówka na wózkach;IWBF;;1973;IWBF Europe;;;;;;;;IWBF od 1973 jako sekcja ISMGF, nazwa IWBF od 1989, samodzielna od 1993
-61;Rugby na wózkach;WWR;"{""IWRF""}";1993;;;;;;;;;
-62;Siatkówka para;World ParaVolley;"{""WOVD""}";1980;ParaVolley Europe;;;;;;;;WOVD wg Wikipedii 1981, samodzielna od 1996
+﻿id;name;fed_world;fed_world_old;fed_world_year;fed_europe;fed_europe_old;fed_europe_year;fed_poland;fed_poland_old;fed_poland_year;fed_poland_year_into_fed_world;fed_poland_year_into_fed_europe;note;discipline_family_id;lp
+1;Klasyfikacja medalowa;;;;;;;;;;;;Umowna dyscyplina (bez federacji): klasyfikacja medalowa całej imprezy – igrzyska (wszystkie sporty) i zawody LA. Medale w result.score jako zł-sr-br, stan na dzień w competition.note.;;
+2;Badminton;BWF;"{""IBF""}";1934;Badminton Europe;"{""EBU""}";1967;;;;;;;35;3
+3;Baseball i softball;WBSC;"{""IBAF""}";1938;WBSC Europe;"{""CEB""}";1953;;;;;;;10;2
+4;Pesäpallo;IPA;;;;;;;;;;;;10;3
+5;Bocce;CBI;;1983;;;;;;;;;;36;5
+6;Boks;World Boxing;;2023;European Boxing;;2025;;;;;;Federacja uznawana przez MKOl od 2025. Wcześniej AIBA/IBA (1946, uznanie cofnięte 2023, w Europie EABA 1970/EUBC). Drużynowo: World Series of Boxing (AIBA).;34;2
+7;Boule lyonnaise;FIB;;1946;;;;;;;;;;36;1
+8;Bowls;World Bowls;"{""IBB"",""WBB""}";1905;Bowls Europe;"{""EBU""}";1995;;;;;;;36;6
+9;Ćwiczenia wojskowe;;;;;;;;;;;;Brak federacji międzynarodowej. IO 1900: zawody francuskiej Union des sociétés d'instruction militaire.;99;6
+10;Faustball;IFA;"{""IFV""}";1960;EFA;"{""EFV""}";2015;;;;;;;8;2
+11;Futbol amerykański;IFAF;;1998;IFAF Europe;"{""EFAF""}";1976;;;;;;;12;1
+12;Futbol australijski;AFL;"{""VFL"",""IAFC""}";1896;;;;;;;;;Dotyczy federacji krajowej Australii (brak federacji międzynarodowej), jako VFL (1896–1990) / federacja międzynarodowa, IAFC (International Australian Football Council), istniała w latach 1995–2002. Rozwiązano ją, bo AFL jej nie uznała.;12;2
+13;International Rules;GAA + AFL;;;;;;;;;;;Przepisy ustalają wspólnie GAA (Irlandia) i AFL (Australia), mecze Irlandia – Australia od 1967, seria International Rules od 1984 (brak osobnej federacji).;12;3
+14;Glíma;IGA;;2007;;;;;;;;;rok federacji światowej niepewny (2007?);34;5
+15;Gry gaelickie;GAA;;1884;;;;;;;;;Dotyczy irlandzkiej GAA (Gaelic Athletic Association), która zarządza grami gaelickimi także poza Irlandią (brak osobnej federacji międzynarodowej).;12;4
+16;Gry gaelickie;CA;;1904;;;;;;;;;Dotyczy irlandzkiego CA – Camogie Association (An Cumann Camógaíochta) – camogie, czyli hurling kobiet, ma osobne stowarzyszenie niż GAA (brak federacji międzynarodowej).;12;5
+17;Gry gotlandzkie;FGI;;1912;;;;;;;;;Dotyczy gotlandzkiego stowarzyszenia FGI (Föreningen Gutnisk Idrott), brak federacji międzynarodowej, główne zawody: Stångaspelen na Gotlandii.;15;2
+18;Gry w piłkę odbijaną ręką;CIJB;;1928;;;;;;;;;CIJB = Confédération Internationale du Jeu de Balle, członkowie to federacje krajowe: m.in. KNKB (kaatsen, Holandia), FFJP – Fédération Française de Jeu de Paume (longue paume, Francja), FIPAP (pallapugno, Włochy), Federació de Pilota Valenciana (Hiszpania), federacja belgijska (balle pelote). Mistrzostwa CIJB (Europy, świata) w odmianach wspólnych: international game, llargues, fronton, one wall.;15;1
+19;Skater hockey;IISHF;;;;;;;;;;;IISHF = International Inline Skater Hockey Federation (skater hockey, inny związek niż World Skate).;13;1
+20;Sporty wrotkarskie;World Skate;"{""FIRS""}";1924;World Skate Europe;"{""CERS""}";;;;;;;;13;2
+21;Hokej na trawie;FIH;;1924;EHF;;1969;;;;;;;5;1
+22;Unihokej;IFF;;1986;;;;;;;;;;5;2
+23;Jeu de paume;T&RA;;1907;;;;;;;;;Brak federacji światowej, dotyczy federacji krajowych: T&RA – Tennis and Rackets Association (Wielka Brytania), USCTA – United States Court Tennis Association (USA), Comité Français de Courte-Paume (Francja, w ramach FFT).;32;2
+24;Judo;IJF;;1951;EJU;;1948;;;;;;;34;3
+25;Kabaddi;ACKFI;;1978;;;;;;;;;Dotyczy federacji krajowej Indii (Amateur Circle Kabaddi Federation of India), brak federacji międzynarodowej kabaddi okrężnego. Puchary Świata w kabaddi okrężnym 2010–2016 organizował rząd Pendżabu.;16;2
+26;Kabaddi;IKF;;2004;;;;;;;;;;16;1
+27;Kajak-polo i kajakarstwo;ICF;"{""IRK""}";1924;ECA;;1993;;;;;;;4;2
+28;Karate;WKF;"{""WUKO""}";1970;EKF;"{""EKU""}";1963;;;;;;;34;4
+29;Korfball;IKF;"{""IKB""}";1933;IKF Europe;;2011;;;;;;IKF Europe ponownie ustanowiona w X 2023;6;3
+30;Netball;World Netball;"{""IFNA"",""INF""}";1960;Europe Netball;;1989;;;;;;;6;2
+31;Koszykówka;FIBA;;1932;FIBA Europe;;1957;;;;;;;6;1
+32;Kręgle;IBF;"{""FIQ"",""WTBA"",""World Bowling""}";1952;ETBF;;;;;;;;FIQ (1952) obejmowała kręgle klasyczne i bowling, od 1973 sekcje WNBA (klasyczne) i WTBA (bowling).;36;2
+33;Kręgle;WNBA;"{""FIQ""}";1952;;;;;;;;;FIQ (1952) obejmowała kręgle klasyczne i bowling, od 1973 sekcje WNBA (klasyczne) i WTBA (bowling).;36;3
+34;Krykiet;ICC;;1909;ECC;;1997;;;;;;;10;1
+35;Lacrosse;World Lacrosse;"{""ILF"",""FIL""}";1974;European Lacrosse;"{""ELF""}";1995;;;;;;;5;3
+36;Latawce;;;;;;;;;;;;Brak federacji światowej. Na IO 1900 w programie baloniarstwa (FAI latawcami się nie zajmuje).;99;5
+37;Lekkoatletyka;World Athletics;"{""IAAF""}";1912;European Athletics;"{""EAA""}";1969;PZLA;;1919;1921;1969;PZLA w IAAF od 1921 wg en.wikipedii (pl.wikipedia w tekście podaje 1919);31;1
+38;Motoball i sporty motorowe;FIM;"{""FICM""}";1904;FIM Europe;"{""UEM""}";1996;;;;;;UEM (FIM Europe) formalnie utworzona 17 II 1996 w Paryżu, spotkanie założycielskie 5 IX 1995 w Monachium;17;1
+39;Motorowe sporty wodne;UIM;;1922;;;;;;;;;UIM = Union Internationale Motonautique (1922, jako Union Internationale du Yachting Automobile). IO 1908 (Southampton Water): 3 klasy (A open, B do 60 stóp, C 6,5–8 m), wszystkie wygrały łodzie z załogą. Najstarsze MŚ: 1938 (wodnosamoloty unlimited), poza tym m.in. MŚ offshore klasy 1 (od 1964), F1 H2O (od 1981), aquabike, MotoSurf (WG 2025).;17;3
+40;Pelota baskijska;FIPV;;1929;;;;;;;;;;32;1
+41;Pétanque;FIPJP;;1958;CEP;;;;;;;;;36;4
+42;Pięciobój nowoczesny;UIPM;;1948;;;;;;;;;;33;1
+43;Piłka nożna;FIFA;;1904;UEFA;;1954;PZPN;;1919;1923;1955;;3;1
+44;Piłka nożna;Other;"{""UIAFA 1909–1912"",""FSFI 1921–1936"",""FIEFF 1969–1972?"",""FIFUSA 1971"",""AMF 2002"",""BSWW 1993""}";1909;FEF + AFEFS;"{""UEFS""}";1985;ZFP;;1911;1911;;Federacje niezależne od FIFA, połączone w jedną dyscyplinę (2026-12-05, rok 1909 = założenie UIAFA). Piłka nożna: UIAFA – 1909–1912 (wg Olympedii rozwiązana 1913), rozgrywki amatorskie mężczyzn (ME 1911), FIEFF – federacja piłki nożnej kobiet, wg RSSSF założona II 1970, wg innych źródeł 1969, MŚ kobiet 1970 i 1971, piłka nożna kobiet na Igrzyskach Kobiet FSFI 1930 i 1934 (FSFI – Fédération Sportive Féminine Internationale, 1921–1936). Futsal „de salón” (inne przepisy niż futsal FIFA): FIFUSA (1971–2002, MŚ 1982–2000), od 2003 następczyni AMF (uznaje MŚ FIFUSA za swoje), w 2022 FIFUSA reaktywowana po rozłamie w AMF – od tej pory obie organizują osobne MŚ. Europa: UEFS – w FIFUSA do 2001, w AMF 2002–2017, potem niezależna (ME K 2017, M 2018), FEF (2017) – w AMF do 2022, potem w FIFUSA (uznaje dorobek UEFS), AFEFS (2022) – europejska federacja AMF. Piłka nożna plażowa: BSWW (Beach Soccer Worldwide, 1993) – MŚ 1995–2004 (od 2005 MŚ FIFA), Euro Beach Soccer League, ME, Puchar Interkontynentalny, turnieje na World Beach Games 2019 i Igrzyskach Europejskich., UEFS wg innych źródeł 1988 | ZFP = Związek Footballistów Polskich (Galicja i Lodomeria, Austro-Węgry), założony w V 1911, w UIAFA w miejsce Wisły Kraków (członek od XII 1910), rozwiązany po ok. 2 miesiącach. Pozostałe federacje (FIEFF, FIFUSA, AMF, BSWW) – polski członek nieznany;3;2
+45;Házená;SNH;"{""ČSHŽS"",""FSFI"",""ČSH""}";1905;;;;;;;;;Dotyczy federacji krajowej Czech (brak federacji międzynarodowej poza FSFI), 1905 SNH (Svaz národní házené), 1920: Československý svaz házené a ženských sportů, 1921–1936: FSFI (Fédération Sportive Féminine Internationale) – uznała házenę za grę międzynarodową (czeskie przepisy), MŚ kobiet 1930 i 1934, 1938: Československý svaz házené, 1939: Český svaz házené;7;2
+46;Piłka ręczna;IHF;"{""IAHF""}";1928;EHF;;1991;ZPRP;"{""PZPiGR"",""PZGR"",""PZGS"",""PZPR"",""PZKSS""}";1925;1928;1991;ZPRP pod tą nazwą od 1956, rok wg najstarszego poprzednika (PZPiGR, Katowice 1925), w IAHF od założenia 1928, w IHF od 1946 (współzałożyciel), w EHF od 1991 (współzałożyciel);7;1
+47;Piłka rowerowa i kolarstwo;UCI;;1900;UEC;;1990;;;;;;;14;1
+48;Piłka wodna i pływanie;World Aquatics;"{""FINA""}";1908;LEN;;1926;;;;;;;4;1
+49;Pojedynki na pistolety;;;;;;;;;;;;;99;8
+50;Polo;FIP;;1982;;;;;;;;;;11;1
+51;Polo rowerowe;IBPF;;;;;;;;;;;IBPF = International Bicycle Polo Federation. Pierwsze zasady 1891 (R. J. Mecredy, Irlandia), pierwszy związek: Bicycle Polo Association of Great Britain (1897).;11;2
+52;Przeciąganie liny;TWIF;;1960;;;;;;;;;;31;2
+53;Rugby league;IRL;"{""IRLB"",""RLIF""}";1948;ERL;;2003;;;;;;;9;2
+54;Rugby union;World Rugby;"{""IRFB"",""IRB""}";1886;Rugby Europe;"{""FIRA"",""FIRA-AER""}";1934;PZR;;1957;1988;1957;;9;1
+55;Sepak takraw;ISTAF;;1988;;;;;;;;;;8;3
+56;Siatkówka;FIVB;;1947;CEV;;1963;;;;;;;8;1
+57;Sporty lotnicze;FAI;;1905;;;;;;;;;FAI = Fédération Aéronautique Internationale. IO 1900: konkursy balonów (poza programem oficjalnym) – było ok. 26 konkursów, bez klasyfikacji łącznej. Najważniejszy konkurs, na odległość: miejsce 1 Francja (Henry de La Vaulx, lot Paryż – Korostyszów, 1925 km). IO 1936: nagroda olimpijska za lotnictwo (Hermann Schreiber, Szwajcaria) i pokaz szybownictwa bez klasyfikacji. Mistrzostwa: balony – MŚ na ogrzane powietrze od 1973 (kobiety od 2014), gazowe od 1976, akrobacja samolotowa – MŚ od 1960, ME od 1977, szybownictwo – MŚ od 1937 (kobiety od 2001), ME od 1982 (kobiety 1979–1999), akrobacja szybowcowa na WG 2017, poza tym m.in. spadochroniarstwo, paralotniarstwo, paramotory, drony (WG od 1997), FAI World Air Games 1997–2015.;17;4
+58;Sporty ratownicze;ILS;"{""FIS""}";1910;;;;;;;;;FIS = Fédération Internationale de Sauvetage Aquatique (1910), od 1993 ILS (International Life Saving Federation, połączenie FIS i WLS). Na IO 1900 (Paryż) 12 konkurencji pokazowych, wyniki nieznane. Najstarsze MŚ: 1955 (Paryż), dziś konkurencje basenowe, plażowe i w morzu (łodzie, skutery). World Games 1985–2025.;99;3
+59;Sporty samochodowe;FIA;"{""AIACR""}";1904;;;;;;;;;AIACR (1904), od 1946 FIA. Formuła 1 od 1950, wcześniej MŚ producentów AIACR (od 1925) i ME kierowców (1931–1939). Na IO pokazy: 1900 (Paryż – Tuluza – Paryż i inne wyścigi przy Wystawie Światowej, 14 konkurencji), 1936 (rajd gwiaździsty do Berlina). Poza tym m.in. rajdy (WRC od 1973), wyścigi długodystansowe, karting.;17;2
+60;Sporty strażackie;CTIF;;1900;;;;;;;;;CTIF = Comité Technique International de prévention et d'extinction du Feu (1900). Na IO 1900 (Paryż) pokazy straży: ochotnicze (międzynarodowe), zawodowe (Kansas City, Mediolan) i brytyjskie. Najstarsze MŚ: zawody międzynarodowe CTIF od 1961 (kobiety od 1997), konkurencje: zawody tradycyjne i sport pożarniczy (100 m z przeszkodami, drabina hakowa, sztafety, bojówka).;99;4
+61;Strzelanie z armaty;;;;;;;;;;;;Brak federacji. Konkurs strzelania z armaty na IO 1900 w Paryżu (poza programem oficjalnym): 17 konkurencji, tylko Francuzi. Wynik tylko jednej (Gunnery, Individual): 1. Société de tir de Paris, 2. Société de tir au canon de Poitiers, 3. Société de tir de Lyon. Brak wyników dla pozostałych 16 konkurencji.;99;7
+62;Szachy;FIDE;;1924;ECU;;1985;;;;;;FIDE = Fédération Internationale des Échecs (1924), ECU = European Chess Union (1985). Przy IO: 1924 Paryż – nieoficjalna olimpiada szachowa (MŚ amatorów, założenie FIDE), 1928 Haga – 2. olimpiada FIDE w czasie IO w Amsterdamie (liczona w olimpiadach, nie przy IO), 1936 Monachium – nieoficjalna olimpiada (bez FIDE), 2000 Sydney – pokaz w wiosce olimpijskiej (Anand – Szirow, 2 partie szybkie, oba remisy). Mistrzostwa: klasyczne MŚ od 1886 (kobiety od 1927), szybkie od 1988, błyskawiczne od 2006, olimpiada od 1927 (kobiety od 1957), ME indywidualne od 2000, drużynowe od 1957 (kobiety od 1992), Freestyle od 2026, PCA – mistrzowie świata poza FIDE 1993–2006.;61;1
+63;Tenis;ITF;"{""ILTF""}";1913;Tennis Europe;"{""ETA""}";1975;;;;;;;35;1
+64;Tenis stołowy;ITTF;;1926;ETTU;;1957;;;;;;;35;2
+65;Triathlon;World Triathlon;"{""ITU""}";1989;Europe Triathlon;"{""ETU""}";1984;;;;;;;33;2
+66;Ultimate;WFDF;;1985;EUF;;2009;;;;;;;16;3
+67;Wędkarstwo;CIPS;;1952;;;;;;;;;;99;2
+68;Wyścigi gołębi;FCI;;1948;;;;;;;;;rok federacji światowej niepewny (1948?);99;1
+69;Zapasy;UWW;"{""FILA""}";1912;UWW-Europe;"{""CELA""}";;;;;;;;34;1
+70;Biathlon;IBU;"{""UIPMB""}";1948;;;;;;;;;;24;2
+71;Narciarstwo i snowboard;FIS;;1924;;;;;;;;;;24;1
+72;Alpinizm;UIAA;;1932;;;;;;;;;UIAA = Union Internationale des Associations d'Alpinisme. Na igrzyskach nie zawody, tylko nagroda (Prix olympique d'alpinisme) za wyprawy: 1924 (wyprawa na Mount Everest 1922), 1932, 1936.;22;1
+73;Bandy;FIB;"{""IBF""}";1955;;;;;;;;;Bandy: brak ME. „ME 1913” (Davos lub St. Moritz) to najpewniej mit – brak źródeł z epoki, pierwsza wzmianka w szwedzkiej książce z 1975 r., prawdopodobnie pomyłka z hokejowymi ME 1913. Turniej FIB w Davos 2014 (nieoficjalne ME, wygrała Holandia) – tylko obchody rocznicy tego mitu. Rink bandy: ME kobiet 1987 (Oslo), 1989 (Örebro), 1991 (Tomsk), MŚ kobiet 1994 (Nijmegen), 1996 (Östersund), 1998 (Nijmegen) – wyniki nieznane.;2;2
+74;Bobsleje i skeleton;IBSF;"{""FIBT""}";1923;;;;;;;;;;23;1
+75;Curling;WCF;"{""ICF""}";1966;ECF;;1975;;;;;;;1;1
+76;Curling bawarski (Eisstock);IFI;;1950;;;;;;;;;IFI wg en.wikipedii 1983;1;2
+77;Hokej na lodzie;IIHF;"{""LIHG""}";1908;;;;PZHL;;1925;1926;;;2;1
+78;Łyżwiarstwo i short track;ISU;;1892;;;;;;;;;;21;1
+79;Narciarstwo na orientację;IOF;;1961;;;;;;;;;;24;5
+80;Patrol wojskowy;CISM;"{""FIS""}";1948;;;;;;;;;Rozgrywana na IO i MŚ FIS pod auspicjami FIS-u, zanim powstała federacja światowa.;24;3
+81;Ringette;IRF;"{""WRC""}";1986;;;;;;;;;;2;3
+82;Saneczkarstwo;FIL;;1957;;;;;;;;;;23;2
+83;Skialpinizm;ISMF;;2008;;;;;;;;;ISMF wg Olympedii 2007;24;4
+84;Skijöring i psi zaprzęg;IFSS;;1985;;;;;;;;;;25;1
+85;Narciarstwo para;World Para Snow Sports;"{""IPC""}";1989;;;;;;;;;Pokazy na ZIO 1984 (slalom gigant mężczyzn po amputacjach) i 1988 (slalom gigant M i K, bieg 5 km M i K niewidomych), potem tylko na igrzyskach paraolimpijskich., 1989 to rok powstania całego MKOl Paraolimpijskiego (IPC), nazwa World Para Snow Sports od 2022;24;1
+86;Hokej na sledgach;World Para Ice Hockey;"{""IPC""}";1989;;;;;;;;;1989 to rok powstania całego MKOl Paraolimpijskiego (IPC), a nie tej federacji;2;1
+87;Amp futbol;WAFF;"{""ASI""}";1985;EAFF;;2015;;;;;;Wyjątek od zasady para (tylko dyscypliny paraolimpijskie): drużynowa dyscyplina para na Igrzyskach Europejskich 2023. ASI = Amputee Soccer International (1985), później WAFF.;3;1
+88;Gry z piłką dla niewidomych;IBSA;;1981;IBSA Europe;;;;;;;;;3;3
+89;Piłka nożna CP;IFCPF;"{""CPISRA""}";2015;;;;;;;;;IFCPF od 1 I 2015, wcześniej piłkę CP prowadziła CPISRA (od 1978);3;2
+90;Koszykówka na wózkach;IWBF;;1973;IWBF Europe;;;;;;;;IWBF od 1973 jako sekcja ISMGF, nazwa IWBF od 1989, samodzielna od 1993;6;1
+91;Lekkoatletyka para;World Para Athletics;"{""IPC""}";1989;;;;;;;;;Wyścigi na wózkach: DEMO na IO 1984–2004 (1500 m mężczyzn, 800 m kobiet), na igrzyskach paraolimpijskich od 1964 (Tokio, wheelchair dash)., 1989 to rok powstania całego MKOl Paraolimpijskiego (IPC), dawniej IPC Athletics, nazwa World Para Athletics od 2016;31;1
+92;Rugby na wózkach;WWR;"{""IWRF""}";1993;;;;;;;;;;9;1
+93;Siatkówka para;World ParaVolley;"{""WOVD""}";1980;ParaVolley Europe;;;;;;;;WOVD wg Wikipedii 1981, samodzielna od 1996;8;1

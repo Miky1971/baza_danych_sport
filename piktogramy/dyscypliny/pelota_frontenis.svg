@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Pelota baskijska – frontenis (rakieta i gumowa piłka), pary. Na Igrzyskach Panamerykańskich 1995, 2003, 2011, 2019, 2023</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <rect x="6" y="8" width="7" height="48" fill="#ffffff" opacity="0.9"/>
+  <g stroke="#2196f3" stroke-width="0.8"><line x1="6" y1="14" x2="13" y2="14"/><line x1="6" y1="20" x2="13" y2="20"/><line x1="6" y1="26" x2="13" y2="26"/><line x1="6" y1="32" x2="13" y2="32"/><line x1="6" y1="38" x2="13" y2="38"/><line x1="6" y1="44" x2="13" y2="44"/><line x1="6" y1="50" x2="13" y2="50"/></g>
+  <g transform="translate(-4 7) scale(0.92)">
+  <g transform="rotate(22 40 34)">
+  <ellipse cx="40" cy="24" rx="8.5" ry="12" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+  <g stroke="#ffffff" stroke-width="0.8" opacity="0.6"><line x1="36" y1="13" x2="36" y2="35"/><line x1="40" y1="13" x2="40" y2="35"/><line x1="44" y1="13" x2="44" y2="35"/><line x1="32" y1="18" x2="48" y2="18"/><line x1="32" y1="24" x2="48" y2="24"/><line x1="32" y1="30" x2="48" y2="30"/></g>
+  <rect x="38.2" y="35.5" width="3.6" height="20" rx="1.5" fill="#ffffff"/>
+  </g>
+  </g>
+  <circle cx="22" cy="40" r="4.5" fill="#ffffff"/>
+  <rect x="49.0" y="5" width="11.0" height="13" rx="3.5" fill="#f2a23a"/>
+  <text x="54.5" y="14.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.00" font-weight="bold" fill="#000000">2</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Alpinizm – nagroda olimpijska za wyprawy (Prix olympique d'alpinisme): ZIO 1924, IO 1932 i 1936</title>
+  <rect width="64" height="64" rx="10" fill="#1d4e89"/>
+  <path d="M5 54 L24 16 L35 36 L43 26 L59 54" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 15 L24 4" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24.5 4 L33 6.5 L24.5 9 Z" fill="#ffffff"/>
+</svg>

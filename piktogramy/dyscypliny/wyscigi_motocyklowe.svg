@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Wyścigi motocyklowe – pokaz na IO 1900 (Paryż – Tuluza – Paryż)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.6"><circle cx="15" cy="47" r="7.3"/><circle cx="49" cy="47" r="7.3"/></g>
+  <circle cx="15" cy="47" r="1.9" fill="#ffffff"/><circle cx="49" cy="47" r="1.9" fill="#ffffff"/>
+  <path d="M15 47 L25 43" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 47 L42.5 31" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 29.5 L47 27" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 42.5 A8.6 8.6 0 0 1 56 41" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="23" y="38.5" width="12.5" height="9" rx="2" fill="#ffffff"/>
+  <path d="M24 37 Q29 29.5 39.5 31 Q42 31.5 42 33.5 L41 36.5 L24 37.5 Z" fill="#ffffff"/>
+  <path d="M10.5 35 L24 35" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 47.5 Q18 46.5 8 43" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="45.2" cy="34" r="2.1" fill="#ffffff"/>
+</svg>

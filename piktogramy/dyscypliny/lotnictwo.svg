@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Lotnictwo – nagroda olimpijska za osiągnięcia lotnicze (IO 1936)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <g transform="rotate(45 32 32)">
+  <rect x="29.5" y="7" width="5" height="48" rx="2.5" fill="#ffffff"/>
+  <path d="M7 31 L32 22 L57 31 L57 36 L32 31 L7 36 Z" fill="#ffffff"/>
+  <path d="M21 53 L32 48 L43 53 L43 56.5 L32 54 L21 56.5 Z" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Baloniarstwo – konkursy balonów (IO 1900 Paryż)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M32 5 C46 5 52 15 50 25 C48 33 39 38 36.5 43 L27.5 43 C25 38 16 33 14 25 C12 15 18 5 32 5 Z" fill="#ffffff"/>
+  <g fill="none" stroke="#2196f3" stroke-width="1.2"><path d="M32 5 L32 43"/><path d="M32 5 Q22 20 29 43"/><path d="M32 5 Q42 20 35 43"/></g>
+  <path d="M28 43 L28.5 50 M36 43 L35.5 50" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="26.5" y="50" width="11" height="8" rx="1.5" fill="#ffffff"/>
+</svg>

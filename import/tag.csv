@@ -1,17 +1,29 @@
 ﻿applies_to;code;short;note
 COUNTRY;os;OberSchlesien;
 COUNTRY;fav;ulubione;
-COUNTRY;eu;Europa;
-COUNTRY;eu+;Europa+;
+COUNTRY;eu;Europa;członkowie UEFA (55 obecnych) oraz NRD i Saara
+COUNTRY;eu-;Europa (dawne);dawne lub inne postacie członków UEFA (ZSRR, Jugosławia, CS, RFN, Bohemia, Wielka Brytania, wiersze grup)
+COUNTRY;eu+;Europa+;federacje europejskie inne niż UEFA lub federacje światowe (byt z Europy), starty w rozgrywkach europejskich
+COUNTRY;eu.;Europa (polityczne);byty polityczne związane z Europą, bez tagu sportowego
+COUNTRY;er;rozgrywki krajowe;byt spoza Europy: kluby w najwyższej lidze lub co najmniej w 1/4 pucharu kraju federacji europejskiej (tag dodatkowy)
+COUNTRY;er+;rozgrywki krajowe+;byt spoza Europy: inny udział klubów w rozgrywkach krajowych federacji europejskiej (tag dodatkowy)
 COUNTRY;sm;małe państwa;członkowie Igrzysk Małych Państw Europy lub Stowarzyszenia Lekkoatletycznego Małych Państw Europy
 COUNTRY;sm+;małe państwa+;uczestnicy Mistrzostw Małych Państw Europy (CSE) w LA
-DISCIPLINE_EVENT;io;igrzyska olimpijskie;
+DISCIPLINE_EVENT;io;igrzyska olimpijskie;oficjalnie (najwyższy poziom)
+DISCIPLINE_EVENT;iod;IO – nasze DEMO;na IO najwyżej nasze DEMO (pełne zawody wielu reprezentacji) – awans z pokazu albo zejście z oficjalnych, nigdy oficjalnie
 DISCIPLINE_EVENT;ioe;IO tylko pokazowo;na Igrzyskach Olimpijskich (lato i zima) wyłącznie jako dyscyplina pokazowa, nigdy oficjalna
 DISCIPLINE_EVENT;ie;Igrzyska Europejskie;
 DISCIPLINE_EVENT;wg;World Games;
 DISCIPLINE_EVENT;ia;igrzyska alternatywne;
 DISCIPLINE_EVENT;idw;Igrzyska Dobrej Woli;
+DISCIPLINE_EVENT;ia?;igrzyska alternatywne (?);start prawdopodobny, ale niepotwierdzony (tylko gdy brak pewnego ia)
+DISCIPLINE_EVENT;id?;Igrzyska Dobrej Woli (?);start prawdopodobny, ale niepotwierdzony (tylko gdy brak pewnego idw)
+DISCIPLINE_EVENT;wbg;World Beach Games;
+DISCIPLINE_EVENT;par;igrzyska paraolimpijskie;
 DISCIPLINE_EVENT;cla;klasyczne;
 DISCIPLINE_EVENT;old;dawne;
 DISCIPLINE_EVENT;new;nowe;
 DISCIPLINE_EVENT;fav;ulubione;
+DISCIPLINE_EVENT;fas;fascynujące;dyscypliny niezwykłe, które mnie zafascynowały (np. alpinizm, baloniarstwo, lotnictwo, przeciąganie liny)
+DISCIPLINE_EVENT;cur;kuriozalne;dziwne, osobliwe sporty i konkurencje (kuriozum, ang. curiosity) – niezależnie od tego, czy mnie ciekawią
+DISCIPLINE_EVENT;ik;igrzyska kontynentalne;igrzyska kontynentalne poza Europą (np. Igrzyska Azjatyckie) – Igrzyska Europejskie mają osobny tag ie

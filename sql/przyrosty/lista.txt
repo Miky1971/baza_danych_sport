@@ -1,0 +1,5 @@
+przyrost_001.sql  2026-12-21 14:07  competition: +1 ~0 -0; result: +4 ~0 -0  wyniki ME (K) w PR 2026
+przyrost_002.sql  2026-12-21 22:10  discipline_family: +0 ~28 -0  lp rodzin dyscyplin = numery ze strony (id tylko do połączeń)
+przyrost_003.sql  2026-12-22 09:06  country: +0 ~3 -0  eu+ dla Palestyny, Grenlandii i Algierii
+przyrost_004.sql  2026-12-22 09:20  country: +0 ~7 -0  eu+ Angola, Mozambik, Gwinea Bissau, WZP + dopiski fed_note (Puchar Portugalii, ligi FFF w Afryce Płn.)
+przyrost_005.sql  2026-12-22 14:52  country: +0 ~57 -0; tag: +4 ~2 -0  tagi eu: eu/eu-/eu+/eu. + er/er+ (nowy podzial), opisy fed_note

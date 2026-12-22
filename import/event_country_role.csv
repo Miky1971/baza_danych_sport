@@ -53,14 +53,14 @@
 35;274;HOST;"{""Brisbane""}";
 36;241;CANCELLED;"{""Schwarzwald""}";Na początku lutego w Schwarzwaldzie miały się odbyć zawody sportów zimowych, w tym: hokej na lodzie, narciarstwo klasyczne, łyżwiarstwo szybkie i łyżwiarstwo figurowe
 37;214;HOST;"{""Chamonix""}";
-38;259;HOST;"{""St. Moritz""}";
+38;259;HOST;"{""Sankt Moritz""}";
 39;100;HOST;"{""Lake Placid""}";
 40;241;HOST;"{""Garmisch-Partenkirchen""}";
 41;157;CANCELLED;"{""Sapporo""}";przyznane 1937, rezygnacja 1938 (wojna z Chinami)
-41;259;CANCELLED;"{""St. Moritz""}";przeniesione z Sapporo, rezygnacja 1939 (spór o narciarstwo alpejskie)
+41;259;CANCELLED;"{""Sankt Moritz""}";przeniesione z Sapporo, rezygnacja 1939 (spór o narciarstwo alpejskie)
 41;241;CANCELLED;"{""Garmisch-Partenkirchen""}";przyznane 1939, odwołane – II wojna światowa
 42;271;CANCELLED;"{""Cortina d'Ampezzo""}";odwołane – II wojna światowa
-43;259;HOST;"{""St. Moritz""}";
+43;259;HOST;"{""Sankt Moritz""}";
 44;243;HOST;"{""Oslo""}";
 45;271;HOST;"{""Cortina d'Ampezzo""}";
 46;100;HOST;"{""Squaw Valley""}";
@@ -126,7 +126,7 @@
 98;271;HOST;"{""Mediolan"",""Cortina d'Ampezzo"",""Werona""}";Werona – ceremonia otwarcia
 99;214;HOST;"{""Alpy Francuskie""}";oficjalnie region, bez jednego miasta
 100;100;HOST;"{""Salt Lake City""}";
-101;100;HOST;"{""Santa Clara""}";
+101;100;HOST;"{""Zatoka San Francisco""}";Santa Clara – miasto w aglomeracji Zatoki San Francisco
 102;270;HOST;"{""Londyn""}";
 103;247;HOST;"{""Karlsruhe""}";
 104;223;HOST;"{""Haga""}";
@@ -184,35 +184,35 @@
 133;90;HOST;"{""Montevideo""}";
 134;271;HOST;"{""Rzym"",""Bolonia"",""Florencja"",""Genua"",""Mediolan"",""Neapol"",""Triest"",""Turyn""}";
 134;262;MINE;"{""Triest""}";teren dawnego Wolnego Terytorium Triestu
-135;214;HOST;"{""Colombes"",""Antibes"",""Bordeaux"",""Hawr"",""Lille"",""Marsylia"",""Paryż"",""Reims"",""Strasburg"",""Tuluza""}";Colombes pod Paryżem, mecz w Lyonie odwołany (wycofanie Austrii)
+135;214;HOST;"{""Paryż"",""Antibes"",""Bordeaux"",""Hawr"",""Lille"",""Marsylia"",""Reims"",""Strasburg"",""Tuluza""}";Colombes – miasto w aglomeracji Paryża, mecz w Lyonie odwołany (wycofanie Austrii)
 136;79;HOST;"{""Rio de Janeiro"",""São Paulo"",""Belo Horizonte"",""Porto Alegre"",""Recife"",""Kurytyba""}";
 137;259;HOST;"{""Berno"",""Bazylea"",""Genewa"",""Lozanna"",""Lugano"",""Zurych""}";
-138;260;HOST;"{""Solna"",""Borås"",""Eskilstuna"",""Göteborg"",""Halmstad"",""Helsingborg"",""Malmö"",""Norrköping"",""Örebro"",""Sandviken"",""Uddevalla"",""Västerås""}";Solna pod Sztokholmem
+138;260;HOST;"{""Sztokholm"",""Borås"",""Eskilstuna"",""Göteborg"",""Halmstad"",""Helsingborg"",""Malmö"",""Norrköping"",""Örebro"",""Sandviken"",""Uddevalla"",""Västerås""}";Solna – miasto w aglomeracji Sztokholmu
 139;80;HOST;"{""Santiago"",""Viña del Mar"",""Rancagua"",""Arica""}";
 140;197;HOST;"{""Londyn"",""Birmingham"",""Liverpool"",""Manchester"",""Middlesbrough"",""Sheffield"",""Sunderland""}";
 141;97;HOST;"{""Meksyk"",""Guadalajara"",""León"",""Puebla"",""Toluca""}";
-142;247;HOST;"{""Monachium"",""Berlin Zachodni"",""Dortmund"",""Düsseldorf"",""Frankfurt"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Stuttgart""}";
+142;247;HOST;"{""Monachium"",""Berlin Zachodni"",""Dortmund"",""Düsseldorf"",""Frankfurt nad Menem"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Stuttgart""}";
 142;201;MINE;"{""Berlin Zachodni""}";wtedy osobny twór polityczny
 143;77;HOST;"{""Buenos Aires"",""Kordoba"",""Mar del Plata"",""Mendoza"",""Rosario""}";
-144;222;HOST;"{""Madryt"",""Alicante"",""Elche"",""Gijón"",""Málaga"",""Oviedo"",""Sewilla"",""Walencja"",""Valladolid"",""Saragossa"",""Barcelona"",""Bilbao"",""Vigo"",""A Coruña""}";
+144;222;HOST;"{""Madryt"",""Alicante"",""Elche"",""Gijón"",""Malaga"",""Oviedo"",""Sewilla"",""Walencja"",""Valladolid"",""Saragossa"",""Barcelona"",""Bilbao"",""Vigo"",""A Coruña""}";
 144;229;MINE;"{""Barcelona""}";
 144;231;MINE;"{""Bilbao""}";
 144;215;MINE;"{""Vigo"",""A Coruña""}";
-145;97;HOST;"{""Meksyk"",""Guadalajara"",""Irapuato"",""León"",""Monterrey"",""Nezahualcóyotl"",""Puebla"",""Querétaro"",""Toluca""}";
+145;97;HOST;"{""Meksyk"",""Guadalajara"",""Irapuato"",""León"",""Monterrey"",""Puebla"",""Querétaro"",""Toluca""}";Nezahualcóyotl – miasto w aglomeracji miasta Meksyk
 145;86;CANCELLED;"{""Bogota"",""Medellín"",""Cali"",""Bucaramanga"",""Barranquilla"",""Pereira""}";przyznane 1974, rezygnacja 1982 (koszty), miasta planowane i/lub niepotwierdzone wg wszystkich źródeł: Pereira?, Barranquilla
 146;271;HOST;"{""Rzym"",""Bari"",""Bolonia"",""Cagliari"",""Florencja"",""Genua"",""Mediolan"",""Neapol"",""Palermo"",""Turyn"",""Udine"",""Werona""}";
-147;100;HOST;"{""Pasadena"",""Chicago"",""East Rutherford"",""Foxborough"",""Pontiac"",""Stanford"",""Waszyngton"",""Dallas"",""Orlando""}";Pasadena pod Los Angeles
+147;100;HOST;"{""Los Angeles"",""Chicago"",""Nowy Jork"",""Boston"",""Detroit"",""Zatoka San Francisco"",""Waszyngton"",""Dallas"",""Orlando""}";Pasadena – miasto w aglomeracji Los Angeles, East Rutherford (New Jersey) – gmina w aglomeracji Nowego Jorku, Foxborough – gmina w aglomeracji Bostonu, Pontiac – miasto w aglomeracji Detroit, Stanford – miejscowość w aglomeracji Zatoki San Francisco
 147;96;MINE;"{""Dallas"",""Orlando""}";
-148;214;HOST;"{""Saint-Denis"",""Bordeaux"",""Lens"",""Lyon"",""Marsylia"",""Montpellier"",""Nantes"",""Paryż"",""Saint-Étienne"",""Tuluza""}";Saint-Denis pod Paryżem
+148;214;HOST;"{""Paryż"",""Bordeaux"",""Lens"",""Lyon"",""Marsylia"",""Montpellier"",""Nantes"",""Saint-Étienne"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 149;157;HOST;"{""Jokohama"",""Kashima"",""Kobe"",""Niigata"",""Ōita"",""Osaka"",""Rifu"",""Saitama"",""Sapporo"",""Fukuroi""}";
 149;165;COHOST;"{""Seul"",""Pusan"",""Daegu"",""Daejeon"",""Gwangju"",""Incheon"",""Jeonju"",""Seogwipo"",""Suwon"",""Ulsan""}";mecz otwarcia w Seulu
-150;241;HOST;"{""Berlin"",""Dortmund"",""Frankfurt"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Kaiserslautern"",""Kolonia"",""Monachium"",""Norymberga"",""Stuttgart"",""Lipsk""}";
+150;241;HOST;"{""Berlin"",""Dortmund"",""Frankfurt nad Menem"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Kaiserslautern"",""Kolonia"",""Monachium"",""Norymberga"",""Stuttgart"",""Lipsk""}";
 150;244;MINE;"{""Lipsk""}";teren byłej NRD
 151;55;HOST;"{""Johannesburg"",""Bloemfontein"",""Durban"",""Kapsztad"",""Nelspruit"",""Polokwane"",""Port Elizabeth"",""Pretoria"",""Rustenburg""}";
 152;79;HOST;"{""Rio de Janeiro"",""Belo Horizonte"",""Brasília"",""Cuiabá"",""Fortaleza"",""Kurytyba"",""Manaus"",""Natal"",""Porto Alegre"",""Recife"",""Salvador"",""São Paulo""}";
 153;248;HOST;"{""Moskwa"",""Jekaterynburg"",""Kaliningrad"",""Kazań"",""Niżny Nowogród"",""Rostów nad Donem"",""Samara"",""Sankt Petersburg"",""Sarańsk"",""Soczi"",""Wołgograd""}";
-154;162;HOST;"{""Lusajl"",""Doha"",""Ar-Rajjan"",""Al-Wakra"",""Al-Chaur""}";rozegrane XI–XII 2022
-155;100;HOST;"{""Nowy Jork / New Jersey"",""Boston"",""Filadelfia"",""Los Angeles"",""San Francisco"",""Seattle"",""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";finał w East Rutherford (New Jersey)
+154;162;HOST;"{""Doha"",""Al-Chaur""}";Lusajl, Ar-Rajjan, Al-Wakra – miasta w aglomeracji Dohy, rozegrane XI–XII 2022
+155;100;HOST;"{""Nowy Jork"",""Boston"",""Filadelfia"",""Los Angeles"",""Zatoka San Francisco"",""Seattle"",""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";San Francisco – miasto w aglomeracji Zatoki San Francisco, finał w East Rutherford (New Jersey)
 155;95;COHOST;"{""Toronto"",""Vancouver""}";
 155;97;COHOST;"{""Meksyk"",""Guadalajara"",""Monterrey""}";mecz otwarcia w Meksyku
 155;96;MINE;"{""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";Kansas City – stadion w Missouri
@@ -232,26 +232,26 @@
 159;258;COHOST;"{""Edynburg""}";
 159;268;COHOST;"{""Cardiff"",""Llanelli"",""Pontypool"",""Pontypridd""}";
 159;224;COHOST;"{""Dublin"",""Belfast""}";
-159;214;COHOST;"{""Paryż"",""Agen"",""Bayonne"",""Béziers"",""Brive"",""Grenoble"",""Tuluza"",""Villeneuve-d’Ascq""}";
+159;214;COHOST;"{""Paryż"",""Agen"",""Bayonne"",""Béziers"",""Brive-la-Gaillarde"",""Grenoble"",""Tuluza"",""Lille""}";Villeneuve-d’Ascq – miasto w aglomeracji Lille
 159;225;MINE;"{""Belfast""}";
 160;55;HOST;"{""Johannesburg"",""Bloemfontein"",""Durban"",""East London"",""Kapsztad"",""Port Elizabeth"",""Pretoria"",""Rustenburg"",""Stellenbosch""}";
 161;268;HOST;"{""Cardiff"",""Llanelli"",""Wrexham""}";
 161;197;COHOST;"{""Londyn"",""Bristol"",""Huddersfield"",""Leicester""}";
 161;258;COHOST;"{""Edynburg"",""Galashiels"",""Glasgow""}";
 161;224;COHOST;"{""Dublin"",""Limerick"",""Belfast""}";
-161;214;COHOST;"{""Saint-Denis"",""Béziers"",""Bordeaux"",""Lens"",""Tuluza""}";
+161;214;COHOST;"{""Paryż"",""Béziers"",""Bordeaux"",""Lens"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 161;225;MINE;"{""Belfast""}";
-162;274;HOST;"{""Sydney"",""Adelaide"",""Brisbane"",""Canberra"",""Gosford"",""Launceston"",""Melbourne"",""Perth"",""Townsville"",""Wollongong""}";
+162;274;HOST;"{""Sydney"",""Adelajda"",""Brisbane"",""Canberra"",""Gosford"",""Launceston"",""Melbourne"",""Perth"",""Townsville"",""Wollongong""}";
 162;283;CANCELLED;{};odebrane 2002 – spór o reklamy na stadionach | brak danych o miastach
-163;214;HOST;"{""Saint-Denis"",""Bordeaux"",""Lens"",""Lyon"",""Marsylia"",""Montpellier"",""Nantes"",""Paryż"",""Saint-Étienne"",""Tuluza""}";Saint-Denis pod Paryżem
+163;214;HOST;"{""Paryż"",""Bordeaux"",""Lens"",""Lyon"",""Marsylia"",""Montpellier"",""Nantes"",""Saint-Étienne"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 163;268;COHOST;"{""Cardiff""}";
 163;258;COHOST;"{""Edynburg""}";
 164;283;HOST;"{""Auckland"",""Dunedin"",""Hamilton"",""Invercargill"",""Napier"",""Nelson"",""New Plymouth"",""Palmerston North"",""Rotorua"",""Wellington"",""Whangārei""}";mecze z Christchurch przeniesione po trzęsieniu ziemi (II 2011)
 165;197;HOST;"{""Londyn"",""Birmingham"",""Brighton"",""Exeter"",""Gloucester"",""Leeds"",""Leicester"",""Manchester"",""Milton Keynes"",""Newcastle""}";finał na Twickenham
 165;268;COHOST;"{""Cardiff""}";
 166;157;HOST;"{""Jokohama"",""Fukuoka"",""Hamamatsu"",""Kamaishi"",""Kobe"",""Kumagaya"",""Kumamoto"",""Nagoja"",""Ōita"",""Osaka"",""Sapporo"",""Tokio""}";
-167;214;HOST;"{""Saint-Denis"",""Bordeaux"",""Lille"",""Lyon"",""Marsylia"",""Nantes"",""Nicea"",""Saint-Étienne"",""Tuluza""}";Saint-Denis pod Paryżem
-168;274;HOST;"{""Sydney"",""Adelaide"",""Brisbane"",""Melbourne"",""Newcastle"",""Perth"",""Townsville""}";
+167;214;HOST;"{""Paryż"",""Bordeaux"",""Lille"",""Lyon"",""Marsylia"",""Nantes"",""Nicea"",""Saint-Étienne"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
+168;274;HOST;"{""Sydney"",""Adelajda"",""Brisbane"",""Melbourne"",""Newcastle"",""Perth"",""Townsville""}";
 169;100;HOST;{};na razie brak danych o miastach
 170;260;HOST;"{""Malmö""}";tylko chód 50 km M (konkurencja usunięta z IO 1976), IAAF uznaje za MŚ, nienumerowane
 171;223;HOST;"{""Sittard""}";tylko 400 m ppł i 3000 m K (konkurencje spoza IO 1980), IAAF uznaje za MŚ, nienumerowane
@@ -263,7 +263,7 @@
 177;220;HOST;"{""Ateny""}";
 178;222;HOST;"{""Sewilla""}";
 179;95;HOST;"{""Edmonton""}";
-180;214;HOST;"{""Saint-Denis""}";Saint-Denis pod Paryżem
+180;214;HOST;"{""Paryż""}";Saint-Denis – miasto w aglomeracji Paryża
 181;213;HOST;"{""Helsinki""}";
 181;270;CANCELLED;"{""Londyn""}";rząd zrezygnował ze stadionu Picketts Lock (koszty), IAAF odebrała imprezę
 182;157;HOST;"{""Osaka""}";
@@ -328,7 +328,7 @@
 234;208;HOST;"{""Praga""}";
 235;273;HOST;"{""Moskwa""}";
 236;199;HOST;"{""Wiedeń""}";
-237;260;HOST;"{""Sztokholm"",""Södertälje""}";
+237;260;HOST;"{""Sztokholm""}";Södertälje – miasto w aglomeracji Sztokholmu
 238;259;HOST;"{""Berno"",""Fryburg""}";
 239;213;HOST;"{""Turku"",""Helsinki"",""Tampere""}";
 240;208;HOST;"{""Praga"",""Bratysława""}";
@@ -348,9 +348,9 @@
 252;261;MINE;"{""Ostrawa""}";Ostrawa-Witkowice
 253;199;HOST;"{""Wiedeń"",""Innsbruck""}";
 254;235;HOST;"{""Ryga""}";
-255;248;HOST;"{""Moskwa"",""Mytiszczi""}";
+255;248;HOST;"{""Moskwa""}";Mytiszczi – miasto w aglomeracji Moskwy
 256;95;HOST;"{""Quebec"",""Halifax""}";
-257;259;HOST;"{""Berno"",""Kloten""}";
+257;259;HOST;"{""Berno"",""Zurych""}";Kloten – miasto w aglomeracji Zurychu
 258;241;HOST;"{""Kolonia"",""Gelsenkirchen"",""Mannheim""}";
 259;256;HOST;"{""Bratysława"",""Koszyce""}";
 260;213;HOST;"{""Helsinki""}";
@@ -418,8 +418,8 @@
 307;206;MINE;"{""Zagrzeb""}";Chorwacja wtedy w Jugosławii
 308;271;HOST;"{""Rzym"",""Mediolan"",""Neapol"",""Turyn""}";
 309;214;HOST;"{""Paryż"",""Lens"",""Lyon"",""Marsylia"",""Nantes"",""Saint-Étienne"",""Strasburg""}";
-310;247;HOST;"{""Monachium"",""Düsseldorf"",""Frankfurt"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Kolonia"",""Stuttgart""}";
-311;260;HOST;"{""Göteborg"",""Malmö"",""Norrköping"",""Solna""}";
+310;247;HOST;"{""Monachium"",""Düsseldorf"",""Frankfurt nad Menem"",""Gelsenkirchen"",""Hamburg"",""Hanower"",""Kolonia"",""Stuttgart""}";
+311;260;HOST;"{""Göteborg"",""Malmö"",""Norrköping"",""Sztokholm""}";Solna – miasto w aglomeracji Sztokholmu
 312;197;HOST;"{""Londyn"",""Birmingham"",""Leeds"",""Liverpool"",""Manchester"",""Newcastle"",""Nottingham"",""Sheffield""}";
 313;223;HOST;"{""Rotterdam"",""Amsterdam"",""Arnhem"",""Eindhoven""}";
 313;200;COHOST;"{""Bruksela"",""Brugia"",""Charleroi"",""Liège""}";mecz otwarcia w Brukseli
@@ -431,7 +431,7 @@
 316;216;MINE;"{""Lwów""}";teren dawnej Galicji i Lodomerii
 316;218;MINE;"{""Gdańsk""}";teren dawnego Wolnego Miasta Gdańska
 316;261;MINE;"{""Wrocław""}";
-317;214;HOST;"{""Saint-Denis"",""Bordeaux"",""Lens"",""Lille"",""Lyon"",""Marsylia"",""Nicea"",""Paryż"",""Saint-Étienne"",""Tuluza""}";Saint-Denis pod Paryżem
+317;214;HOST;"{""Paryż"",""Bordeaux"",""Lens"",""Lille"",""Lyon"",""Marsylia"",""Nicea"",""Saint-Étienne"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 318;197;HOST;"{""Londyn""}";przełożone o rok – pandemia COVID-19, turniej w 11 krajach
 318;258;COHOST;"{""Glasgow""}";
 318;139;COHOST;"{""Baku""}";
@@ -447,7 +447,7 @@
 318;200;CANCELLED;"{""Bruksela""}";usunięta 2017 – brak nowego stadionu
 318;224;CANCELLED;"{""Dublin""}";usunięty IV 2021 – brak gwarancji kibiców (COVID-19)
 318;231;MINE;"{""Bilbao""}";
-319;241;HOST;"{""Berlin"",""Dortmund"",""Düsseldorf"",""Frankfurt"",""Gelsenkirchen"",""Hamburg"",""Kolonia"",""Monachium"",""Stuttgart"",""Lipsk""}";
+319;241;HOST;"{""Berlin"",""Dortmund"",""Düsseldorf"",""Frankfurt nad Menem"",""Gelsenkirchen"",""Hamburg"",""Kolonia"",""Monachium"",""Stuttgart"",""Lipsk""}";
 319;244;MINE;"{""Lipsk""}";teren byłej NRD
 320;197;HOST;"{""Londyn"",""Birmingham"",""Liverpool"",""Manchester"",""Newcastle""}";
 320;258;COHOST;"{""Glasgow""}";
@@ -466,7 +466,7 @@
 328;260;HOST;"{""Sztokholm""}";
 329;228;HOST;"{""Belgrad""}";
 330;269;HOST;"{""Budapeszt""}";
-331;220;HOST;"{""Pireus""}";
+331;220;HOST;"{""Ateny""}";Pireus – miasto w aglomeracji Aten
 332;213;HOST;"{""Helsinki""}";
 333;271;HOST;"{""Rzym""}";
 334;208;HOST;"{""Praga""}";
@@ -496,7 +496,7 @@
 355;241;HOST;"{""Monachium""}";
 356;241;HOST;"{""Berlin""}";
 357;260;HOST;"{""Sztokholm""}";
-358;259;HOST;"{""St. Moritz""}";
+358;259;HOST;"{""Sankt Moritz""}";
 359;200;HOST;"{""Antwerpia""}";
 360;271;HOST;"{""Mediolan""}";
 361;208;HOST;"{""Stary Smokowiec"",""Szczyrbskie Jezioro""}";
@@ -522,14 +522,14 @@
 378;231;MINE;"{""San Sebastián""}";
 379;271;HOST;"{""Mediolan""}";
 380;199;HOST;"{""Wiedeń""}";
-381;247;HOST;"{""Sindelfingen""}";
+381;247;HOST;"{""Stuttgart""}";Sindelfingen – miasto w aglomeracji Stuttgartu
 382;214;HOST;"{""Grenoble""}";
 383;271;HOST;"{""Mediolan""}";
 384;269;HOST;"{""Budapeszt""}";
 385;260;HOST;"{""Göteborg""}";
-386;220;HOST;"{""Pireus""}";
+386;220;HOST;"{""Ateny""}";Pireus – miasto w aglomeracji Aten
 387;222;HOST;"{""Madryt""}";
-388;214;HOST;"{""Liévin""}";
+388;214;HOST;"{""Lens""}";Liévin – miasto w aglomeracji Lens
 389;269;HOST;"{""Budapeszt""}";
 390;223;HOST;"{""Haga""}";
 391;270;HOST;"{""Glasgow""}";
@@ -561,7 +561,7 @@
 461;222;HOST;"{""Badajoz""}";
 462;214;HOST;"{""Paryż""}";
 463;150;HOST;"{""Tbilisi""}";
-464;222;HOST;"{""Leganés"",""Madryt""}";
+464;222;HOST;"{""Madryt""}";Leganés – miasto w aglomeracji Madrytu
 465;95;HOST;"{""Montreal"",""Ottawa"",""Quebec"",""Toronto"",""Winnipeg""}";
 465;100;COHOST;"{""Filadelfia""}";
 466;95;HOST;"{""Montreal"",""Edmonton"",""Ottawa"",""Winnipeg""}";
@@ -578,7 +578,7 @@
 470;209;COHOST;"{""Praga""}";
 470;241;COHOST;"{""Garmisch-Partenkirchen""}";
 471;95;HOST;"{""Toronto"",""Montreal""}";
-471;100;COHOST;"{""Saint Paul""}";
+471;100;COHOST;"{""Minneapolis–Saint Paul""}";Saint Paul – miasto w aglomeracji Minneapolis–Saint Paul
 471;260;COHOST;"{""Sztokholm""}";
 471;213;COHOST;"{""Helsinki""}";
 471;209;COHOST;"{""Praga""}";
@@ -593,8 +593,8 @@
 478;97;HOST;"{""Meksyk"",""Guadalajara""}";
 479;157;HOST;"{""Jokohama"",""Ibaraki"",""Niigata""}";
 479;165;COHOST;"{""Daegu"",""Suwon"",""Ulsan""}";
-480;214;HOST;"{""Saint-Denis"",""Lyon"",""Paryż"",""Saint-Étienne""}";Saint-Denis pod Paryżem
-481;241;HOST;"{""Frankfurt"",""Hanower"",""Kolonia"",""Norymberga"",""Lipsk""}";
+480;214;HOST;"{""Paryż"",""Lyon"",""Saint-Étienne""}";Saint-Denis – miasto w aglomeracji Paryża
+481;241;HOST;"{""Frankfurt nad Menem"",""Hanower"",""Kolonia"",""Norymberga"",""Lipsk""}";
 481;244;MINE;"{""Lipsk""}";teren byłej NRD
 482;55;HOST;"{""Johannesburg"",""Bloemfontein"",""Pretoria"",""Rustenburg""}";
 483;79;HOST;"{""Rio de Janeiro"",""Belo Horizonte"",""Brasília"",""Fortaleza"",""Recife"",""Salvador""}";
@@ -614,20 +614,20 @@
 496;19;HOST;"{""Gaborone""}";
 497;104;HOST;"{""Nassau""}";
 498;197;HOST;"{""Londyn""}";
-499;214;HOST;"{""Roubaix""}";w ramach wystawy Nord 1911, nieoficjalne ME UIAFA (związek konkurencyjny wobec FIFA)
+499;214;HOST;"{""Lille""}";Roubaix – miasto w aglomeracji Lille, w ramach wystawy Nord 1911, nieoficjalne ME UIAFA (związek konkurencyjny wobec FIFA)
 500;200;HOST;"{""Bruksela""}";turniej LIHG przy kongresie, obok ME
-501;259;HOST;"{""St. Moritz""}";turniej LIHG przy kongresie, obok ME
+501;259;HOST;"{""Sankt Moritz""}";turniej LIHG przy kongresie, obok ME
 502;214;HOST;"{""Chamonix""}";turniej LIHG przy kongresie, obok ME, nazywany też Coupe de Chamonix
 503;145;HOST;"{""Kanton"",""Foshan"",""Jiangmen"",""Zhongshan""}";
-504;260;HOST;"{""Solna"",""Gävle"",""Helsingborg"",""Karlstad"",""Västerås""}";
-505;100;HOST;"{""Pasadena"",""Chicago"",""East Rutherford"",""Foxborough"",""Landover"",""Portland"",""San Jose"",""Stanford""}";
-506;100;HOST;"{""Carson"",""Columbus"",""Foxborough"",""Filadelfia"",""Portland"",""Waszyngton""}";
+504;260;HOST;"{""Sztokholm"",""Gävle"",""Helsingborg"",""Karlstad"",""Västerås""}";Solna – miasto w aglomeracji Sztokholmu
+505;100;HOST;"{""Los Angeles"",""Chicago"",""Nowy Jork"",""Boston"",""Waszyngton"",""Portland"",""Zatoka San Francisco""}";Pasadena – miasto w aglomeracji Los Angeles, East Rutherford (New Jersey) – gmina w aglomeracji Nowego Jorku, Foxborough – gmina w aglomeracji Bostonu, Landover – miejscowość w aglomeracji Waszyngtonu, San Jose – miasto w aglomeracji Zatoki San Francisco, Stanford – miejscowość w aglomeracji Zatoki San Francisco
+506;100;HOST;"{""Los Angeles"",""Columbus"",""Boston"",""Filadelfia"",""Portland"",""Waszyngton""}";Carson – miasto w aglomeracji Los Angeles, Foxborough – gmina w aglomeracji Bostonu
 507;145;HOST;"{""Szanghaj"",""Chengdu"",""Hangzhou"",""Tianjin"",""Wuhan""}";
-508;241;HOST;"{""Frankfurt"",""Augsburg"",""Berlin"",""Bochum"",""Leverkusen"",""Mönchengladbach"",""Sinsheim"",""Wolfsburg"",""Drezno""}";
+508;241;HOST;"{""Frankfurt nad Menem"",""Augsburg"",""Berlin"",""Bochum"",""Leverkusen"",""Mönchengladbach"",""Sinsheim"",""Wolfsburg"",""Drezno""}";
 508;244;MINE;"{""Drezno""}";teren byłej NRD
 509;95;HOST;"{""Vancouver"",""Edmonton"",""Moncton"",""Montreal"",""Ottawa"",""Winnipeg""}";
 510;214;HOST;"{""Lyon"",""Grenoble"",""Hawr"",""Montpellier"",""Nicea"",""Paryż"",""Reims"",""Rennes"",""Valenciennes""}";
-511;274;HOST;"{""Sydney"",""Adelaide"",""Brisbane"",""Melbourne"",""Perth""}";
+511;274;HOST;"{""Sydney"",""Adelajda"",""Brisbane"",""Melbourne"",""Perth""}";
 511;283;COHOST;"{""Auckland"",""Dunedin"",""Hamilton"",""Wellington""}";
 512;79;HOST;"{""Belo Horizonte"",""Brasília"",""Fortaleza"",""Porto Alegre"",""Recife"",""Rio de Janeiro"",""Salvador"",""São Paulo""}";
 513;100;HOST;{};HOST tymczasowo – finał nieustalony | na razie brak danych o miastach
@@ -638,7 +638,7 @@
 514;258;COHOST;{};na razie brak danych o miastach
 514;268;COHOST;{};na razie brak danych o miastach
 514;225;COHOST;{};na razie brak danych o miastach
-515;145;HOST;"{""Kanton"",""Foshan"",""Jiangmen"",""Panyu""}";
+515;145;HOST;"{""Kanton"",""Foshan"",""Jiangmen""}";Panyu – dzielnica Kantonu
 516;271;HOST;"{""Turyn"",""Bari"",""Bolonia"",""Genua"",""Mediolan"",""Neapol"",""Salerno""}";
 517;97;HOST;"{""Meksyk"",""Guadalajara""}";
 519;243;HOST;"{""Oslo"",""Drammen"",""Moss""}";
@@ -646,17 +646,17 @@
 521;211;HOST;"{""Aalborg"",""Frederikshavn"",""Hjørring""}";
 522;271;HOST;"{""Cesena"",""Cesenatico"",""Rimini"",""Santa Sofia""}";
 523;241;HOST;"{""Kaiserslautern""}";
-524;243;HOST;"{""Oslo"",""Lillestrøm"",""Moss""}";
+524;243;HOST;"{""Oslo"",""Moss""}";Lillestrøm – miasto w aglomeracji Oslo
 524;260;COHOST;"{""Karlskoga"",""Karlstad""}";
 525;241;HOST;"{""Ulm"",""Aalen"",""Reutlingen"",""Erfurt"",""Jena""}";
 525;244;MINE;"{""Erfurt"",""Jena""}";teren byłej NRD
 526;197;HOST;"{""Blackburn"",""Blackpool"",""Manchester"",""Preston"",""Warrington""}";
 527;213;HOST;"{""Helsinki"",""Lahti"",""Tampere"",""Turku""}";
-528;260;HOST;"{""Solna"",""Göteborg"",""Halmstad"",""Kalmar"",""Linköping"",""Norrköping"",""Växjö""}";
+528;260;HOST;"{""Sztokholm"",""Göteborg"",""Halmstad"",""Kalmar"",""Linköping"",""Norrköping"",""Växjö""}";Solna – miasto w aglomeracji Sztokholmu
 529;223;HOST;"{""Enschede"",""Breda"",""Deventer"",""Doetinchem"",""Rotterdam"",""Tilburg"",""Utrecht""}";
 530;197;HOST;"{""Londyn"",""Brighton"",""Leigh"",""Manchester"",""Milton Keynes"",""Rotherham"",""Sheffield"",""Southampton""}";
-531;259;HOST;"{""Bazylea"",""Berno"",""Genewa"",""Lucerna"",""St. Gallen"",""Sion"",""Thun"",""Zurych""}";
-532;241;HOST;"{""Monachium"",""Dortmund"",""Düsseldorf"",""Frankfurt"",""Hanower"",""Kolonia"",""Wolfsburg"",""Lipsk""}";
+531;259;HOST;"{""Bazylea"",""Berno"",""Genewa"",""Lucerna"",""Sankt Gallen"",""Sion"",""Thun"",""Zurych""}";
+532;241;HOST;"{""Monachium"",""Dortmund"",""Düsseldorf"",""Frankfurt nad Menem"",""Hanower"",""Kolonia"",""Wolfsburg"",""Lipsk""}";
 532;244;MINE;"{""Lipsk""}";teren byłej NRD
 533;222;HOST;"{""Sewilla""}";
 533;214;COHOST;"{""Lyon""}";
@@ -664,12 +664,12 @@
 535;95;HOST;"{""Ottawa""}";
 536;213;HOST;"{""Tampere""}";
 537;100;HOST;"{""Lake Placid""}";
-538;95;HOST;"{""Kitchener"",""Brampton"",""Brantford"",""Hamilton"",""London"",""Mississauga"",""North York""}";
-539;213;HOST;"{""Espoo"",""Vantaa""}";
-540;95;HOST;"{""Mississauga"",""Barrie"",""Kitchener"",""London"",""Niagara Falls"",""Oshawa"",""Peterborough""}";
-541;100;HOST;"{""Minneapolis"",""Blaine"",""Fridley"",""Plymouth"",""Rochester"",""St. Cloud""}";
+538;95;HOST;"{""Kitchener"",""Toronto"",""Brantford"",""Hamilton"",""London""}";Brampton, Mississauga – miasta w aglomeracji Toronto, North York – dzielnica Toronto
+539;213;HOST;"{""Helsinki""}";Espoo, Vantaa – miasta w aglomeracji Helsinek
+540;95;HOST;"{""Toronto"",""Barrie"",""Kitchener"",""London"",""Niagara Falls"",""Oshawa"",""Peterborough""}";Mississauga – miasto w aglomeracji Toronto
+541;100;HOST;"{""Minneapolis–Saint Paul"",""Rochester"",""St. Cloud""}";Minneapolis, Blaine, Fridley, Plymouth (Minnesota) – miasta w aglomeracji Minneapolis–Saint Paul
 542;145;CANCELLED;"{""Pekin""}";odwołane – epidemia SARS
-543;95;HOST;"{""Halifax"",""Dartmouth""}";
+543;95;HOST;"{""Halifax""}";Dartmouth – dzielnica Halifaksu
 544;260;HOST;"{""Linköping"",""Norrköping""}";
 545;95;HOST;"{""Winnipeg"",""Selkirk""}";
 546;145;HOST;"{""Harbin""}";
@@ -679,19 +679,19 @@
 550;95;HOST;"{""Ottawa""}";
 551;260;HOST;"{""Malmö""}";
 552;95;HOST;"{""Kamloops""}";
-553;100;HOST;"{""Plymouth""}";
-554;213;HOST;"{""Espoo""}";
+553;100;HOST;"{""Detroit""}";Plymouth (Michigan) – miasto w aglomeracji Detroit
+554;213;HOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
 555;95;CANCELLED;"{""Halifax"",""Truro""}";odwołane – pandemia COVID-19
 556;95;HOST;"{""Calgary""}";
 557;211;HOST;"{""Herning"",""Frederikshavn""}";
-558;95;HOST;"{""Brampton""}";
+558;95;HOST;"{""Toronto""}";Brampton – miasto w aglomeracji Toronto
 559;100;HOST;"{""Utica""}";
 560;209;HOST;"{""Czeskie Budziejowice""}";
 561;211;HOST;"{""Herning"",""Esbjerg""}";
 562;95;HOST;"{""Quebec""}";
 563;259;HOST;{};na razie brak danych o miastach
 564;95;HOST;{};na razie brak danych o miastach
-565;247;HOST;"{""Düsseldorf"",""Ratingen""}";
+565;247;HOST;"{""Düsseldorf""}";Ratingen – miasto w aglomeracji Düsseldorfu
 566;208;HOST;"{""Frýdek-Místek"",""Hawierzów""}";
 566;261;MINE;"{""Hawierzów"",""Frýdek-Místek""}";
 567;211;HOST;"{""Esbjerg""}";
@@ -705,38 +705,38 @@
 573;95;HOST;"{""Montreal"",""Sherbrooke""}";
 574;100;HOST;"{""Provo""}";
 575;213;HOST;"{""Hämeenlinna"",""Mikkeli"",""Tampere"",""Vierumäki""}";
-576;95;HOST;"{""Kitchener"",""Mississauga""}";
+576;95;HOST;"{""Kitchener"",""Toronto""}";Mississauga – miasto w aglomeracji Toronto
 577;260;HOST;"{""Skövde""}";
 578;100;HOST;"{""Lake Placid"",""Burlington""}";
 579;213;HOST;"{""Hämeenlinna"",""Salo"",""Tampere""}";
 580;95;HOST;"{""Kitchener""}";
 581;260;HOST;"{""Leksand""}";
 582;100;HOST;"{""Lake Placid""}";
-583;213;HOST;"{""Tikkurila"",""Helsinki"",""Kerava"",""Mikkeli"",""Vierumäki""}";
+583;213;HOST;"{""Helsinki"",""Mikkeli"",""Vierumäki""}";Tikkurila – dzielnica Vantaa w aglomeracji Helsinek, Kerava – miasto w aglomeracji Helsinek
 584;95;HOST;"{""Clarenville"",""St. John’s""}";
 584;98;MINE;"{""Clarenville"",""St. John’s""}";
 585;260;HOST;"{""Nyköping""}";
-586;213;HOST;"{""Kerava"",""Tikkurila""}";
+586;213;HOST;"{""Helsinki""}";Kerava – miasto w aglomeracji Helsinek, Tikkurila – dzielnica Vantaa w aglomeracji Helsinek
 587;100;HOST;"{""Lake Placid""}";
 588;95;HOST;"{""Kamloops""}";
 589;260;HOST;"{""Sundsvall""}";
-590;213;HOST;"{""Järvenpää"",""Kerava"",""Vierumäki""}";
+590;213;HOST;"{""Helsinki"",""Vierumäki""}";Järvenpää, Kerava – miasta w aglomeracji Helsinek
 591;100;HOST;"{""Tampa""}";
 591;96;MINE;"{""Tampa""}";Floryda
 592;95;HOST;"{""Saskatoon""}";
 593;260;CANCELLED;"{""Luleå""}";odwołany – spór szwedzkiego związku z reprezentantkami
 594;268;HOST;"{""Cardiff"",""Aberavon"",""Llanharan"",""Pontypool"",""Swansea""}";
-595;258;HOST;"{""Edynburg"",""Galashiels"",""Kirkcaldy"",""Melrose"",""Milngavie"",""Stirling""}";
+595;258;HOST;"{""Edynburg"",""Galashiels"",""Kirkcaldy"",""Melrose"",""Glasgow"",""Stirling""}";Milngavie – miasto w aglomeracji Glasgow
 596;223;HOST;"{""Amsterdam""}";
-597;222;HOST;"{""Barcelona"",""Cornellà de Llobregat"",""Girona"",""Sant Boi de Llobregat"",""Saragossa""}";
-597;229;MINE;"{""Barcelona"",""Cornellà de Llobregat"",""Girona"",""Sant Boi de Llobregat""}";
-598;95;HOST;"{""Edmonton"",""St. Albert""}";
+597;222;HOST;"{""Barcelona"",""Girona"",""Saragossa""}";Cornellà de Llobregat, Sant Boi de Llobregat – miasta w aglomeracji Barcelony
+597;229;MINE;"{""Barcelona"",""Girona""}";Cornellà de Llobregat, Sant Boi de Llobregat – miasta w aglomeracji Barcelony
+598;95;HOST;"{""Edmonton""}";St. Albert – miasto w aglomeracji Edmonton
 599;197;HOST;"{""Londyn"",""Guildford""}";
-600;214;HOST;"{""Paryż"",""Marcoussis""}";
+600;214;HOST;"{""Paryż""}";Marcoussis – gmina w aglomeracji Paryża
 601;224;HOST;"{""Belfast"",""Dublin""}";
 601;225;MINE;"{""Belfast""}";
 602;283;HOST;"{""Auckland"",""Whangārei""}";przełożone z 2021 – pandemia COVID-19
-603;197;HOST;"{""Londyn"",""Brighton"",""Bristol"",""Exeter"",""Northampton"",""Salford"",""Sunderland"",""York""}";
+603;197;HOST;"{""Londyn"",""Brighton"",""Bristol"",""Exeter"",""Northampton"",""Manchester"",""Sunderland"",""York""}";Salford – miasto w aglomeracji Manchesteru
 604;274;HOST;{};na razie brak danych o miastach
 605;100;HOST;{};na razie brak danych o miastach
 606;214;HOST;"{""Bourg-en-Bresse""}";
@@ -745,29 +745,29 @@
 609;214;HOST;"{""Nicea""}";
 610;271;HOST;"{""Belluno""}";
 611;222;HOST;"{""Almería"",""El Ejido"",""Roquetas de Mar"",""Vera""}";
-612;214;HOST;"{""Lille"",""Armentières"",""Hazebrouck"",""Marquette-lez-Lille"",""Roubaix"",""Tourcoing"",""Villeneuve-d’Ascq""}";
+612;214;HOST;"{""Lille"",""Hazebrouck""}";Armentières, Roubaix, Tourcoing, Villeneuve-d’Ascq – miasta w aglomeracji Lille, Marquette-lez-Lille – gmina w aglomeracji Lille
 613;271;HOST;"{""Treviso"",""San Donà di Piave""}";
 614;260;HOST;"{""Malmö""}";
-615;214;HOST;"{""Tuluza"",""Aucamville"",""Balma"",""Beaumont-de-Lomagne"",""Castelsarrasin"",""Castres"",""L’Union"",""Quint-Fonsegrives"",""Saint-Jean-du-Falga"",""Saint-Orens"",""Tournefeuille"",""Villefranche-de-Lauragais""}";
+615;214;HOST;"{""Tuluza"",""Beaumont-de-Lomagne"",""Castelsarrasin"",""Castres"",""Saint-Jean-du-Falga"",""Villefranche-de-Lauragais""}";Aucamville, Balma, L’Union, Quint-Fonsegrives, Saint-Orens, Tournefeuille – gminy w aglomeracji Tuluzy
 616;241;HOST;"{""Hamburg""}";
 617;271;HOST;"{""San Donà di Piave""}";
 618;222;HOST;"{""Madryt""}";
 619;223;HOST;"{""Amsterdam"",""Drachten"",""Leiden""}";
 620;260;HOST;"{""Enköping"",""Sztokholm""}";
-621;214;HOST;"{""Strasburg"",""Colmar"",""Haguenau"",""Illkirch-Graffenstaden"",""Longwy"",""Metz"",""Sélestat"",""Verdun""}";
-622;222;HOST;"{""A Coruña"",""Ferrol"",""Oleiros"",""Vilagarcía de Arousa""}";
-622;215;MINE;"{""A Coruña"",""Ferrol"",""Oleiros"",""Vilagarcía de Arousa""}";
+621;214;HOST;"{""Strasburg"",""Colmar"",""Haguenau"",""Longwy"",""Metz"",""Sélestat"",""Verdun""}";Illkirch-Graffenstaden – gmina w aglomeracji Strasburga
+622;222;HOST;"{""A Coruña"",""Ferrol"",""Vilagarcía de Arousa""}";Oleiros – gmina w aglomeracji A Coruña
+622;215;MINE;"{""A Coruña"",""Ferrol"",""Vilagarcía de Arousa""}";Oleiros – gmina w aglomeracji A Coruña
 623;271;HOST;"{""Rovereto""}";
 624;222;HOST;"{""Madryt""}";
 625;200;HOST;"{""Bruksela""}";
 626;259;HOST;"{""Unterägeri""}";
 627;222;HOST;"{""Madryt""}";
-628;200;HOST;"{""Waterloo""}";
+628;200;HOST;"{""Bruksela""}";Waterloo – gmina w aglomeracji Brukseli
 629;222;HOST;"{""Madryt""}";
 629;223;COHOST;"{""Amsterdam""}";
 629;241;COHOST;"{""Bonn""}";
 636;283;HOST;"{""Auckland"",""Dunedin"",""Wellington""}";
-637;95;HOST;"{""Vancouver"",""Langley""}";
+637;95;HOST;"{""Vancouver""}";Langley – miasto w aglomeracji Vancouver
 638;269;HOST;"{""Budapeszt""}";
 639;222;HOST;"{""Madryt""}";
 639;246;COHOST;"{""Lizbona""}";
@@ -808,7 +808,7 @@
 667;248;COHOST;"{""Moskwa""}";
 667;260;COHOST;"{""Sztokholm""}";
 668;209;COHOST;"{""Zlín""}";
-668;213;COHOST;"{""Helsinki"",""Espoo""}";
+668;213;COHOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
 668;248;COHOST;"{""Moskwa""}";
 668;260;COHOST;"{""Sztokholm""}";
 669;209;COHOST;"{""Zlín"",""Pardubice""}";
@@ -820,7 +820,7 @@
 670;248;COHOST;"{""Moskwa""}";
 670;260;COHOST;"{""Sztokholm""}";
 671;209;COHOST;"{""Zlín"",""Pardubice""}";
-671;213;COHOST;"{""Helsinki"",""Espoo""}";
+671;213;COHOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
 671;248;COHOST;"{""Moskwa""}";
 671;260;COHOST;"{""Sztokholm"",""Karlstad""}";
 672;209;COHOST;"{""Pardubice"",""Praga""}";
@@ -849,11 +849,11 @@
 677;260;COHOST;"{""Sztokholm"",""Malmö""}";
 678;209;COHOST;"{""Karlowe Wary"",""Praga""}";
 678;213;COHOST;"{""Helsinki""}";
-678;248;COHOST;"{""Moskwa"",""Podolsk""}";
+678;248;COHOST;"{""Moskwa""}";Podolsk – miasto w aglomeracji Moskwy
 678;260;COHOST;"{""Sztokholm"",""Jönköping""}";
 679;209;COHOST;"{""Brno"",""Czeskie Budziejowice""}";
-679;213;COHOST;"{""Helsinki"",""Espoo""}";
-679;248;COHOST;"{""Moskwa"",""Mytiszczi""}";
+679;213;COHOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
+679;248;COHOST;"{""Moskwa""}";Mytiszczi – miasto w aglomeracji Moskwy
 679;260;COHOST;"{""Sztokholm"",""Malmö""}";
 680;209;COHOST;"{""Brno"",""Chomutov""}";
 680;213;COHOST;"{""Helsinki""}";
@@ -869,12 +869,12 @@
 682;260;COHOST;"{""Sztokholm"",""Gävle""}";
 683;209;COHOST;"{""Praga"",""Karlowe Wary"",""Znojmo"",""Brno""}";
 683;213;COHOST;"{""Helsinki"",""Tampere""}";
-683;248;COHOST;"{""Soczi"",""Mytiszczi""}";
+683;248;COHOST;"{""Soczi"",""Moskwa""}";Mytiszczi – miasto w aglomeracji Moskwy
 683;260;COHOST;"{""Leksand"",""Västerås"",""Sztokholm"",""Umeå"",""Timrå""}";
 684;209;COHOST;"{""Praga"",""Trzyniec"",""Ostrawa"",""Znojmo""}";
 684;213;COHOST;"{""Helsinki"",""Oulu"",""Kouvola""}";
 684;248;COHOST;"{""Moskwa""}";
-684;260;COHOST;"{""Örnsköldsvik"",""Örebro"",""Sztokholm"",""Södertälje"",""Västerås""}";
+684;260;COHOST;"{""Örnsköldsvik"",""Örebro"",""Sztokholm"",""Västerås""}";Södertälje – miasto w aglomeracji Sztokholmu
 684;261;MINE;"{""Trzyniec"",""Ostrawa""}";
 685;209;COHOST;"{""Czeskie Budziejowice"",""Pilzno""}";
 685;213;COHOST;"{""Helsinki""}";
@@ -883,7 +883,7 @@
 686;209;COHOST;"{""Pardubice"",""Praga""}";
 686;213;COHOST;"{""Helsinki""}";
 686;248;COHOST;"{""Moskwa"",""Jarosławl""}";
-686;260;COHOST;"{""Sztokholm"",""Södertälje"",""Örebro""}";
+686;260;COHOST;"{""Sztokholm"",""Örebro""}";Södertälje – miasto w aglomeracji Sztokholmu
 686;259;COHOST;"{""Biel/Bienne""}";
 687;209;COHOST;"{""Brno"",""Praga""}";
 687;213;COHOST;"{""Helsinki"",""Tampere""}";
@@ -910,15 +910,15 @@
 692;209;COHOST;"{""Brno"",""Praga""}";
 692;213;COHOST;"{""Tampere""}";
 692;260;COHOST;"{""Karlstad"",""Karlskoga"",""Växjö""}";
-692;259;COHOST;"{""Zurych"",""Kloten""}";
+692;259;COHOST;"{""Zurych""}";Kloten – miasto w aglomeracji Zurychu
 693;209;COHOST;"{""Brno"",""Pardubice"",""Karlowe Wary""}";
 693;213;COHOST;"{""Helsinki""}";
 693;260;COHOST;"{""Sztokholm""}";
-693;259;COHOST;"{""Fryburg"",""Langnau im Emmental"",""Kloten""}";
+693;259;COHOST;"{""Fryburg"",""Langnau im Emmental"",""Zurych""}";Kloten – miasto w aglomeracji Zurychu
 694;209;COHOST;"{""Czeskie Budziejowice"",""Liberec""}";
 694;213;COHOST;"{""Tampere""}";
 694;260;COHOST;"{""Ängelholm""}";
-694;259;COHOST;"{""Zurych"",""Kloten""}";
+694;259;COHOST;"{""Zurych""}";Kloten – miasto w aglomeracji Zurychu
 695;248;HOST;"{""Moskwa"",""Sankt Petersburg""}";
 696;248;HOST;"{""Moskwa""}";
 697;248;HOST;"{""Moskwa""}";
@@ -957,7 +957,7 @@
 976;241;HOST;"{""Frankfurt nad Menem""}";
 977;271;HOST;"{""Rzym""}";
 978;270;HOST;"{""Birmingham""}";
-979;214;HOST;"{""Villeneuve-d’Ascq""}";
+979;214;HOST;"{""Lille""}";Villeneuve-d’Ascq – miasto w aglomeracji Lille
 980;222;HOST;"{""Madryt""}";
 981;241;HOST;"{""Monachium""}";
 982;248;HOST;"{""Sankt Petersburg""}";
@@ -1026,7 +1026,8 @@
 1060;205;HOST;"{""Sofia""}";
 1061;250;HOST;"{""Bukareszt""}";
 1062;195;HOST;"{""Tirana""}";
-1088;241;HOST;{};brak danych o miastach
+1088;241;HOST;"{""Berlin"",""Dessau"",""Lipsk"",""Magdeburg"",""Weißenfels""}";
+1088;199;CANCELLED;{};pierwotny gospodarz, MŚ przeniesione do Niemiec po Anschlussie (III 1938) | brak danych o miastach
 1089;214;HOST;{};brak danych o miastach
 1090;259;HOST;{};brak danych o miastach
 1091;247;HOST;{};brak danych o miastach
@@ -1060,9 +1061,1611 @@
 1119;239;HOST;"{""Monako""}";
 1120;234;HOST;"{""Luksemburg""}";
 1121;146;HOST;{};na razie brak danych o miastach
-1122;237;HOST;"{""Marsa""}";
+1122;237;HOST;"{""Valletta""}";Marsa – miasto w aglomeracji Valletty
 1123;232;HOST;"{""Schaan""}";
 1124;252;HOST;"{""Serravalle""}";przełożone z 2020 – pandemia COVID-19
-1125;237;HOST;"{""Marsa""}";
+1125;237;HOST;"{""Valletta""}";Marsa – miasto w aglomeracji Valletty
 1126;219;HOST;"{""Gibraltar""}";
 1127;239;HOST;"{""Monako""}";
+1128;100;HOST;"{""Minneapolis–Saint Paul""}";Minneapolis, Saint Paul – miasta w aglomeracji Minneapolis–Saint Paul
+1129;100;HOST;"{""Los Angeles""}";Anaheim – miasto w aglomeracji Los Angeles
+1130;100;HOST;"{""Los Angeles""}";Anaheim – miasto w aglomeracji Los Angeles
+1131;209;HOST;"{""Hradec Králové""}";
+1132;100;HOST;"{""Ellenton""}";
+1132;96;MINE;"{""Ellenton""}";Floryda
+1133;241;HOST;"{""Norymberga"",""Pfaffenhofen an der Ilm""}";
+1134;241;HOST;"{""Norymberga"",""Amberg""}";
+1135;241;HOST;"{""Bad Tölz""}";
+1136;213;HOST;"{""Kuopio""}";
+1137;269;HOST;"{""Budapeszt""}";
+1138;241;HOST;"{""Landshut"",""Passau""}";
+1139;256;HOST;"{""Bratysława""}";
+1140;241;HOST;"{""Ingolstadt""}";
+1141;260;HOST;"{""Karlstad""}";
+1142;209;HOST;"{""Pardubice""}";
+1143;241;HOST;"{""Ingolstadt""}";
+1144;241;HOST;"{""Drezno""}";
+1144;244;MINE;"{""Drezno""}";teren byłej NRD
+1145;209;HOST;"{""Pardubice""}";
+1146;213;HOST;"{""Tampere""}";
+1147;256;HOST;"{""Bratysława""}";
+1148;199;HOST;"{""Innsbruck""}";
+1149;241;HOST;"{""Berlin""}";
+1150;260;HOST;"{""Göteborg"",""Jönköping"",""Kristianstad"",""Lund"",""Malmö"",""Växjö"",""Örebro""}";
+1151;244;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1152;247;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1153;208;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1154;260;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1155;214;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1156;244;HOST;"{""Berlin"",""Brandenburg an der Havel"",""Dessau"",""Erfurt"",""Gera"",""Halle"",""Karl-Marx-Stadt"",""Magdeburg"",""Rostock"",""Schwerin"",""Wismar""}";
+1157;211;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1158;247;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1159;259;HOST;"{""Zurych"",""Aarau"",""Bazylea"",""Berno"",""Davos"",""Genewa"",""La Chaux-de-Fonds"",""Lucerna"",""Olten"",""Solura"",""Sankt Gallen"",""Winterthur""}";
+1160;208;HOST;"{""Praga"",""Bratysława"",""Ostrawa"",""Pilzno"",""Preszów"",""Zlín"",""Żylina""}";
+1160;256;MINE;"{""Bratysława"",""Preszów"",""Żylina""}";
+1160;261;MINE;"{""Ostrawa""}";
+1161;260;HOST;"{""Sztokholm"",""Eskilstuna"",""Göteborg"",""Halmstad"",""Karlstad"",""Malmö"",""Umeå""}";
+1162;226;HOST;"{""Reykjavík"",""Akureyri""}";Hafnarfjörður, Kópavogur – miasta w aglomeracji Reykjavíku
+1163;157;HOST;"{""Kumamoto"",""Yatsushiro""}";
+1164;26;HOST;"{""Kair"",""Ismailia"",""Port Said""}";
+1165;214;HOST;"{""Paryż"",""Albertville"",""Amnéville"",""Besançon"",""Dunkierka"",""Marsylia"",""Montpellier"",""Nantes"",""Tuluza""}";
+1166;246;HOST;"{""Lizbona"",""Caminha"",""Porto"",""Funchal"",""Guimarães"",""Póvoa de Varzim"",""Rio Maior"",""São João da Madeira"",""Viseu""}";Espinho – miasto w aglomeracji Porto
+1167;69;HOST;"{""Tunis"",""Nabul"",""Safakis"",""Susa""}";Radès – miasto w aglomeracji Tunisu
+1168;241;HOST;"{""Kolonia"",""Berlin"",""Brema"",""Dortmund"",""Hamburg"",""Kilonia"",""Lemgo"",""Magdeburg"",""Mannheim"",""Stuttgart"",""Wetzlar""}";
+1168;244;MINE;"{""Magdeburg""}";teren byłej NRD
+1169;206;HOST;"{""Split"",""Osijek"",""Poreč"",""Pula"",""Varaždin"",""Zadar"",""Zagrzeb""}";
+1170;260;HOST;"{""Malmö"",""Göteborg"",""Jönköping"",""Kristianstad"",""Linköping"",""Lund"",""Norrköping"",""Skövde""}";
+1171;222;HOST;"{""Barcelona"",""Guadalajara"",""Madryt"",""Saragossa"",""Sewilla""}";Granollers – miasto w aglomeracji Barcelony
+1171;229;MINE;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
+1172;162;HOST;"{""Doha""}";Lusajl, Ar-Rajjan – miasta w aglomeracji Dohy
+1173;214;HOST;"{""Paryż"",""Albertville"",""Brest"",""Lille"",""Metz"",""Montpellier"",""Nantes"",""Rouen""}";
+1174;211;HOST;"{""Herning"",""Kopenhaga""}";
+1174;241;COHOST;"{""Berlin"",""Hamburg"",""Kolonia"",""Monachium""}";
+1175;26;HOST;"{""Kair"",""Borg el-Arab"",""Nowa Stolica Administracyjna""}";6 Października – miasto satelickie w aglomeracji Kairu
+1176;260;HOST;"{""Sztokholm"",""Göteborg"",""Jönköping"",""Kristianstad"",""Malmö""}";
+1176;245;COHOST;"{""Gdańsk"",""Katowice"",""Kraków"",""Płock""}";
+1176;261;MINE;"{""Katowice""}";
+1177;243;HOST;"{""Oslo""}";Bærum – gmina w aglomeracji Oslo
+1177;206;COHOST;"{""Zagrzeb"",""Poreč"",""Varaždin""}";
+1177;211;COHOST;"{""Herning""}";
+1178;241;HOST;"{""Kolonia"",""Hanower"",""Kilonia"",""Magdeburg"",""Monachium"",""Stuttgart""}";
+1178;244;MINE;"{""Magdeburg""}";teren byłej NRD
+1179;214;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1179;241;COHOST;"{""(miasta jeszcze nie podane)""}";
+1180;211;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1180;226;COHOST;"{""(miasta jeszcze nie podane)""}";
+1180;243;COHOST;"{""(miasta jeszcze nie podane)""}";
+1181;228;HOST;"{""Belgrad"",""Virovitica""}";
+1181;206;MINE;"{""Virovitica""}";
+1182;250;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1183;247;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1184;273;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – interwencja wojsk Układu Warszawskiego w Czechosłowacji
+1185;223;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1186;228;HOST;"{""Sarajewo"",""Šibenik"",""Varaždin"",""Zavidovići""}";pozostałe miasta nieznane
+1186;204;MINE;"{""Sarajewo"",""Zavidovići""}";
+1186;206;MINE;"{""Šibenik"",""Varaždin""}";
+1187;273;HOST;"{""Wilno"",""Kijów"",""Rostów nad Donem""}";
+1187;233;MINE;"{""Wilno""}";
+1187;263;MINE;"{""Kijów""}";
+1188;208;HOST;"{""Bratysława"",""Cheb"",""Trnawa"",""Zlín""}";
+1188;256;MINE;"{""Bratysława"",""Trnawa""}";
+1189;269;HOST;"{""Szolnok"",""Budapeszt"",""Debreczyn"",""Eger"",""Győr"",""Miszkolc"",""Pecz"",""Veszprém""}";
+1190;223;HOST;"{""Rotterdam"",""Almere"",""Amsterdam"",""Apeldoorn"",""Arnhem"",""Breda"",""Delft"",""Enschede"",""Groningen"",""Haga"",""Heerlen"",""Hoorn"",""Leeuwarden"",""Sittard"",""Utrecht"",""Veenendaal"",""Weert""}";Schiedam – miasto w aglomeracji Rotterdamu, pozostałe miasta nieznane
+1191;165;HOST;"{""Seul""}";
+1192;243;HOST;"{""Oslo"",""Bergen""}";pozostałe miasta nieznane
+1193;199;HOST;"{""Wiedeń"",""Krems an der Donau"",""Sankt Pölten"",""Wiener Neustadt""}";Stockerau – miasto w aglomeracji Wiednia, pozostałe miasta nieznane
+1193;269;COHOST;"{""Budapeszt"",""Győr""}";
+1194;241;HOST;"{""Berlin"",""Hamburg"",""Hanower"",""Neubrandenburg"",""Rotenburg an der Fulda"",""Saarbrücken"",""Stuttgart""}";Sindelfingen – miasto w aglomeracji Stuttgartu
+1194;244;MINE;"{""Neubrandenburg""}";teren byłej NRD
+1195;243;HOST;"{""Lillehammer"",""Gjøvik""}";pozostałe miasta nieznane
+1195;211;COHOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1196;271;HOST;"{""Merano"",""Bolzano"",""Bressanone"",""Trydent""}";
+1197;206;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
+1198;248;HOST;"{""Sankt Petersburg""}";
+1199;214;HOST;"{""Paryż"",""Beauvais"",""Dijon"",""Lyon"",""Metz"",""Nantes"",""Nîmes"",""Pau"",""Saint-Brieuc"",""Tulon""}";Plaisir – gmina w aglomeracji Paryża
+1200;145;HOST;"{""Nankin"",""Changzhou"",""Suzhou"",""Wuxi"",""Yangzhou"",""Zhangjiagang""}";
+1201;79;HOST;"{""São Paulo""}";Barueri, São Bernardo do Campo – miasta w aglomeracji São Paulo
+1202;253;HOST;"{""Belgrad"",""Niš"",""Nowy Sad"",""Zrenjanin""}";
+1203;211;HOST;"{""Herning"",""Frederikshavn"",""Kolding"",""Næstved""}";
+1204;241;HOST;"{""Hamburg"",""Bietigheim-Bissingen"",""Lipsk"",""Magdeburg"",""Oldenburg"",""Trewir""}";
+1204;244;MINE;"{""Lipsk"",""Magdeburg""}";teren byłej NRD
+1205;157;HOST;"{""Kumamoto"",""Yatsushiro""}";
+1206;222;HOST;"{""Barcelona"",""Castellón de la Plana"",""Llíria"",""Torrevieja""}";Granollers – miasto w aglomeracji Barcelony
+1206;229;MINE;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
+1207;211;HOST;"{""Herning"",""Frederikshavn""}";
+1207;243;COHOST;"{""Stavanger"",""Trondheim""}";
+1207;260;COHOST;"{""Göteborg"",""Helsingborg""}";
+1208;223;HOST;"{""Rotterdam"",""'s-Hertogenbosch""}";
+1208;241;COHOST;"{""Dortmund"",""Stuttgart"",""Trewir""}";
+1209;269;HOST;"{""Budapeszt"",""Debreczyn"",""Győr"",""Tatabánya""}";HOST tymczasowo – finał nieustalony
+1210;222;HOST;"{""(miasta jeszcze nie podane)""}";
+1211;209;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1211;245;COHOST;"{""(miasta jeszcze nie podane)""}";
+1212;246;HOST;"{""Porto"",""Lizbona""}";Almada – miasto w aglomeracji Lizbony
+1213;222;HOST;"{""Sewilla"",""Ciudad Real""}";
+1214;271;HOST;"{""Bolzano"",""Merano""}";
+1215;206;HOST;"{""Zagrzeb"",""Rijeka""}";
+1216;260;HOST;"{""Sztokholm"",""Göteborg"",""Helsingborg"",""Jönköping"",""Skövde""}";
+1217;257;HOST;"{""Lublana"",""Celje"",""Koper""}";
+1218;259;HOST;"{""Zurych"",""Bazylea"",""Berno"",""Sankt Gallen"",""Sursee""}";
+1219;243;HOST;"{""Lillehammer"",""Bergen"",""Drammen"",""Stavanger"",""Trondheim""}";
+1220;199;HOST;"{""Wiedeń"",""Graz"",""Innsbruck"",""Linz"",""Wiener Neustadt""}";
+1221;253;HOST;"{""Belgrad"",""Niš"",""Nowy Sad"",""Vršac""}";
+1222;211;HOST;"{""Herning"",""Aalborg"",""Aarhus"",""Kopenhaga""}";Brøndby – gmina w aglomeracji Kopenhagi
+1223;245;HOST;"{""Kraków"",""Gdańsk"",""Katowice"",""Wrocław""}";
+1223;261;MINE;"{""Katowice"",""Wrocław""}";
+1224;206;HOST;"{""Zagrzeb"",""Poreč"",""Split"",""Varaždin""}";
+1225;260;HOST;"{""Sztokholm"",""Göteborg"",""Malmö""}";
+1225;199;COHOST;"{""Wiedeń"",""Graz""}";
+1225;243;COHOST;"{""Trondheim""}";
+1226;269;HOST;"{""Budapeszt"",""Debreczyn"",""Szeged""}";
+1226;256;COHOST;"{""Bratysława"",""Koszyce""}";
+1227;241;HOST;"{""Kolonia"",""Berlin"",""Düsseldorf"",""Hamburg"",""Mannheim"",""Monachium""}";
+1228;211;HOST;"{""Herning""}";
+1228;243;COHOST;"{""Oslo""}";Bærum – gmina w aglomeracji Oslo
+1228;260;COHOST;"{""Kristianstad"",""Malmö""}";
+1229;246;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1229;222;COHOST;"{""(miasta jeszcze nie podane)""}";
+1229;259;COHOST;"{""(miasta jeszcze nie podane)""}";
+1230;209;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1230;211;COHOST;"{""(miasta jeszcze nie podane)""}";
+1230;245;COHOST;"{""(miasta jeszcze nie podane)""}";
+1231;214;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1231;241;COHOST;"{""(miasta jeszcze nie podane)""}";
+1232;241;HOST;"{""Berlin"",""Bonn"",""Magdeburg"",""Oberhausen"",""Oldenburg"",""Stuttgart""}";Waiblingen – miasto w aglomeracji Stuttgartu
+1232;244;MINE;"{""Magdeburg""}";teren byłej NRD
+1233;211;HOST;"{""Herning"",""Kopenhaga"",""Fredericia"",""Vejle""}";Brøndby – gmina w aglomeracji Kopenhagi
+1234;223;HOST;"{""'s-Hertogenbosch"",""Amsterdam""}";
+1235;250;HOST;"{""Râmnicu Vâlcea"",""Bukareszt""}";
+1236;211;HOST;"{""Aarhus"",""Kopenhaga"",""Helsinge""}";Farum – miasto w aglomeracji Kopenhagi
+1237;269;HOST;"{""Budapeszt"",""Békéscsaba"",""Debreczyn"",""Győr"",""Zalaegerszeg""}";
+1238;260;HOST;"{""Sztokholm"",""Göteborg"",""Malmö"",""Skövde""}";
+1239;236;HOST;"{""Skopje"",""Ochryda""}";
+1240;211;HOST;"{""Herning"",""Aalborg"",""Aarhus""}";
+1240;243;COHOST;"{""Larvik"",""Lillehammer""}";
+1241;253;HOST;"{""Belgrad"",""Niš"",""Nowy Sad"",""Vršac""}";
+1242;269;HOST;"{""Budapeszt"",""Debreczyn"",""Győr""}";
+1242;206;COHOST;"{""Zagrzeb"",""Osijek"",""Varaždin""}";
+1243;260;HOST;"{""Göteborg"",""Helsingborg"",""Kristianstad"",""Malmö"",""Sztokholm""}";
+1244;214;HOST;"{""Paryż"",""Brest"",""Montbéliard"",""Nancy"",""Nantes""}";
+1245;211;HOST;"{""Herning"",""Kolding""}";
+1245;243;CANCELLED;"{""Oslo"",""Stavanger"",""Trondheim""}";zrezygnowała ze współorganizacji – pandemia COVID-19
+1246;257;HOST;"{""Lublana"",""Celje""}";
+1246;207;COHOST;"{""Podgorica""}";
+1246;236;COHOST;"{""Skopje""}";
+1247;199;HOST;"{""Wiedeń"",""Innsbruck""}";
+1247;269;COHOST;"{""Debreczyn""}";
+1247;259;COHOST;"{""Bazylea""}";
+1248;245;HOST;"{""Katowice""}";
+1248;209;COHOST;"{""Brno""}";
+1248;256;COHOST;"{""Bratysława""}";
+1248;250;COHOST;"{""Oradea"",""Kluż-Napoka""}";
+1248;188;COHOST;"{""Antalya""}";
+1248;261;MINE;"{""Katowice""}";
+1249;211;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1249;243;COHOST;"{""(miasta jeszcze nie podane)""}";
+1249;260;COHOST;"{""(miasta jeszcze nie podane)""}";
+1250;200;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1250;214;COHOST;"{""(miasta jeszcze nie podane)""}";
+1251;211;HOST;"{""(miasta jeszcze nie podane)""}";HOST tymczasowo – finał nieustalony
+1251;241;COHOST;"{""(miasta jeszcze nie podane)""}";
+1251;245;COHOST;"{""(miasta jeszcze nie podane)""}";
+1252;26;HOST;"{""El Gouna""}";
+1253;79;HOST;"{""Rio de Janeiro""}";
+1254;222;HOST;"{""Kadyks""}";
+1255;188;HOST;"{""Antalya""}";
+1256;177;HOST;"{""Maskat""}";
+1257;79;HOST;"{""Recife""}";
+1258;269;HOST;"{""Budapeszt""}";
+1259;248;HOST;"{""Kazań""}";
+1260;271;CANCELLED;"{""Pescara""}";odwołane – pandemia COVID-19
+1261;220;HOST;"{""Kreta""}";
+1262;145;HOST;"{""Pingtan""}";
+1263;206;HOST;"{""Zagrzeb""}";
+1264;177;HOST;"{""Salalah""}";
+1265;271;HOST;"{""Gaeta""}";
+1266;222;HOST;"{""Kadyks""}";
+1267;188;HOST;"{""Alanya""}";
+1268;241;HOST;"{""Cuxhaven""}";
+1269;271;HOST;"{""Misano Adriatico""}";
+1270;243;HOST;"{""Larvik""}";
+1271;206;HOST;"{""Umag""}";
+1272;211;HOST;"{""Randers""}";
+1273;222;HOST;"{""Lloret de Mar""}";
+1273;229;MINE;"{""Lloret de Mar""}";
+1274;206;HOST;"{""Zagrzeb""}";
+1275;245;HOST;"{""Stare Jabłonki""}";
+1276;205;HOST;"{""Warna""}";
+1277;246;HOST;"{""Nazaré""}";
+1278;188;HOST;"{""Alanya""}";
+1279;26;HOST;"{""Kair""}";
+1280;26;HOST;"{""Kair""}";
+1281;222;HOST;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
+1281;229;MINE;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
+1282;260;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – pandemia COVID-19
+1283;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – pandemia COVID-19
+1284;246;HOST;"{""Leiria""}";mistrzostwa świata i Europy naraz – liczone jako MŚ
+1285;162;HOST;"{""Doha""}";
+1285;100;CANCELLED;"{""San Diego""}";przyznane San Diego, organizator zrezygnował – brak sponsorów
+1286;153;CANCELLED;"{""Bali""}";odwołane miesiąc przed startem – brak finansowania
+1287;247;HOST;"{""Dortmund"",""Bochum"",""Duisburg""}";
+1288;247;HOST;"{""Dortmund"",""Essen"",""Münster""}";
+1289;247;HOST;"{""Dortmund"",""Essen"",""Kilonia"",""Minden"",""Münster"",""Unna""}";
+1290;247;HOST;"{""Dortmund"",""Bergkamen"",""Bremerhaven"",""Essen"",""Hanower"",""Münster"",""Unna""}";
+1291;247;HOST;"{""Dortmund"",""Paderborn"",""Wuppertal"",""Kilonia""}";
+1292;247;HOST;"{""Dortmund"",""Wilhelmshaven"",""Baunatal"",""Mülheim an der Ruhr"",""Hanower"",""Hamburg"",""Berlin"",""Bergkamen""}";Oberaden – dzielnica Bergkamen
+1293;241;HOST;"{""Frankfurt nad Menem"",""Karlsruhe""}";
+1294;241;HOST;"{""Karlsruhe"",""Heidelberg"",""Stuttgart""}";Eppelheim – miasto w aglomeracji Heidelbergu, Böblingen – miasto w aglomeracji Stuttgartu
+1295;241;HOST;"{""Karlsruhe"",""Stuttgart"",""Göppingen""}";
+1296;241;HOST;"{""Stuttgart"",""Ludwigshafen"",""Karlsruhe"",""Ellwangen"",""Göppingen"",""Reutlingen""}";
+1297;241;HOST;"{""Berlin"",""Frankfurt nad Odrą""}";
+1298;241;HOST;"{""Riesa"",""Drezno"",""Zwickau""}";
+1298;244;MINE;"{""Riesa"",""Drezno"",""Zwickau""}";teren byłej NRD
+1299;241;HOST;"{""Riesa"",""Lipsk""}";
+1299;244;MINE;"{""Riesa"",""Lipsk""}";teren byłej NRD
+1300;241;HOST;"{""Hanower"",""Brema"",""Magdeburg"",""Halle (Westfalia)""}";
+1300;244;MINE;"{""Magdeburg""}";teren byłej NRD
+1301;241;HOST;"{""Dortmund"",""Halle (Westfalia)""}";
+1302;241;HOST;"{""Kolonia"",""Halle (Westfalia)"",""Hanower""}";
+1303;241;HOST;"{""Berlin"",""Hanower"",""Halle (Westfalia)""}";
+1304;241;HOST;"{""Hamburg"",""Brema""}";
+1305;241;HOST;"{""Kilonia"",""Flensburg"",""Hamburg""}";
+1306;260;HOST;"{""Göteborg"",""Halmstad"",""Alingsås"",""Falköping"",""Borås"",""Trollhättan"",""Malmö"",""Vänersborg""}";
+1307;260;HOST;"{""Göteborg"",""Motala"",""Eskilstuna"",""Sztokholm"",""Linköping"",""Malmö"",""Uppsala"",""Ludvika"",""Västerås"",""Skara"",""Alingsås"",""Örebro"",""Borås""}";pozostałe miasta nieznane
+1308;260;HOST;"{""Göteborg"",""Kristianstad"",""Karlskrona"",""Landskrona"",""Halmstad"",""Sztokholm"",""Helsingborg"",""Malmö"",""Ängelholm""}";pozostałe miasta nieznane
+1309;260;HOST;"{""Göteborg"",""Sztokholm"",""Norrköping"",""Örebro"",""Eskilstuna"",""Borlänge"",""Helsingborg"",""Ystad"",""Lund"",""Malmö"",""Kristianstad"",""Falköping""}";pozostałe miasta nieznane
+1310;260;HOST;"{""Sztokholm"",""Växjö"",""Malmö"",""Kristianstad"",""Kalmar"",""Värnamo"",""Ystad"",""Borlänge"",""Katrineholm"",""Örebro"",""Uppsala"",""Eskilstuna"",""Motala"",""Piteå"",""Umeå""}";
+1311;260;HOST;"{""Sztokholm"",""Göteborg"",""Malmö"",""Halmstad"",""Örebro"",""Karlstad"",""Eskilstuna"",""Uppsala"",""Umeå""}";pozostałe miasta nieznane
+1312;260;HOST;"{""Sztokholm"",""Skövde"",""Trollhättan"",""Göteborg"",""Ystad"",""Hässleholm"",""Helsingborg"",""Västerås""}";
+1313;260;HOST;"{""Göteborg"",""Skene"",""Trollhättan"",""Skövde""}";
+1313;243;COHOST;"{""Drammen"",""Oslo"",""Gjøvik""}";Lillestrøm – miasto w aglomeracji Oslo
+1314;260;HOST;"{""Göteborg"",""Trelleborg"",""Malmö"",""Borlänge"",""Ludvika""}";
+1315;260;HOST;"{""Göteborg"",""Sztokholm"",""Jönköping"",""Borlänge"",""Ludvika""}";
+1316;260;HOST;"{""Malmö"",""Växjö"",""Helsingborg""}";
+1316;241;COHOST;"{""Brema"",""Hanower""}";
+1317;260;HOST;"{""Malmö"",""Halmstad""}";
+1318;157;HOST;"{""Tokio"",""Kobe""}";
+1319;271;HOST;"{""Jesolo"",""Caorle""}";
+1320;271;HOST;"{""Caorle"",""Jesolo""}";
+1321;271;HOST;"{""Jesolo""}";
+1322;271;HOST;"{""Arco"",""Riva del Garda""}";
+1323;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane pod naciskiem hiszpańskiej federacji, FIEFF rozwiązana w 1972?
+1324;233;HOST;"{""Wilno""}";
+1325;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
+1326;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
+1327;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
+1328;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
+1329;214;HOST;"{""Lyon""}";Écully, Tassin-la-Demi-Lune – gminy w aglomeracji Lyonu
+1330;199;HOST;"{""Sankt Pölten""}";
+1331;260;HOST;"{""Sölvesborg""}";
+1332;246;HOST;"{""Leiria""}";
+1333;206;HOST;"{""Zagrzeb""}";
+1334;258;HOST;"{""Edynburg""}";
+1335;151;HOST;"{""Hongkong""}";
+1336;77;HOST;"{""Mar del Plata""}";
+1337;151;HOST;"{""Hongkong""}";
+1338;194;HOST;"{""Dubaj""}";
+1339;248;HOST;"{""Moskwa""}";
+1340;100;HOST;"{""Zatoka San Francisco""}";San Francisco – miasto w aglomeracji Zatoki San Francisco
+1341;55;HOST;"{""Kapsztad""}";
+1342;241;HOST;"{""Heidelberg""}";
+1343;241;HOST;"{""Heidelberg""}";
+1344;222;HOST;"{""Palma de Mallorca""}";
+1345;248;HOST;"{""Moskwa""}";
+1346;248;HOST;"{""Moskwa""}";
+1347;248;HOST;"{""Moskwa""}";
+1348;241;HOST;"{""Hanower""}";
+1349;241;HOST;"{""Hanower""}";
+1350;248;HOST;"{""Moskwa""}";
+1351;214;COHOST;"{""Lyon""}";
+1351;248;COHOST;"{""Moskwa""}";
+1351;222;COHOST;"{""Barcelona""}";
+1351;250;COHOST;"{""Bukareszt""}";
+1351;229;MINE;"{""Barcelona""}";
+1352;214;COHOST;"{""Lyon""}";
+1352;248;COHOST;"{""Moskwa""}";
+1352;211;COHOST;"{""Odense""}";
+1353;214;COHOST;"{""Lyon""}";
+1353;250;COHOST;"{""Bukareszt""}";
+1354;214;COHOST;"{""Lyon""}";
+1354;248;COHOST;"{""Moskwa""}";
+1354;197;COHOST;"{""Manchester""}";
+1354;250;COHOST;"{""Bukareszt""}";
+1355;248;COHOST;"{""Moskwa""}";
+1355;214;COHOST;"{""Lyon""}";
+1355;197;COHOST;"{""Exeter""}";
+1356;248;COHOST;"{""Moskwa""}";
+1356;197;COHOST;"{""Exeter""}";
+1356;245;COHOST;"{""Gdynia""}";
+1357;248;COHOST;"{""Moskwa""}";
+1357;245;COHOST;"{""Łódź""}";
+1357;214;COHOST;"{""Clermont-Ferrand""}";
+1357;197;COHOST;"{""Exeter""}";
+1358;248;COHOST;"{""Moskwa""}";
+1358;214;COHOST;"{""Paryż""}";Marcoussis – gmina w aglomeracji Paryża
+1358;197;COHOST;"{""Exeter""}";
+1358;245;COHOST;"{""Łódź""}";
+1359;248;COHOST;"{""Moskwa""}";
+1359;245;COHOST;"{""Łódź""}";
+1360;246;COHOST;"{""Lizbona""}";
+1360;248;COHOST;"{""Moskwa""}";
+1361;246;COHOST;"{""Lizbona""}";
+1361;245;COHOST;"{""Kraków""}";
+1362;246;COHOST;"{""Vila Real de Santo António""}";
+1362;241;COHOST;"{""Hamburg""}";
+1363;206;COHOST;"{""Makarska""}";
+1363;241;COHOST;"{""Hamburg""}";
+1364;206;COHOST;"{""Makarska""}";
+1364;241;COHOST;"{""Hamburg""}";
+1365;241;COHOST;"{""Hamburg""}";
+1365;206;COHOST;"{""Split""}";
+1366;214;HOST;"{""Lunel""}";
+1367;214;HOST;"{""Limoges""}";
+1368;214;HOST;"{""Lunel""}";
+1369;214;HOST;"{""Limoges""}";
+1370;214;HOST;"{""Lunel""}";
+1371;214;HOST;"{""Limoges""}";
+1372;241;HOST;"{""Hanower""}";
+1373;248;HOST;"{""Moskwa""}";
+1374;250;HOST;"{""Bukareszt""}";
+1375;223;COHOST;"{""Ameland""}";
+1375;248;COHOST;"{""Moskwa""}";
+1376;214;COHOST;"{""Brive-la-Gaillarde""}";
+1376;222;COHOST;"{""Marbella""}";
+1377;248;COHOST;"{""Moskwa""}";
+1377;214;COHOST;"{""Brive-la-Gaillarde""}";
+1378;248;COHOST;"{""Kazań""}";
+1378;214;COHOST;"{""Brive-la-Gaillarde""}";
+1379;248;COHOST;"{""Kazań""}";
+1379;214;COHOST;"{""Brive-la-Gaillarde""}";Malemort – gmina w aglomeracji Brive-la-Gaillarde
+1380;214;COHOST;"{""Brive-la-Gaillarde""}";Malemort – gmina w aglomeracji Brive-la-Gaillarde
+1380;248;COHOST;"{""Kazań""}";
+1381;214;COHOST;"{""Paryż""}";Marcoussis – gmina w aglomeracji Paryża
+1381;248;COHOST;"{""Kazań""}";
+1382;214;COHOST;"{""Paryż""}";Marcoussis – gmina w aglomeracji Paryża
+1382;263;COHOST;"{""Charków""}";
+1383;246;COHOST;"{""Lizbona""}";
+1383;248;COHOST;"{""Moskwa""}";
+1384;246;COHOST;"{""Lizbona""}";
+1384;245;COHOST;"{""Kraków""}";
+1385;246;COHOST;"{""Vila Real de Santo António""}";
+1385;241;COHOST;"{""Hamburg""}";
+1386;206;COHOST;"{""Makarska""}";
+1386;241;COHOST;"{""Hamburg""}";
+1387;206;COHOST;"{""Makarska""}";
+1387;241;COHOST;"{""Hamburg""}";
+1388;241;COHOST;"{""Hamburg""}";
+1388;206;COHOST;"{""Split""}";
+1389;274;COHOST;"{""Brisbane""}";
+1389;194;COHOST;"{""Dubaj""}";
+1389;55;COHOST;"{""Stellenbosch""}";
+1389;283;COHOST;"{""Wellington""}";
+1389;151;COHOST;"{""Hongkong""}";
+1389;214;COHOST;"{""Paryż""}";
+1389;157;COHOST;"{""Tokio""}";
+1389;77;COHOST;"{""Mar del Plata""}";
+1389;90;COHOST;"{""Punta del Este""}";
+1389;275;COHOST;"{""Suva""}";
+1390;194;COHOST;"{""Dubaj""}";
+1390;55;COHOST;"{""Durban""}";
+1390;283;COHOST;"{""Wellington""}";
+1390;151;COHOST;"{""Hongkong""}";
+1390;197;COHOST;"{""Londyn""}";
+1390;157;COHOST;"{""Tokio""}";
+1390;268;COHOST;"{""Cardiff""}";
+1390;145;COHOST;"{""Szanghaj""}";
+1390;173;COHOST;"{""Kuala Lumpur""}";
+1390;274;CANCELLED;"{""Brisbane""}";etap odwołany
+1391;274;COHOST;"{""Brisbane""}";
+1391;55;COHOST;"{""Durban""}";
+1391;283;COHOST;"{""Wellington""}";
+1391;151;COHOST;"{""Hongkong""}";
+1391;197;COHOST;"{""Londyn""}";
+1391;181;COHOST;"{""Singapur""}";
+1391;77;COHOST;"{""Mar del Plata""}";
+1391;268;COHOST;"{""Cardiff""}";
+1391;145;COHOST;"{""Pekin""}";
+1391;173;COHOST;"{""Kuala Lumpur""}";
+1391;80;COHOST;"{""Santiago""}";
+1391;194;CANCELLED;"{""Dubaj""}";turniej w Dubaju wyłączony z cyklu (wycofanie drużyn po 11 IX 2001)
+1392;274;COHOST;"{""Brisbane""}";
+1392;194;COHOST;"{""Dubaj""}";
+1392;55;COHOST;"{""George""}";
+1392;283;COHOST;"{""Wellington""}";
+1392;151;COHOST;"{""Hongkong""}";
+1392;197;COHOST;"{""Londyn""}";
+1392;268;COHOST;"{""Cardiff""}";
+1392;181;CANCELLED;"{""Singapur""}";etap odwołany
+1392;145;CANCELLED;"{""Pekin""}";etap odwołany
+1392;173;CANCELLED;"{""Kuala Lumpur""}";etap odwołany
+1392;80;CANCELLED;"{""Santiago""}";etap odwołany
+1393;194;COHOST;"{""Dubaj""}";
+1393;55;COHOST;"{""George""}";
+1393;283;COHOST;"{""Wellington""}";
+1393;100;COHOST;"{""Los Angeles""}";
+1393;151;COHOST;"{""Hongkong""}";
+1393;197;COHOST;"{""Londyn""}";
+1393;214;COHOST;"{""Bordeaux""}";
+1393;181;COHOST;"{""Singapur""}";
+1394;194;COHOST;"{""Dubaj""}";
+1394;55;COHOST;"{""George""}";
+1394;283;COHOST;"{""Wellington""}";
+1394;100;COHOST;"{""Los Angeles""}";
+1394;197;COHOST;"{""Londyn""}";
+1394;214;COHOST;"{""Paryż""}";
+1394;181;COHOST;"{""Singapur""}";
+1395;194;COHOST;"{""Dubaj""}";
+1395;55;COHOST;"{""George""}";
+1395;283;COHOST;"{""Wellington""}";
+1395;100;COHOST;"{""Los Angeles""}";
+1395;151;COHOST;"{""Hongkong""}";
+1395;197;COHOST;"{""Londyn""}";
+1395;214;COHOST;"{""Paryż""}";
+1395;181;COHOST;"{""Singapur""}";
+1396;274;COHOST;"{""Adelajda""}";
+1396;194;COHOST;"{""Dubaj""}";
+1396;55;COHOST;"{""George""}";
+1396;283;COHOST;"{""Wellington""}";
+1396;100;COHOST;"{""San Diego""}";
+1396;151;COHOST;"{""Hongkong""}";
+1396;197;COHOST;"{""Londyn""}";
+1396;258;COHOST;"{""Edynburg""}";
+1397;274;COHOST;"{""Adelajda""}";
+1397;194;COHOST;"{""Dubaj""}";
+1397;55;COHOST;"{""George""}";
+1397;283;COHOST;"{""Wellington""}";
+1397;100;COHOST;"{""San Diego""}";
+1397;151;COHOST;"{""Hongkong""}";
+1397;197;COHOST;"{""Londyn""}";
+1397;258;COHOST;"{""Edynburg""}";
+1398;274;COHOST;"{""Adelajda""}";
+1398;194;COHOST;"{""Dubaj""}";
+1398;55;COHOST;"{""George""}";
+1398;283;COHOST;"{""Wellington""}";
+1398;100;COHOST;"{""San Diego""}";
+1398;151;COHOST;"{""Hongkong""}";
+1398;197;COHOST;"{""Londyn""}";
+1398;258;COHOST;"{""Edynburg""}";
+1399;274;COHOST;"{""Adelajda""}";
+1399;194;COHOST;"{""Dubaj""}";
+1399;55;COHOST;"{""George""}";
+1399;283;COHOST;"{""Wellington""}";
+1399;100;COHOST;"{""Las Vegas""}";
+1399;151;COHOST;"{""Hongkong""}";
+1399;197;COHOST;"{""Londyn""}";
+1399;258;COHOST;"{""Edynburg""}";
+1400;274;COHOST;"{""Adelajda""}";
+1400;194;COHOST;"{""Dubaj""}";
+1400;55;COHOST;"{""George""}";
+1400;283;COHOST;"{""Wellington""}";
+1400;100;COHOST;"{""Las Vegas""}";
+1400;151;COHOST;"{""Hongkong""}";
+1400;197;COHOST;"{""Londyn""}";
+1400;258;COHOST;"{""Edynburg""}";
+1401;274;COHOST;"{""Gold Coast""}";
+1401;194;COHOST;"{""Dubaj""}";
+1401;55;COHOST;"{""Port Elizabeth""}";
+1401;283;COHOST;"{""Wellington""}";
+1401;100;COHOST;"{""Las Vegas""}";
+1401;151;COHOST;"{""Hongkong""}";
+1401;197;COHOST;"{""Londyn""}";
+1401;157;COHOST;"{""Tokio""}";
+1401;258;COHOST;"{""Glasgow""}";
+1402;274;COHOST;"{""Gold Coast""}";
+1402;194;COHOST;"{""Dubaj""}";
+1402;55;COHOST;"{""Port Elizabeth""}";
+1402;283;COHOST;"{""Wellington""}";
+1402;100;COHOST;"{""Las Vegas"",""Houston""}";
+1402;151;COHOST;"{""Hongkong""}";
+1402;197;COHOST;"{""Londyn""}";
+1402;157;COHOST;"{""Tokio""}";
+1402;258;COHOST;"{""Glasgow""}";
+1402;145;COHOST;"{""Kanton""}";
+1402;223;COHOST;"{""Amsterdam""}";
+1402;77;CANCELLED;"{""La Plata""}";etap odwołany
+1402;96;MINE;"{""Houston""}";Teksas
+1403;274;COHOST;"{""Gold Coast""}";
+1403;194;COHOST;"{""Dubaj""}";
+1403;55;COHOST;"{""Port Elizabeth""}";
+1403;283;COHOST;"{""Wellington""}";
+1403;100;COHOST;"{""Las Vegas"",""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty
+1403;151;COHOST;"{""Hongkong""}";
+1403;197;COHOST;"{""Londyn""}";
+1403;157;COHOST;"{""Tokio""}";
+1403;258;COHOST;"{""Glasgow""}";
+1403;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
+1403;145;COHOST;"{""Kanton""}";
+1403;223;COHOST;"{""Amsterdam""}";
+1403;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1404;274;COHOST;"{""Gold Coast""}";
+1404;194;COHOST;"{""Dubaj""}";
+1404;55;COHOST;"{""Port Elizabeth""}";
+1404;283;COHOST;"{""Wellington""}";
+1404;100;COHOST;"{""Las Vegas"",""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty
+1404;151;COHOST;"{""Hongkong""}";
+1404;197;COHOST;"{""Londyn""}";
+1404;157;COHOST;"{""Tokio""}";
+1404;258;COHOST;"{""Glasgow""}";
+1404;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
+1404;95;COHOST;"{""Victoria""}";Langford – miasto w aglomeracji Victorii
+1404;223;COHOST;"{""Amsterdam""}";
+1404;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1405;274;COHOST;"{""Sydney""}";
+1405;194;COHOST;"{""Dubaj""}";
+1405;55;COHOST;"{""Kapsztad""}";
+1405;283;COHOST;"{""Wellington""}";
+1405;100;COHOST;"{""Las Vegas"",""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty
+1405;151;COHOST;"{""Hongkong""}";
+1405;197;COHOST;"{""Londyn""}";
+1405;95;COHOST;"{""Vancouver"",""Victoria""}";Langford – miasto w aglomeracji Victorii
+1405;214;COHOST;"{""Paryż"",""Clermont-Ferrand""}";
+1405;181;COHOST;"{""Singapur""}";
+1405;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
+1405;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1406;274;COHOST;"{""Sydney""}";
+1406;194;COHOST;"{""Dubaj""}";
+1406;55;COHOST;"{""Kapsztad""}";
+1406;283;COHOST;"{""Wellington""}";
+1406;100;COHOST;"{""Las Vegas""}";
+1406;151;COHOST;"{""Hongkong""}";
+1406;197;COHOST;"{""Londyn""}";
+1406;95;COHOST;"{""Vancouver"",""Victoria""}";Langford – miasto w aglomeracji Victorii
+1406;214;COHOST;"{""Paryż"",""Clermont-Ferrand""}";
+1406;181;COHOST;"{""Singapur""}";
+1406;157;COHOST;"{""Kitakiusiu""}";
+1407;274;COHOST;"{""Sydney""}";
+1407;194;COHOST;"{""Dubaj""}";
+1407;55;COHOST;"{""Kapsztad""}";
+1407;283;COHOST;"{""Hamilton""}";
+1407;100;COHOST;"{""Las Vegas""}";
+1407;151;COHOST;"{""Hongkong""}";
+1407;197;COHOST;"{""Londyn""}";
+1407;95;COHOST;"{""Vancouver"",""Victoria""}";Langford – miasto w aglomeracji Victorii
+1407;214;COHOST;"{""Paryż""}";
+1407;181;COHOST;"{""Singapur""}";
+1407;157;COHOST;"{""Kitakiusiu""}";
+1408;274;COHOST;"{""Sydney""}";
+1408;194;COHOST;"{""Dubaj""}";
+1408;55;COHOST;"{""Kapsztad""}";
+1408;283;COHOST;"{""Hamilton""}";
+1408;100;COHOST;"{""Las Vegas"",""Denver""}";Glendale – miasto w aglomeracji Denver
+1408;151;COHOST;"{""Hongkong""}";
+1408;197;COHOST;"{""Londyn""}";
+1408;95;COHOST;"{""Vancouver"",""Victoria""}";Langford – miasto w aglomeracji Victorii
+1408;214;COHOST;"{""Paryż"",""Biarritz""}";
+1408;181;COHOST;"{""Singapur""}";
+1408;157;COHOST;"{""Kitakiusiu""}";
+1409;194;COHOST;"{""Dubaj""}";
+1409;55;COHOST;"{""Kapsztad""}";
+1409;283;COHOST;"{""Hamilton""}";
+1409;274;COHOST;"{""Sydney""}";
+1409;100;COHOST;"{""Los Angeles"",""Denver""}";Glendale – miasto w aglomeracji Denver
+1409;95;COHOST;"{""Vancouver""}";
+1409;151;CANCELLED;"{""Hongkong""}";etap odwołany
+1409;181;CANCELLED;"{""Singapur""}";etap odwołany
+1409;197;CANCELLED;"{""Londyn""}";etap odwołany
+1409;214;CANCELLED;"{""Paryż""}";etap odwołany
+1409;95;CANCELLED;"{""Victoria""}";Langford – miasto w aglomeracji Victorii, etap odwołany
+1410;95;COHOST;"{""Vancouver"",""Edmonton""}";
+1411;194;COHOST;"{""Dubaj""}";
+1411;222;COHOST;"{""Malaga"",""Sewilla""}";
+1411;181;COHOST;"{""Singapur""}";
+1411;95;COHOST;"{""Vancouver"",""Victoria""}";Langford – miasto w aglomeracji Victorii
+1411;214;COHOST;"{""Tuluza""}";
+1411;197;COHOST;"{""Londyn""}";
+1411;100;COHOST;"{""Los Angeles""}";
+1412;151;COHOST;"{""Hongkong""}";
+1412;194;COHOST;"{""Dubaj""}";
+1412;55;COHOST;"{""Kapsztad""}";
+1412;283;COHOST;"{""Hamilton""}";
+1412;274;COHOST;"{""Sydney""}";
+1412;100;COHOST;"{""Los Angeles""}";
+1412;95;COHOST;"{""Vancouver""}";
+1412;181;COHOST;"{""Singapur""}";
+1412;214;COHOST;"{""Tuluza""}";
+1412;197;COHOST;"{""Londyn""}";
+1413;194;COHOST;"{""Dubaj""}";
+1413;55;COHOST;"{""Kapsztad""}";
+1413;274;COHOST;"{""Perth""}";
+1413;95;COHOST;"{""Vancouver""}";
+1413;100;COHOST;"{""Los Angeles""}";
+1413;151;COHOST;"{""Hongkong""}";
+1413;181;COHOST;"{""Singapur""}";
+1413;222;COHOST;"{""Madryt""}";
+1414;194;COHOST;"{""Dubaj""}";
+1414;55;COHOST;"{""Kapsztad""}";
+1414;274;COHOST;"{""Perth""}";
+1414;95;COHOST;"{""Vancouver""}";
+1414;151;COHOST;"{""Hongkong""}";
+1414;181;COHOST;"{""Singapur""}";
+1414;100;COHOST;"{""Los Angeles""}";
+1415;194;COHOST;"{""Dubaj""}";
+1415;55;COHOST;"{""Kapsztad""}";
+1415;181;COHOST;"{""Singapur""}";
+1415;274;COHOST;"{""Perth""}";
+1415;95;COHOST;"{""Vancouver""}";
+1415;100;COHOST;"{""Nowy Jork""}";Harrison (New Jersey) – miasto w aglomeracji Nowego Jorku
+1415;151;COHOST;"{""Hongkong""}";
+1415;222;COHOST;"{""Valladolid""}";
+1415;214;COHOST;"{""Bordeaux""}";
+1416;151;HOST;"{""Hongkong""}";
+1417;151;HOST;"{""Hongkong""}";
+1418;151;HOST;"{""Hongkong""}";
+1419;151;HOST;"{""Hongkong""}";
+1420;151;HOST;"{""Hongkong""}";
+1421;151;HOST;"{""Hongkong""}";
+1422;151;HOST;"{""Hongkong""}";
+1423;151;HOST;"{""Hongkong""}";
+1424;151;HOST;"{""Hongkong""}";
+1425;151;HOST;"{""Hongkong""}";
+1426;151;HOST;"{""Hongkong""}";
+1427;151;HOST;"{""Hongkong""}";
+1428;151;HOST;"{""Hongkong""}";
+1429;151;HOST;"{""Hongkong""}";
+1430;151;HOST;"{""Hongkong""}";
+1431;151;HOST;"{""Hongkong""}";
+1432;151;HOST;"{""Hongkong""}";
+1433;151;HOST;"{""Hongkong""}";
+1434;151;HOST;"{""Hongkong""}";
+1435;151;HOST;"{""Hongkong""}";
+1436;151;HOST;"{""Hongkong""}";
+1437;151;HOST;"{""Hongkong""}";
+1438;151;HOST;"{""Hongkong""}";
+1439;1;CANCELLED;{};brak danych o miastach
+1440;223;HOST;"{""Rotterdam"",""Amsterdam"",""Arnhem"",""Leeuwarden"",""’s-Hertogenbosch""}";
+1441;151;HOST;"{""Hongkong""}";
+1442;222;HOST;"{""Barcelona"",""Castellón de la Plana"",""Murcja"",""Segowia""}";
+1442;229;MINE;"{""Barcelona""}";
+1443;112;HOST;"{""Gwatemala""}";
+1444;186;HOST;"{""Tajpej"",""Taoyuan""}";
+1445;79;HOST;"{""Rio de Janeiro"",""Brasília""}";
+1446;185;HOST;"{""Bangkok"",""Nakhon Ratchasima""}";
+1447;86;HOST;"{""Cali"",""Bucaramanga"",""Medellín""}";
+1448;233;HOST;"{""Kowno"",""Wilno"",""Kłajpeda""}";
+1449;191;HOST;"{""Taszkent"",""Andiżan"",""Buchara""}";
+1450;148;HOST;"{""Manila""}";Pasig – miasto w aglomeracji Manili
+1451;222;HOST;"{""Kordoba""}";
+1452;222;HOST;"{""Granada""}";
+1453;248;HOST;"{""Moskwa""}";
+1454;271;HOST;"{""Neapol"",""Caserta""}";Aversa – miasto w aglomeracji Neapolu
+1455;209;HOST;"{""Ostrawa""}";
+1455;261;MINE;"{""Ostrawa""}";
+1456;246;HOST;"{""Porto""}";Gondomar, Santo Tirso – miasta w aglomeracji Porto
+1457;269;HOST;"{""Debreczyn"",""Budapeszt""}";
+1458;206;HOST;"{""Zagrzeb"",""Split""}";
+1459;200;HOST;"{""Antwerpia""}";
+1460;253;HOST;"{""Belgrad""}";
+1461;257;HOST;"{""Lublana""}";
+1462;223;HOST;"{""Amsterdam"",""Groningen""}";
+1463;257;HOST;"{""Lublana""}";
+1463;235;COHOST;"{""Ryga""}";
+1463;233;COHOST;"{""Kowno""}";
+1464;246;HOST;"{""Porto""}";Gondomar – miasto w aglomeracji Porto
+1465;246;HOST;"{""Porto""}";Gondomar – miasto w aglomeracji Porto
+1466;269;HOST;"{""Debreczyn""}";
+1467;77;HOST;"{""Buenos Aires""}";
+1468;79;HOST;"{""Rio de Janeiro""}";Niterói – miasto w aglomeracji Rio de Janeiro
+1469;79;HOST;"{""Brusque""}";
+1470;79;HOST;"{""Caxias do Sul""}";
+1471;79;HOST;"{""Lages"",""Joinville"",""Jaraguá do Sul""}";
+1472;79;HOST;"{""Fortaleza""}";
+1473;79;HOST;"{""Anápolis"",""Goiânia""}";
+1474;79;HOST;"{""Anápolis""}";
+1475;79;HOST;"{""Manaus""}";
+1476;79;HOST;"{""Maringá""}";
+1477;79;HOST;"{""São Paulo""}";São Bernardo do Campo – miasto w aglomeracji São Paulo
+1478;79;HOST;"{""Uberaba""}";
+1479;79;HOST;"{""Brusque""}";
+1480;41;HOST;"{""Trypolis""}";
+1481;79;HOST;"{""Caxias do Sul""}";
+1481;86;CANCELLED;{};brak danych o miastach
+1482;168;HOST;"{""Kuwejt""}";
+1483;79;HOST;"{""Rio de Janeiro""}";
+1484;79;HOST;"{""Rio de Janeiro""}";
+1485;79;HOST;"{""Rio de Janeiro""}";
+1486;79;HOST;"{""Rio de Janeiro""}";
+1487;79;HOST;"{""Rio de Janeiro""}";
+1488;79;HOST;"{""Rio de Janeiro""}";
+1489;79;HOST;"{""Mata de São João""}";Costa do Sauípe
+1490;79;HOST;"{""Vitória"",""Guarujá""}";
+1491;79;HOST;"{""Rio de Janeiro""}";
+1492;79;HOST;"{""Rio de Janeiro""}";
+1493;79;HOST;"{""Rio de Janeiro""}";
+1494;79;HOST;"{""Rio de Janeiro""}";
+1495;79;HOST;"{""Rio de Janeiro""}";
+1496;214;HOST;"{""Marsylia""}";
+1497;194;HOST;"{""Dubaj""}";
+1498;271;HOST;"{""Rawenna""}";
+1499;286;HOST;"{""Papeete""}";
+1500;246;HOST;"{""Porto""}";Espinho – miasto w aglomeracji Porto
+1501;104;HOST;"{""Nassau""}";
+1502;87;HOST;"{""Asunción""}";Luque – miasto w aglomeracji Asunción
+1503;248;HOST;"{""Moskwa""}";
+1504;194;HOST;"{""Dubaj""}";
+1505;59;HOST;"{""Victoria""}";
+1506;271;HOST;"{""Syrakuzy""}";
+1507;222;HOST;"{""Alicante""}";
+1508;222;HOST;"{""Maspalomas""}";
+1509;222;HOST;"{""Barcelona""}";
+1509;229;MINE;"{""Barcelona""}";
+1510;200;HOST;"{""Liège""}";
+1511;246;HOST;"{""Lizbona""}";
+1512;248;HOST;"{""Moskwa""}";
+1513;271;HOST;"{""Neapol""}";
+1514;222;HOST;"{""Tarragona""}";
+1514;229;MINE;"{""Tarragona""}";
+1515;139;HOST;"{""Baku""}";
+1516;271;HOST;"{""Rzym""}";
+1517;271;HOST;"{""Rzym""}";
+1518;248;HOST;"{""Moskwa""}";
+1519;139;HOST;"{""Baku""}";
+1520;253;HOST;"{""Belgrad""}";
+1521;246;HOST;"{""Lizbona""}";Cascais – miasto w aglomeracji Lizbony
+1522;246;HOST;"{""Nazaré""}";
+1523;246;HOST;"{""Nazaré""}";
+1524;246;HOST;"{""Nazaré""}";
+1525;194;HOST;"{""Dubaj""}";
+1526;194;HOST;"{""Dubaj""}";
+1527;194;HOST;"{""Dubaj""}";
+1528;194;HOST;"{""Dubaj""}";
+1529;194;HOST;"{""Dubaj""}";
+1530;194;HOST;"{""Dubaj""}";
+1531;194;HOST;"{""Dubaj""}";
+1532;194;HOST;"{""Dubaj""}";
+1533;194;HOST;"{""Dubaj""}";
+1534;194;HOST;"{""Dubaj""}";
+1535;194;HOST;"{""Dubaj""}";
+1536;246;CANCELLED;"{""Nazaré""}";planowane 1–6 IX 2020 (razem z Superfinałem EBSL), przełożone, nierozegrane
+1537;271;COHOST;"{""Syrakuzy""}";
+1537;259;COHOST;"{""Zurych""}";
+1537;255;COHOST;"{""Budva""}";
+1537;222;COHOST;"{""Alicante""}";Sant Joan d’Alacant – gmina w aglomeracji Alicante
+1537;241;COHOST;"{""Lubeka""}";Travemünde – dzielnica Lubeki
+1537;246;COHOST;"{""Figueira da Foz""}";
+1537;239;COHOST;"{""Monte Carlo""}";
+1538;222;COHOST;"{""A Coruña""}";
+1538;271;COHOST;"{""Syrakuzy"",""Vittoria""}";Scoglitti – dzielnica Vittorii
+1538;199;COHOST;"{""Wiedeń""}";
+1538;246;COHOST;"{""Figueira da Foz""}";
+1538;239;COHOST;"{""Monte Carlo""}";
+1538;215;MINE;"{""A Coruña""}";
+1539;214;COHOST;"{""Saint-Galmier""}";
+1539;222;COHOST;"{""Palma"",""Kadyks""}";
+1539;246;COHOST;"{""Porto""}";Vila Nova de Gaia – miasto w aglomeracji Porto
+1539;271;COHOST;"{""Cattolica""}";
+1539;239;COHOST;"{""Monte Carlo""}";
+1540;197;COHOST;"{""Londyn""}";
+1540;214;COHOST;"{""Marsylia""}";
+1540;222;COHOST;"{""Malaga""}";
+1540;224;COHOST;"{""Dublin""}";
+1540;246;COHOST;"{""Lizbona""}";Carcavelos – miejscowość w aglomeracji Lizbony
+1540;271;COHOST;"{""Riccione""}";
+1540;239;COHOST;"{""Monte Carlo""}";
+1541;214;COHOST;"{""Marsylia""}";
+1541;246;COHOST;"{""Lizbona""}";Carcavelos – miejscowość w aglomeracji Lizbony
+1541;271;COHOST;"{""Rzym""}";
+1541;222;COHOST;"{""Palma""}";El Arenal – dzielnica Palmy
+1541;197;COHOST;"{""Brighton""}";
+1541;188;COHOST;"{""Alanya""}";
+1541;259;COHOST;"{""Bazylea""}";
+1541;199;COHOST;"{""Linz"",""Kitzbühel""}";
+1542;246;COHOST;"{""Lizbona""}";Estoril – miejscowość w aglomeracji Lizbony
+1542;197;COHOST;"{""Brighton""}";
+1542;214;COHOST;"{""Marsylia""}";
+1542;271;COHOST;"{""Lignano Sabbiadoro""}";
+1542;222;COHOST;"{""Palma""}";
+1542;243;COHOST;"{""Stavanger""}";
+1542;199;COHOST;"{""Linz""}";
+1542;259;COHOST;"{""Berno""}";
+1542;200;COHOST;"{""Knokke-Heist""}";
+1543;214;COHOST;"{""Marsylia""}";
+1543;271;COHOST;"{""Vittoria""}";Scoglitti – dzielnica Vittorii
+1543;246;COHOST;"{""Portimão""}";
+1543;243;COHOST;"{""Stavanger""}";
+1543;222;COHOST;"{""Palma""}";
+1543;197;COHOST;"{""Brighton""}";
+1543;188;COHOST;"{""Stambuł""}";
+1543;199;COHOST;"{""Linz""}";
+1544;214;COHOST;"{""Tignes"",""Marsylia""}";
+1544;246;COHOST;"{""Figueira da Foz""}";
+1544;271;COHOST;"{""Cervia""}";
+1544;222;COHOST;"{""Palma""}";Santa Ponsa – miejscowość w aglomeracji Palmy
+1545;199;COHOST;"{""Linz"",""Sankt Pölten""}";
+1545;245;COHOST;"{""Poddębice""}";
+1545;220;COHOST;"{""Ateny""}";
+1545;248;COHOST;"{""Anapa""}";
+1545;223;COHOST;"{""Haga""}";Scheveningen – dzielnica Hagi
+1545;271;COHOST;"{""San Benedetto del Tronto""}";
+1545;214;COHOST;"{""Tignes""}";
+1545;222;COHOST;"{""Palma""}";
+1546;271;COHOST;"{""San Benedetto del Tronto""}";
+1546;246;COHOST;"{""Portimão""}";
+1546;214;COHOST;"{""Tignes"",""Marsylia""}";
+1546;222;COHOST;"{""Palma""}";
+1547;271;COHOST;"{""Lignano Sabbiadoro""}";
+1547;214;COHOST;"{""Tignes""}";
+1547;246;COHOST;"{""Vila Real de Santo António""}";
+1548;271;COHOST;"{""Lignano Sabbiadoro"",""Rzym""}";Ostia – dzielnica Rzymu
+1548;197;COHOST;"{""Minehead""}";
+1548;214;COHOST;"{""Béziers""}";
+1548;246;COHOST;"{""Vila Real de Santo António""}";
+1549;248;COHOST;"{""Moskwa""}";
+1549;214;COHOST;"{""Marsylia""}";
+1549;271;COHOST;"{""Lignano Sabbiadoro""}";
+1549;223;COHOST;"{""Haga""}";
+1549;246;COHOST;"{""Lizbona""}";
+1550;259;COHOST;"{""Berno""}";
+1550;241;COHOST;"{""Berlin""}";
+1550;271;COHOST;"{""Rawenna""}";
+1550;223;COHOST;"{""Haga""}";
+1550;248;COHOST;"{""Moskwa""}";
+1551;271;COHOST;"{""Terracina""}";
+1551;241;COHOST;"{""Berlin""}";
+1551;222;COHOST;"{""Torredembarra""}";
+1551;223;COHOST;"{""Haga""}";
+1551;229;MINE;"{""Torredembarra""}";
+1552;263;COHOST;"{""Kijów""}";
+1552;271;COHOST;"{""Terracina""}";
+1552;214;COHOST;"{""Valence""}";
+1552;223;COHOST;"{""Haga""}";
+1552;248;COHOST;"{""Moskwa""}";
+1552;222;COHOST;"{""Torredembarra""}";
+1552;229;MINE;"{""Torredembarra""}";
+1553;271;COHOST;"{""Katania""}";
+1553;245;COHOST;"{""Sopot""}";
+1553;248;COHOST;"{""Moskwa""}";
+1553;269;COHOST;"{""Siófok""}";
+1553;222;COHOST;"{""Torredembarra""}";
+1553;229;MINE;"{""Torredembarra""}";
+1554;248;COHOST;"{""Moskwa""}";
+1554;269;COHOST;"{""Siófok""}";
+1554;212;COHOST;"{""Parnawa""}";
+1555;248;COHOST;"{""Moskwa""}";
+1555;222;COHOST;"{""Sanxenxo""}";
+1555;269;COHOST;"{""Siófok""}";
+1555;271;COHOST;"{""Katania""}";
+1555;215;MINE;"{""Sanxenxo""}";
+1556;253;COHOST;"{""Belgrad""}";
+1556;246;COHOST;"{""Nazaré""}";
+1556;248;COHOST;"{""Moskwa""}";
+1556;269;COHOST;"{""Siófok""}";
+1556;241;COHOST;"{""Rostock""}";Warnemünde – dzielnica Rostocku
+1556;271;COHOST;"{""Terracina""}";
+1556;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku, teren byłej NRD
+1557;139;COHOST;"{""Baku""}";
+1557;246;COHOST;"{""Nazaré""}";
+1557;248;COHOST;"{""Moskwa""}";
+1557;202;COHOST;"{""Mińsk""}";
+1557;241;COHOST;"{""Rostock""}";Warnemünde – dzielnica Rostocku
+1557;271;COHOST;"{""Alghero""}";
+1557;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku, teren byłej NRD
+1558;246;COHOST;"{""Nazaré"",""Figueira da Foz""}";
+1558;271;COHOST;"{""Katania""}";
+1559;246;COHOST;"{""Nazaré""}";
+1560;246;COHOST;"{""Nazaré"",""Figueira da Foz""}";
+1560;238;COHOST;"{""Kiszyniów""}";
+1561;246;COHOST;"{""Nazaré""}";
+1561;238;COHOST;"{""Kiszyniów""}";
+1561;271;COHOST;"{""Cagliari""}";
+1562;271;COHOST;"{""Alghero""}";
+1563;271;COHOST;"{""Piza"",""Alghero""}";Tirrenia – dzielnica Pizy
+1563;150;COHOST;"{""Batumi""}";
+1563;238;COHOST;"{""Kiszyniów""}";
+1563;246;COHOST;"{""Nazaré""}";
+1564;222;COHOST;"{""El Puerto de Santa María""}";
+1564;150;COHOST;"{""Batumi""}";
+1564;271;COHOST;"{""Neapol"",""Viareggio""}";Castellammare di Stabia – miasto w aglomeracji Neapolu
+1564;238;COHOST;"{""Kiszyniów""}";
+1565;222;COHOST;"{""El Puerto de Santa María""}";
+1565;150;COHOST;"{""Batumi""}";
+1565;238;COHOST;"{""Kiszyniów""}";
+1565;271;COHOST;"{""Viareggio""}";
+1566;246;COHOST;"{""Nazaré"",""Figueira da Foz""}";
+1567;246;COHOST;"{""Nazaré""}";
+1567;271;COHOST;"{""Cagliari""}";
+1568;271;COHOST;"{""Alghero""}";
+1569;246;COHOST;"{""Nazaré""}";
+1569;271;COHOST;"{""Alghero""}";
+1570;222;COHOST;"{""El Puerto de Santa María""}";
+1570;271;COHOST;"{""Neapol"",""Viareggio""}";Castellammare di Stabia – miasto w aglomeracji Neapolu
+1571;222;COHOST;"{""El Puerto de Santa María""}";
+1571;238;COHOST;"{""Kiszyniów""}";
+1571;271;COHOST;"{""Viareggio""}";
+1572;79;HOST;"{""São Paulo""}";
+1573;222;HOST;"{""San Sebastián"",""Albacete"",""Alcora"",""Alcoy"",""Bilbao"",""Burriana"",""Kadyks"",""El Puerto de Santa María"",""Elche"",""Guadalajara"",""Huelva"",""Madryt"",""Palma"",""Toledo"",""Walencja""}";
+1573;231;MINE;"{""San Sebastián"",""Bilbao""}";
+1574;274;HOST;"{""Canberra"",""Melbourne"",""Geelong"",""Moe"",""Wollongong""}";
+1575;271;HOST;"{""Mediolan"",""Ancona"",""Bolonia"",""Katania"",""Formia""}";
+1576;77;HOST;"{""Río Grande"",""Apóstoles"",""Comodoro Rivadavia"",""Formosa"",""Ituzaingó"",""Posadas"",""Puerto Rico"",""Río Gallegos""}";
+1577;97;HOST;"{""Monterrey"",""Guadalajara"",""Mérida"",""Puebla""}";
+1578;78;HOST;"{""Santa Cruz de la Sierra"",""Cochabamba"",""La Paz"",""Oruro"",""Sucre""}";
+1579;86;HOST;"{""Bucaramanga""}";
+1580;77;HOST;"{""Montecarlo"",""Oberá"",""Posadas"",""Puerto Rico"",""Wanda""}";
+1581;87;HOST;"{""Asunción"",""Concepción"",""Encarnación"",""Ciudad del Este"",""Pedro Juan Caballero""}";Minga Guazú – miasto w aglomeracji Ciudad del Este
+1582;77;HOST;"{""Mendoza"",""Junín""}";Godoy Cruz, Las Heras, Luján de Cuyo, Maipú – miasta w aglomeracji Mendozy
+1583;86;HOST;"{""Bucaramanga"",""Medellín"",""Bogota"",""Villavicencio""}";Bello – miasto w aglomeracji Medellín
+1584;202;HOST;"{""Mińsk"",""Borysów"",""Brześć"",""Mołodeczno"",""Pińsk""}";
+1585;77;HOST;"{""Montecarlo"",""Eldorado"",""Oberá"",""Posadas"",""Puerto Iguazú"",""Wanda""}";
+1586;97;HOST;"{""Tecate"",""Tijuana""}";
+1587;77;HOST;"{""Corrientes"",""Paso de los Libres""}";
+1588;229;HOST;"{""Reus""}";
+1589;86;HOST;"{""Barrancabermeja""}";
+1590;229;HOST;"{""Balaguer""}";
+1591;86;HOST;"{""Bogota""}";Mosquera – miasto w aglomeracji Bogoty
+1592;222;HOST;"{""Madryt""}";
+1593;246;HOST;"{""Porto""}";
+1594;246;HOST;"{""Porto""}";
+1595;45;HOST;"{""Casablanca"",""Rabat"",""Kenitra""}";
+1596;256;HOST;{};brak danych o miastach
+1597;202;HOST;"{""Baranowicze""}";
+1598;229;HOST;"{""Santa Coloma de Farners""}";
+1599;200;HOST;"{""Liège""}";
+1600;248;HOST;{};brak danych o miastach
+1601;202;HOST;{};brak danych o miastach
+1602;209;HOST;{};brak danych o miastach
+1603;248;HOST;"{""Jegorjewsk""}";
+1604;229;HOST;"{""Lloret de Mar""}";
+1605;248;HOST;"{""Murom""}";
+1606;248;HOST;"{""Wołgograd""}";
+1607;209;HOST;"{""Luhačovice""}";
+1608;245;HOST;"{""Paczków""}";
+1609;209;HOST;{};brak danych o miastach
+1610;229;HOST;"{""Santa Coloma de Farners""}";
+1611;229;HOST;"{""Lloret de Mar""}";
+1612;229;HOST;"{""Lleida""}";Alcarràs – gmina w aglomeracji Lleidy
+1613;214;HOST;"{""Paryż""}";
+1614;260;HOST;"{""Göteborg""}";
+1615;208;HOST;"{""Praga""}";
+1616;270;HOST;"{""Londyn""}";
+1617;273;HOST;"{""Moskwa""}";
+1618;213;HOST;"{""Helsinki""}";
+1619;243;HOST;"{""Oslo""}";
+1620;260;HOST;"{""Nässjö""}";
+1621;273;HOST;"{""Jekaterynburg""}";wtedy Swierdłowsk
+1622;213;HOST;"{""Oulu""}";
+1623;260;HOST;"{""Örebro"",""Uppsala""}";
+1624;260;HOST;"{""Örebro"",""Sztokholm""}";
+1625;273;HOST;"{""Moskwa""}";
+1626;213;HOST;"{""Tornio"",""Mikkeli""}";
+1627;243;HOST;"{""Oslo"",""Drammen""}";
+1628;260;HOST;"{""Vänersborg"",""Sztokholm""}";
+1629;273;HOST;"{""Chabarowsk""}";
+1630;213;HOST;"{""Helsinki""}";
+1631;243;HOST;"{""Oslo""}";
+1632;260;HOST;"{""Sztokholm""}";
+1633;273;HOST;"{""Moskwa""}";
+1634;213;HOST;"{""Helsinki""}";
+1635;243;HOST;"{""Hamar""}";
+1636;100;HOST;"{""Minneapolis–Saint Paul""}";Roseville – miasto w aglomeracji Minneapolis–Saint Paul
+1637;260;HOST;"{""Västerås""}";
+1638;248;HOST;"{""Archangielsk""}";
+1639;213;HOST;"{""Oulu""}";
+1639;260;COHOST;"{""Haparanda""}";
+1640;248;HOST;"{""Archangielsk""}";
+1641;260;HOST;"{""Västerås""}";
+1642;248;HOST;"{""Kazań""}";
+1643;260;HOST;"{""Sztokholm""}";
+1644;248;HOST;"{""Kemerowo""}";
+1645;248;HOST;"{""Moskwa""}";
+1646;260;HOST;"{""Västerås""}";
+1647;248;HOST;"{""Moskwa""}";
+1648;248;HOST;"{""Kazań""}";
+1649;163;HOST;"{""Ałmaty""}";
+1650;260;HOST;"{""Vänersborg"",""Trollhättan"",""Göteborg""}";
+1650;243;COHOST;"{""Oslo""}";
+1651;248;HOST;"{""Irkuck""}";
+1652;248;HOST;"{""Chabarowsk""}";
+1653;248;HOST;"{""Uljanowsk""}";
+1654;260;HOST;"{""Sandviken""}";
+1655;248;HOST;"{""Chabarowsk""}";
+1656;260;HOST;"{""Vänersborg""}";
+1657;248;CANCELLED;"{""Irkuck""}";
+1658;248;CANCELLED;"{""Syktywkar""}";
+1659;260;HOST;"{""Växjö""}";
+1660;260;HOST;"{""Lidköping""}";
+1661;213;HOST;"{""Pori""}";
+1662;213;HOST;"{""Lappeenranta""}";
+1663;100;HOST;"{""Minneapolis–Saint Paul""}";Roseville – miasto w aglomeracji Minneapolis–Saint Paul
+1664;269;HOST;"{""Budapeszt""}";
+1665;260;HOST;"{""Borlänge""}";
+1666;243;HOST;"{""Drammen""}";
+1667;248;HOST;"{""Irkuck""}";
+1668;213;HOST;"{""Lappeenranta""}";
+1669;100;HOST;"{""Minneapolis–Saint Paul""}";Roseville – miasto w aglomeracji Minneapolis–Saint Paul
+1670;145;HOST;"{""Chengde""}";
+1671;243;HOST;"{""Oslo""}";
+1672;260;HOST;"{""Växjö""}";
+1673;260;HOST;"{""Växjö""}";
+1674;260;HOST;"{""Lidköping""}";
+1675;213;HOST;"{""Pori""}";
+1676;273;HOST;"{""Uljanowsk""}";
+1677;273;HOST;"{""Archangielsk""}";
+1678;273;HOST;"{""Chabarowsk""}";
+1679;273;HOST;"{""Kemerowo""}";
+1680;273;HOST;"{""Syktywkar""}";
+1681;273;HOST;"{""Syktywkar""}";
+1682;273;HOST;"{""Kemerowo""}";
+1683;273;HOST;"{""Irkuck""}";
+1684;273;HOST;"{""Abakan""}";
+1685;273;HOST;"{""Nowosybirsk""}";
+1686;248;HOST;"{""Krasnojarsk""}";
+1687;248;HOST;"{""Krasnojarsk"",""Moskwa""}";
+1688;248;HOST;"{""Archangielsk""}";
+1689;248;HOST;"{""Niżny Nowogród""}";
+1690;248;HOST;"{""Kazań""}";
+1691;248;HOST;"{""Archangielsk""}";
+1692;248;HOST;"{""Moskwa""}";Krasnogorsk – miasto w aglomeracji Moskwy
+1693;248;HOST;"{""Moskwa""}";Krasnogorsk – miasto w aglomeracji Moskwy
+1694;248;HOST;"{""Nowosybirsk""}";
+1695;248;HOST;"{""Kirow""}";
+1696;248;HOST;"{""Abakan""}";
+1697;247;HOST;"{""Frankfurt nad Menem""}";
+1698;271;HOST;"{""Bressanone""}";
+1699;199;HOST;"{""Wiedeń""}";
+1700;241;HOST;"{""Garmisch-Partenkirchen""}";
+1701;199;HOST;"{""Graz""}";
+1702;259;HOST;"{""Frauenfeld""}";
+1703;199;HOST;"{""Graz""}";
+1704;271;HOST;"{""Renon""}";Collalbo (niem. Klobenstein)
+1705;241;HOST;"{""Waldkraiburg""}";
+1706;199;HOST;"{""Innsbruck""}";
+1707;271;HOST;"{""Renon""}";
+1708;199;HOST;"{""Amstetten""}";
+1709;241;HOST;"{""Regen""}";
+1710;271;HOST;"{""Renon""}";Collalbo (niem. Klobenstein)
+1711;199;HOST;"{""Kapfenberg"",""Stanz im Mürztal""}";
+1712;228;HOST;"{""Jesenice""}";
+1712;257;MINE;"{""Jesenice""}";Słowenia wtedy w Jugosławii
+1713;247;HOST;"{""Ruhpolding""}";
+1714;199;HOST;"{""Linz""}";
+1715;247;HOST;"{""Berlin Zachodni""}";
+1715;201;MINE;"{""Berlin Zachodni""}";wtedy osobny twór polityczny
+1716;199;HOST;"{""Klagenfurt""}";
+1717;213;HOST;"{""Rauma""}";
+1718;199;HOST;"{""Zeltweg""}";
+1719;241;HOST;"{""Waldkirchen""}";
+1720;271;HOST;"{""Castelrotto""}";
+1721;257;HOST;"{""Bled""}";
+1722;259;HOST;"{""Zurych""}";Zollikon, Küsnacht – gminy w aglomeracji Zurychu
+1723;199;HOST;"{""Linz""}";
+1724;211;HOST;"{""Kopenhaga""}";
+1725;209;HOST;"{""Strakonice""}";
+1726;199;HOST;"{""Klagenfurt""}";
+1727;241;HOST;"{""Mannheim""}";
+1728;241;HOST;"{""Garmisch-Partenkirchen""}";
+1729;241;HOST;"{""Ratyzbona""}";
+1730;206;HOST;"{""Zagrzeb""}";
+1731;199;HOST;"{""Weiz""}";
+1732;241;HOST;"{""Regen""}";
+1733;199;HOST;"{""Klagenfurt""}";
+1734;271;HOST;"{""Brunico""}";
+1735;257;HOST;"{""Bled""}";
+1736;209;HOST;"{""Písek""}";
+1737;209;HOST;"{""Písek""}";
+1738;233;HOST;"{""Kowno""}";
+1739;241;HOST;"{""Waldkraiburg""}";
+1740;270;HOST;"{""Edynburg"",""Falkirk"",""Perth""}";
+1740;258;MINE;"{""Edynburg"",""Falkirk"",""Perth""}";
+1741;270;HOST;"{""Ayr"",""Edynburg"",""Glasgow""}";
+1741;258;MINE;"{""Ayr"",""Edynburg"",""Glasgow""}";
+1742;270;HOST;"{""Ayr"",""Edynburg"",""Kirkcaldy"",""Perth""}";
+1742;258;MINE;"{""Ayr"",""Edynburg"",""Kirkcaldy"",""Perth""}";
+1743;270;HOST;"{""Edynburg"",""Falkirk""}";
+1743;258;MINE;"{""Edynburg"",""Falkirk""}";
+1744;270;HOST;"{""Perth""}";
+1744;258;MINE;"{""Perth""}";
+1745;95;HOST;"{""Calgary""}";
+1746;270;HOST;"{""Perth""}";
+1746;258;MINE;"{""Perth""}";
+1747;95;HOST;"{""Vancouver""}";
+1748;270;HOST;"{""Perth""}";
+1748;258;MINE;"{""Perth""}";
+1749;95;HOST;"{""Montreal""}";Pointe-Claire – miasto w aglomeracji Montrealu
+1750;270;HOST;"{""Perth""}";
+1750;258;MINE;"{""Perth""}";
+1751;100;HOST;"{""Utica""}";
+1752;214;HOST;"{""Megève""}";
+1753;247;HOST;"{""Garmisch-Partenkirchen""}";
+1754;95;HOST;"{""Regina""}";
+1755;259;HOST;"{""Berno""}";
+1756;270;HOST;"{""Perth""}";
+1756;258;MINE;"{""Perth""}";
+1757;100;HOST;"{""Duluth""}";
+1758;260;HOST;"{""Karlstad""}";
+1759;95;HOST;"{""Winnipeg""}";
+1760;259;HOST;"{""Berno""}";
+1761;95;HOST;"{""Moncton""}";
+1762;95;HOST;"{""London""}";
+1763;247;HOST;"{""Garmisch-Partenkirchen""}";
+1764;95;HOST;"{""Regina""}";
+1765;100;HOST;"{""Duluth""}";
+1766;270;HOST;"{""Glasgow""}";
+1766;258;MINE;"{""Glasgow""}";
+1767;95;HOST;"{""Toronto""}";
+1768;95;HOST;"{""Vancouver""}";
+1769;259;HOST;"{""Lozanna""}";
+1770;100;HOST;"{""Milwaukee""}";
+1771;260;HOST;"{""Västerås""}";
+1772;95;HOST;"{""Winnipeg""}";
+1773;241;HOST;"{""Garmisch-Partenkirchen""}";
+1774;259;HOST;"{""Genewa""}";
+1775;241;HOST;"{""Oberstdorf""}";
+1776;95;HOST;"{""Brandon""}";
+1777;95;HOST;"{""Hamilton""}";
+1778;259;HOST;"{""Berno""}";
+1779;95;HOST;"{""Kamloops""}";
+1780;95;HOST;"{""Saint John""}";
+1781;270;HOST;"{""Glasgow""}";
+1781;258;MINE;"{""Glasgow""}";
+1782;259;HOST;"{""Lozanna""}";
+1783;100;HOST;"{""Bismarck""}";
+1784;95;HOST;"{""Winnipeg""}";
+1785;260;HOST;"{""Gävle""}";
+1786;95;HOST;"{""Victoria""}";
+1787;100;HOST;"{""Boston""}";Lowell – miasto w aglomeracji Bostonu
+1788;95;HOST;"{""Edmonton""}";
+1789;100;HOST;"{""Grand Forks""}";
+1790;95;HOST;"{""Moncton""}";
+1791;271;HOST;"{""Cortina d'Ampezzo""}";
+1792;95;HOST;"{""Regina""}";
+1793;259;HOST;"{""Bazylea""}";
+1794;95;HOST;"{""Victoria""}";
+1795;145;HOST;"{""Pekin""}";
+1796;95;HOST;"{""Halifax""}";
+1797;259;HOST;"{""Bazylea""}";
+1798;95;HOST;"{""Edmonton""}";
+1799;100;HOST;"{""Las Vegas""}";Paradise (Nevada) – miejscowość w aglomeracji Las Vegas
+1800;95;HOST;"{""Lethbridge""}";
+1801;270;CANCELLED;"{""Glasgow""}";
+1801;258;CANCELLED;"{""Glasgow""}";
+1802;95;HOST;"{""Calgary""}";
+1803;100;HOST;"{""Las Vegas""}";Paradise (Nevada) – miejscowość w aglomeracji Las Vegas
+1804;95;HOST;"{""Ottawa""}";
+1805;259;HOST;"{""Szafuza""}";
+1806;95;HOST;"{""Moose Jaw""}";
+1807;100;HOST;"{""Ogden""}";
+1808;270;HOST;"{""Perth""}";
+1808;258;MINE;"{""Perth""}";
+1809;270;HOST;"{""Perth""}";
+1809;258;MINE;"{""Perth""}";
+1810;270;HOST;"{""Perth""}";
+1810;258;MINE;"{""Perth""}";
+1811;259;HOST;"{""Genewa""}";
+1812;95;HOST;"{""Moose Jaw""}";
+1813;270;HOST;"{""Perth""}";
+1813;258;MINE;"{""Perth""}";
+1814;260;HOST;"{""Jönköping""}";
+1815;95;HOST;"{""Kelowna""}";
+1816;100;HOST;"{""Chicago""}";
+1817;270;HOST;"{""Glasgow""}";
+1817;258;MINE;"{""Glasgow""}";
+1818;100;HOST;"{""Milwaukee""}";
+1819;260;HOST;"{""Västerås""}";
+1820;95;HOST;"{""Winnipeg""}";
+1821;241;HOST;"{""Garmisch-Partenkirchen""}";
+1822;259;HOST;"{""Genewa""}";
+1823;241;HOST;"{""Oberstdorf""}";
+1824;95;HOST;"{""Brandon""}";
+1825;95;HOST;"{""Hamilton""}";
+1826;259;HOST;"{""Berno""}";
+1827;95;HOST;"{""Kamloops""}";
+1828;95;HOST;"{""Saint John""}";
+1829;270;HOST;"{""Glasgow""}";
+1829;258;MINE;"{""Glasgow""}";
+1830;259;HOST;"{""Lozanna""}";
+1831;100;HOST;"{""Bismarck""}";
+1832;95;HOST;"{""Winnipeg""}";
+1833;260;HOST;"{""Gävle""}";
+1834;270;HOST;"{""Glasgow""}";Paisley – miasto w aglomeracji Glasgow
+1834;258;MINE;"{""Glasgow""}";Paisley – miasto w aglomeracji Glasgow
+1835;95;HOST;"{""Grande Prairie""}";
+1836;157;HOST;"{""Aomori""}";
+1837;95;HOST;"{""Vernon""}";
+1838;165;HOST;"{""Gangneung""}";
+1839;95;HOST;"{""Swift Current""}";
+1840;211;HOST;"{""Esbjerg""}";
+1841;95;HOST;"{""Lethbridge""}";
+1842;235;HOST;"{""Ryga""}";
+1843;95;HOST;"{""Saint John""}";
+1844;157;HOST;"{""Sapporo""}";
+1845;95;HOST;"{""Swift Current""}";
+1846;145;HOST;"{""Pekin""}";
+1847;95;HOST;"{""North Bay""}";
+1848;211;HOST;"{""Silkeborg""}";
+1849;95;CANCELLED;"{""Prince George""}";
+1850;95;HOST;"{""Calgary""}";
+1851;95;HOST;"{""Prince George""}";
+1852;260;HOST;"{""Sandviken""}";
+1853;95;HOST;"{""Sydney""}";
+1854;165;HOST;"{""Seul""}";Uijeongbu – miasto w aglomeracji Seulu
+1855;95;HOST;"{""Calgary""}";
+1856;259;HOST;"{""Berno""}";
+1857;248;HOST;"{""Kazań""}";
+1858;259;HOST;"{""Champéry""}";
+1859;95;HOST;"{""Kelowna""}";
+1860;270;HOST;"{""Aberdeen""}";
+1860;258;MINE;"{""Aberdeen""}";
+1861;270;CANCELLED;"{""Aberdeen""}";
+1861;258;CANCELLED;"{""Aberdeen""}";
+1862;270;CANCELLED;"{""Aberdeen""}";
+1862;258;CANCELLED;"{""Aberdeen""}";
+1863;270;HOST;"{""Aberdeen""}";
+1863;258;MINE;"{""Aberdeen""}";
+1864;270;HOST;"{""Aberdeen""}";
+1864;258;MINE;"{""Aberdeen""}";
+1865;270;HOST;"{""Aberdeen""}";
+1865;258;MINE;"{""Aberdeen""}";
+1866;1;CANCELLED;{};brak danych o miastach
+1867;95;HOST;"{""Penticton""}";
+1868;213;HOST;"{""Vierumäki""}";
+1869;271;HOST;"{""Cortina d'Ampezzo""}";
+1870;248;HOST;"{""Czelabińsk""}";
+1871;100;HOST;"{""Minneapolis–Saint Paul""}";Saint Paul – miasto w aglomeracji Minneapolis–Saint Paul
+1872;188;HOST;"{""Erzurum""}";
+1873;95;HOST;"{""Fredericton""}";
+1874;270;HOST;"{""Dumfries""}";
+1874;258;MINE;"{""Dumfries""}";
+1875;248;HOST;"{""Soczi""}";
+1876;260;HOST;"{""Karlstad""}";
+1877;95;HOST;"{""Lethbridge""}";
+1878;260;HOST;"{""Östersund""}";
+1879;243;HOST;"{""Stavanger""}";
+1880;95;CANCELLED;"{""Kelowna""}";
+1881;270;HOST;"{""Aberdeen""}";
+1881;258;MINE;"{""Aberdeen""}";
+1882;259;HOST;"{""Genewa""}";
+1883;165;HOST;"{""Gangneung""}";
+1884;260;HOST;"{""Östersund""}";
+1885;95;HOST;"{""Fredericton""}";
+1886;259;HOST;"{""Genewa""}";
+1887;259;HOST;"{""Sursee""}";
+1888;259;HOST;"{""Sursee""}";
+1889;270;HOST;"{""Glasgow""}";Braehead – miejscowość w aglomeracji Glasgow
+1889;258;MINE;"{""Glasgow""}";Braehead – miejscowość w aglomeracji Glasgow
+1890;260;HOST;"{""Sollefteå""}";
+1891;259;HOST;"{""Sursee""}";
+1892;95;HOST;"{""Vancouver""}";
+1893;209;HOST;"{""Praga""}";
+1894;165;HOST;"{""Chuncheon""}";
+1895;248;HOST;"{""Soczi""}";
+1896;213;HOST;"{""Lohja""}";
+1897;259;HOST;"{""Lucerna""}";
+1898;165;HOST;"{""Gangneung""}";
+1899;270;HOST;"{""Stirling""}";
+1899;258;MINE;"{""Stirling""}";
+1900;259;HOST;"{""Wetzikon""}";
+1901;145;HOST;"{""Pekin""}";
+1902;213;HOST;"{""Lohja""}";
+1903;95;HOST;"{""Vancouver""}";Richmond – miasto w aglomeracji Vancouver
+1904;165;HOST;"{""Gangneung""}";
+1905;270;HOST;"{""Stevenston""}";
+1905;258;MINE;"{""Stevenston""}";
+1906;214;HOST;"{""Megève""}";
+1907;247;HOST;"{""Berlin Zachodni""}";
+1907;201;MINE;"{""Berlin Zachodni""}";wtedy osobny twór polityczny
+1908;243;HOST;"{""Oslo""}";
+1909;270;HOST;"{""Aviemore""}";
+1909;258;MINE;"{""Aviemore""}";
+1910;271;HOST;"{""Varese""}";
+1911;211;HOST;"{""Kopenhaga""}";
+1912;259;HOST;"{""Grindelwald""}";
+1913;270;HOST;"{""Kirkcaldy""}";
+1913;258;MINE;"{""Kirkcaldy""}";
+1914;260;HOST;"{""Västerås""}";
+1915;214;HOST;"{""Morzine""}";
+1916;259;HOST;"{""Grindelwald""}";
+1917;211;HOST;"{""Kopenhaga""}";
+1918;247;HOST;"{""Oberstdorf""}";
+1919;270;HOST;"{""Perth""}";
+1919;258;MINE;"{""Perth""}";
+1920;259;HOST;"{""Engelberg""}";
+1921;243;HOST;"{""Lillehammer""}";
+1922;214;HOST;"{""Chamonix""}";
+1923;270;HOST;"{""Perth""}";
+1923;258;MINE;"{""Perth""}";
+1924;259;HOST;"{""Leukerbad""}";
+1925;260;HOST;"{""Sundsvall""}";
+1926;259;HOST;"{""Grindelwald""}";
+1927;211;HOST;"{""Kopenhaga""}";
+1928;241;HOST;"{""Füssen""}";
+1929;259;HOST;"{""Flims""}";
+1930;214;HOST;"{""Chamonix""}";
+1931;241;HOST;"{""Oberstdorf""}";
+1932;213;HOST;"{""Vierumäki""}";
+1933;259;HOST;"{""Grindelwald""}";
+1934;271;HOST;"{""Courmayeur""}";
+1935;205;HOST;"{""Sofia""}";
+1936;241;HOST;"{""Garmisch-Partenkirchen""}";
+1937;259;HOST;"{""Bazylea""}";
+1938;241;HOST;"{""Füssen""}";
+1939;260;HOST;"{""Örnsköldsvik""}";
+1940;270;HOST;"{""Aberdeen""}";
+1940;258;MINE;"{""Aberdeen""}";
+1941;259;HOST;"{""Champéry""}";
+1942;248;HOST;"{""Moskwa""}";
+1943;260;HOST;"{""Karlstad""}";
+1944;243;HOST;"{""Stavanger""}";
+1945;259;HOST;"{""Champéry""}";
+1946;211;HOST;"{""Esbjerg""}";
+1947;270;HOST;"{""Glasgow""}";Braehead – miejscowość w aglomeracji Glasgow
+1947;258;MINE;"{""Glasgow""}";Braehead – miejscowość w aglomeracji Glasgow
+1948;259;HOST;"{""Sankt Gallen""}";
+1949;212;HOST;"{""Tallinn""}";
+1950;260;HOST;"{""Helsingborg""}";
+1951;243;CANCELLED;"{""Lillehammer""}";
+1952;243;HOST;"{""Lillehammer""}";
+1953;260;HOST;"{""Östersund""}";
+1954;270;HOST;"{""Aberdeen""}";
+1954;258;MINE;"{""Aberdeen""}";
+1955;213;HOST;"{""Lohja""}";
+1956;213;HOST;"{""Lohja""}";
+1957;209;HOST;"{""Ostrawa""}";
+1957;261;MINE;"{""Ostrawa""}";
+1958;196;HOST;"{""Canillo""}";
+1959;271;HOST;"{""Claut""}";
+1960;222;HOST;"{""Madryt""}";
+1961;199;HOST;"{""Kitzbühel""}";
+1962;209;HOST;"{""Praga""}";
+1963;270;HOST;"{""Howwood""}";
+1963;258;MINE;"{""Howwood""}";
+1964;211;HOST;"{""Kopenhaga""}";Tårnby – gmina w aglomeracji Kopenhagi
+1965;188;HOST;"{""Erzurum""}";
+1966;270;HOST;"{""Edynburg""}";
+1966;258;MINE;"{""Edynburg""}";
+1967;211;HOST;"{""Kopenhaga""}";Tårnby – gmina w aglomeracji Kopenhagi
+1968;145;HOST;"{""Suzhou"",""Pekin""}";finał w Pekinie
+1968;100;COHOST;"{""Omaha""}";
+1968;260;COHOST;"{""Jönköping""}";
+1969;214;HOST;"{""Paryż"",""Bordeaux"",""Lyon"",""Marsylia"",""Nantes"",""Tuluza""}";
+1970;274;HOST;"{""Sydney"",""Brisbane""}";
+1971;197;HOST;"{""Bradford"",""Leeds"",""Manchester"",""Wigan""}";Swinton – miasto w aglomeracji Manchesteru
+1972;274;HOST;"{""Sydney"",""Brisbane""}";
+1972;283;COHOST;"{""Auckland""}";
+1973;197;HOST;"{""Leeds"",""Bradford"",""Castleford"",""Hull"",""Manchester"",""Wigan""}";Swinton – miasto w aglomeracji Manchesteru
+1974;214;HOST;"{""Paryż"",""Grenoble"",""Lyon"",""Marsylia"",""Pau"",""Perpignan"",""Tuluza""}";
+1975;197;COHOST;"{""Bradford"",""Leeds"",""Manchester"",""Warrington"",""Wigan""}";Salford – miasto w aglomeracji Manchesteru
+1975;268;COHOST;"{""Swansea""}";
+1975;214;COHOST;"{""Bordeaux"",""Marsylia"",""Perpignan"",""Tuluza""}";
+1975;274;COHOST;"{""Sydney"",""Brisbane""}";
+1975;283;COHOST;"{""Auckland"",""Christchurch""}";
+1976;274;HOST;"{""Sydney"",""Brisbane""}";
+1976;283;COHOST;"{""Auckland"",""Christchurch""}";
+1977;283;COHOST;"{""Auckland"",""Christchurch""}";finał w Auckland (1988)
+1977;274;COHOST;"{""Sydney"",""Brisbane"",""Wagga Wagga""}";
+1977;197;COHOST;"{""Leeds"",""Wigan""}";
+1977;214;COHOST;"{""Awinion"",""Carcassonne"",""Perpignan""}";
+1977;285;COHOST;"{""Port Moresby""}";
+1978;197;COHOST;"{""Londyn"",""Hull"",""Leeds"",""Wigan""}";finał na Wembley (1992)
+1978;274;COHOST;"{""Brisbane"",""Parkes"",""Townsville""}";
+1978;283;COHOST;"{""Auckland"",""Christchurch""}";
+1978;214;COHOST;"{""Carcassonne"",""Perpignan""}";
+1978;285;COHOST;"{""Port Moresby"",""Goroka""}";
+1979;197;HOST;"{""Londyn"",""Newcastle"",""Huddersfield"",""Hull"",""Keighley"",""Leeds"",""Manchester"",""St Helens"",""Warrington"",""Wigan""}";Gateshead – miasto w aglomeracji Newcastle, finał na Wembley
+1979;268;COHOST;"{""Cardiff"",""Swansea""}";
+1980;197;HOST;"{""Manchester"",""Barrow-in-Furness"",""Bolton"",""Castleford"",""Newcastle"",""Gloucester"",""Huddersfield"",""Hull"",""Leeds"",""Londyn"",""Reading"",""St Helens"",""Watford"",""Widnes"",""Workington""}";Gateshead – miasto w aglomeracji Newcastle, finał na Old Trafford
+1980;268;COHOST;"{""Cardiff"",""Llanelli"",""Wrexham""}";
+1980;258;COHOST;"{""Edynburg"",""Glasgow""}";
+1980;224;COHOST;"{""Dublin"",""Belfast""}";
+1980;214;COHOST;"{""Paryż"",""Albi"",""Carcassonne"",""Tuluza""}";
+1980;225;MINE;"{""Belfast""}";
+1981;274;HOST;"{""Brisbane"",""Canberra"",""Gold Coast"",""Gosford"",""Melbourne"",""Newcastle"",""Rockhampton"",""Sydney"",""Townsville"",""Wollongong""}";
+1982;197;HOST;"{""Manchester"",""Bristol"",""Halifax"",""Huddersfield"",""Hull"",""Leeds"",""Leigh"",""Londyn"",""Rochdale"",""St Helens"",""Warrington"",""Wigan"",""Workington""}";Salford – miasto w aglomeracji Manchesteru, finał na Old Trafford
+1982;268;COHOST;"{""Cardiff"",""Neath"",""Wrexham""}";
+1982;224;COHOST;"{""Limerick""}";
+1982;214;COHOST;"{""Awinion"",""Perpignan""}";
+1983;274;HOST;"{""Brisbane"",""Cairns"",""Canberra"",""Darwin"",""Melbourne"",""Perth"",""Sydney"",""Townsville""}";
+1983;283;COHOST;"{""Auckland"",""Christchurch"",""Hamilton"",""Wellington""}";
+1983;285;COHOST;"{""Port Moresby""}";
+1984;197;HOST;"{""Manchester"",""Bolton"",""Coventry"",""Doncaster"",""Huddersfield"",""Hull"",""Leeds"",""Leigh"",""Londyn"",""Middlesbrough"",""Newcastle"",""Sheffield"",""St Helens"",""Warrington"",""Wigan"",""York""}";przełożone o rok – pandemia COVID-19, finał na Old Trafford
+1985;274;HOST;"{""Sydney"",""Brisbane"",""Gold Coast"",""Newcastle"",""Perth"",""Townsville"",""Wollongong""}";
+1985;285;COHOST;"{""Port Moresby""}";
+1985;283;COHOST;"{""Christchurch""}";
+1986;100;HOST;{};część turnieju na wyspach Pacyfiku – miasta nieustalone | na razie brak danych o miastach
+1987;197;HOST;"{""Castleford"",""Dewsbury"",""Leeds"",""Warrington"",""Wigan""}";
+1988;283;HOST;"{""Auckland""}";
+1989;274;HOST;"{""Sunshine Coast"",""Brisbane""}";finał w Brisbane
+1990;197;HOST;"{""Leeds"",""Batley"",""Dewsbury"",""Featherstone""}";
+1991;274;HOST;"{""Sydney"",""Brisbane""}";finał w Brisbane
+1992;197;HOST;"{""Manchester"",""Hull"",""Leeds"",""Wigan"",""York""}";przełożone o rok – pandemia COVID-19, finał na Old Trafford
+1993;274;HOST;"{""Sydney"",""Brisbane"",""Gold Coast"",""Newcastle"",""Perth"",""Wollongong""}";
+1993;285;COHOST;"{""Port Moresby""}";
+1993;283;COHOST;"{""Christchurch""}";
+1994;100;HOST;{};część turnieju na wyspach Pacyfiku – miasta nieustalone | na razie brak danych o miastach
+1995;274;HOST;"{""Sydney""}";
+1996;197;HOST;"{""Gillingham""}";
+1996;214;COHOST;"{""Paryż""}";Nanterre – miasto w aglomeracji Paryża, mecz otwarcia
+1997;214;HOST;"{""Tuluza"",""Albi"",""Carcassonne"",""Limoux"",""Pamiers"",""Perpignan""}";Saint-Jory, Saint-Orens – gminy w aglomeracji Tuluzy
+1998;197;HOST;"{""Manchester"",""Londyn"",""Sheffield""}";przełożone o rok – pandemia COVID-19
+1999;274;HOST;"{""Wollongong""}";
+2000;214;HOST;{};na razie brak danych o miastach
+2001;274;HOST;"{""Sydney""}";
+2002;283;HOST;"{""Auckland""}";
+2002;274;COHOST;"{""Brisbane""}";
+2003;197;HOST;"{""Leeds"",""Huddersfield"",""Hull"",""Londyn"",""Manchester"",""Wigan""}";
+2003;283;COHOST;"{""Auckland""}";
+2004;197;HOST;"{""Leeds"",""Huddersfield"",""Hull"",""Londyn"",""Wigan""}";
+2004;274;COHOST;"{""Sydney""}";
+2004;283;COHOST;"{""Auckland""}";
+2005;274;HOST;"{""Sydney"",""Brisbane"",""Melbourne""}";
+2005;283;COHOST;"{""Auckland"",""Christchurch"",""Wellington""}";
+2006;197;HOST;"{""Leeds"",""Doncaster"",""Huddersfield"",""Londyn"",""Wigan""}";
+2006;214;COHOST;"{""Paryż"",""Tuluza""}";
+2007;274;HOST;"{""Brisbane"",""Melbourne"",""Sydney""}";
+2007;283;COHOST;"{""Auckland"",""Rotorua"",""Wellington""}";
+2008;197;HOST;"{""Leeds"",""Hull"",""Leigh"",""Londyn"",""Warrington""}";
+2008;268;COHOST;"{""Wrexham""}";
+2009;283;HOST;"{""Wellington"",""Dunedin"",""Whangārei""}";
+2009;274;COHOST;"{""Brisbane"",""Melbourne"",""Wollongong""}";
+2010;197;HOST;"{""Liverpool"",""Coventry"",""Huddersfield"",""Hull"",""Londyn"",""Workington""}";
+2035;197;HOST;"{""Warrington""}";finał
+2036;197;HOST;"{""Warrington""}";finał
+2037;214;HOST;"{""Carcassonne""}";finał
+2038;268;HOST;"{""Bridgend""}";finał i mecz o 3. miejsce
+2044;1;CANCELLED;{};brak danych o miastach
+2045;1;CANCELLED;{};brak danych o miastach
+2047;197;HOST;"{""Gillingham""}";
+2048;199;HOST;"{""Saalfelden""}";
+2049;271;HOST;"{""Courmayeur""}";
+2050;260;HOST;"{""Umeå""}";
+2051;213;HOST;"{""Hämeenlinna""}";
+2052;199;HOST;"{""Seefeld""}";
+2053;243;HOST;"{""Elverum""}";
+2054;247;HOST;"{""Garmisch-Partenkirchen""}";
+2055;244;HOST;"{""Altenberg""}";
+2056;245;HOST;"{""Zakopane""}";
+2057;260;HOST;"{""Östersund""}";
+2058;213;HOST;"{""Hämeenlinna""}";
+2059;100;HOST;"{""Lake Placid""}";
+2060;273;HOST;"{""Mińsk""}";
+2061;271;HOST;"{""Antholz""}";Anterselva
+2062;271;HOST;"{""Antholz""}";Anterselva
+2063;243;HOST;"{""Vingrom""}";
+2064;199;HOST;"{""Hochfilzen""}";
+2065;247;HOST;"{""Ruhpolding""}";
+2066;213;HOST;"{""Lahti""}";
+2067;273;HOST;"{""Mińsk""}";
+2068;271;HOST;"{""Antholz""}";Anterselva
+2069;214;HOST;"{""Chamonix""}";
+2070;247;HOST;"{""Ruhpolding""}";mężczyźni
+2070;259;COHOST;"{""Egg am Etzel""}";kobiety
+2071;243;HOST;"{""Oslo""}";mężczyźni
+2071;260;COHOST;"{""Falun""}";kobiety
+2072;100;HOST;"{""Lake Placid""}";mężczyźni
+2072;213;COHOST;"{""Lahti""}";kobiety
+2073;214;HOST;"{""Chamonix""}";
+2074;199;HOST;"{""Feistritz an der Drau""}";
+2075;273;HOST;"{""Mińsk""}";biegi indywidualne (brak śniegu – reszta przeniesiona)
+2075;243;COHOST;"{""Oslo""}";sprinty i biegi drużynowe
+2075;213;COHOST;"{""Kontiolahti""}";sztafety
+2076;213;HOST;"{""Lahti""}";
+2077;248;HOST;"{""Nowosybirsk""}";
+2078;205;HOST;"{""Borowec""}";
+2079;95;HOST;"{""Canmore""}";
+2080;271;HOST;"{""Antholz""}";Anterselva
+2081;241;HOST;"{""Ruhpolding""}";
+2082;256;HOST;"{""Brezno""}";Osrblie
+2083;257;HOST;"{""Pokljuka""}";bieg pościgowy
+2083;199;COHOST;"{""Hochfilzen""}";bieg drużynowy
+2084;213;HOST;"{""Kontiolahti""}";
+2084;243;COHOST;"{""Oslo""}";bieg indywidualny i masowy – przeniesione z powodu mrozu
+2085;243;HOST;"{""Oslo""}";
+2085;213;COHOST;"{""Lahti""}";sztafeta mężczyzn – przerwana (mgła) i powtórzona
+2086;257;HOST;"{""Pokljuka""}";
+2087;243;HOST;"{""Oslo""}";
+2088;248;HOST;"{""Chanty-Mansyjsk""}";
+2089;241;HOST;"{""Oberhof""}";
+2090;199;HOST;"{""Hochfilzen""}";
+2090;248;COHOST;"{""Chanty-Mansyjsk""}";sztafeta mieszana
+2091;257;HOST;"{""Pokljuka""}";
+2092;271;HOST;"{""Antholz""}";Anterselva
+2093;260;HOST;"{""Östersund""}";
+2094;165;HOST;"{""Pjongczang""}";
+2095;248;HOST;"{""Chanty-Mansyjsk""}";
+2096;248;HOST;"{""Chanty-Mansyjsk""}";
+2097;241;HOST;"{""Ruhpolding""}";
+2098;209;HOST;"{""Nové Město na Moravě""}";
+2099;213;HOST;"{""Kontiolahti""}";
+2100;243;HOST;"{""Oslo""}";
+2101;199;HOST;"{""Hochfilzen""}";
+2102;260;HOST;"{""Östersund""}";
+2103;271;HOST;"{""Antholz""}";Anterselva
+2104;257;HOST;"{""Pokljuka""}";
+2105;241;HOST;"{""Oberhof""}";
+2106;209;HOST;"{""Nové Město na Moravě""}";
+2107;259;HOST;"{""Lenzerheide""}";
+2108;256;CANCELLED;"{""Brezno""}";Osrblie
+2109;213;HOST;"{""Kontiolahti""}";
+2110;214;HOST;"{""Le Grand-Bornand""}";
+2111;271;HOST;"{""Ridnaun""}";Ratschings
+2112;199;HOST;"{""Windischgarsten""}";
+2113;202;HOST;"{""Mińsk""}";
+2114;248;HOST;"{""Iżewsk""}";
+2115;245;HOST;"{""Zakopane""}";
+2116;214;HOST;"{""Maurienne""}";Bessans
+2117;213;HOST;"{""Kontiolahti""}";
+2118;271;HOST;"{""Forni Avoltri""}";
+2119;202;HOST;"{""Mińsk""}";
+2120;248;HOST;"{""Nowosybirsk""}";
+2121;241;HOST;"{""Langdorf""}";
+2122;205;HOST;"{""Bansko""}";
+2123;209;HOST;"{""Nové Město na Moravě""}";
+2124;248;HOST;"{""Ufa""}";
+2125;212;HOST;"{""Otepää""}";
+2126;271;HOST;"{""Ridnaun""}";Ratschings
+2127;256;HOST;"{""Brezno""}";Osrblie
+2128;205;HOST;"{""Bansko""}";
+2129;209;HOST;"{""Nové Město na Moravě""}";
+2130;212;HOST;"{""Otepää""}";
+2131;248;HOST;"{""Tiumeń""}";
+2132;245;HOST;"{""Duszniki-Zdrój""}";
+2133;271;HOST;"{""Ridnaun""}";Ratschings
+2134;202;HOST;"{""Mińsk""}";Raubicze
+2135;202;HOST;"{""Mińsk""}";Raubicze
+2136;245;HOST;"{""Duszniki-Zdrój""}";
+2137;241;HOST;"{""Arber""}";Bodenmais
+2138;259;HOST;"{""Lenzerheide""}";
+2139;256;HOST;"{""Brezno""}";Osrblie
+2140;271;HOST;"{""Martell""}";Val Martello
+2141;243;HOST;"{""Sjusjøen""}";
+2142;100;HOST;"{""Lake Placid""}";
+2143;199;HOST;"{""Hochfilzen""}";
+2144;245;HOST;"{""Kraków""}";
+2145;256;HOST;"{""Brezno""}";Osrblie
+2146;202;HOST;"{""Mińsk""}";
+2147;248;HOST;"{""Chanty-Mansyjsk""}";
+2148;245;HOST;"{""Duszniki-Zdrój""}";
+2149;209;HOST;"{""Jablonec nad Nisou""}";
+2150;271;HOST;"{""Forni Avoltri""}";
+2151;256;HOST;"{""Brezno""}";Osrblie
+2152;213;HOST;"{""Muonio""}";
+2153;248;HOST;"{""Ufa""}";
+2154;212;HOST;"{""Otepää""}";
+2155;214;HOST;"{""Maurienne""}";Bessans
+2156;241;HOST;"{""Oberhof""}";
+2157;245;HOST;"{""Duszniki-Zdrój""}";
+2158;209;HOST;"{""Nové Město na Moravě""}";
+2159;248;HOST;"{""Ufa""}";
+2160;271;HOST;"{""Forni Avoltri""}";
+2161;248;HOST;"{""Tiumeń""}";
+2162;250;HOST;"{""Cheile Grădiștei""}";
+2163;212;HOST;"{""Otepää""}";
+2164;248;HOST;"{""Czajkowski""}";
+2165;209;HOST;"{""Nové Město na Moravě""}";
+2166;202;HOST;"{""Mińsk""}";
+2167;241;CANCELLED;"{""Ruhpolding""}";
+2168;209;HOST;"{""Nové Město na Moravě""}";
+2169;241;HOST;"{""Ruhpolding""}";
+2170;256;HOST;"{""Brezno""}";Osrblie
+2171;212;HOST;"{""Otepää""}";
+2265;245;HOST;"{""Zakopane""}";
+2266;243;HOST;"{""Oslo""}";
+2267;245;HOST;"{""Zakopane""}";
+2268;271;HOST;"{""Cortina d'Ampezzo""}";
+2269;192;HOST;"{""Đà Nẵng""}";
+2270;79;HOST;"{""Rio de Janeiro""}";
+2271;59;HOST;"{""Victoria""}";
+2272;271;HOST;"{""Turyn"",""Novara"",""Aosta""}";
+2274;271;HOST;"{""Neapol"",""Rimini""}";
+2275;1;CANCELLED;{};brak danych o miastach
+2276;95;HOST;"{""Ottawa""}";Gloucester – dzielnica Ottawy, wtedy osobne miasto (do 2001)
+2277;213;HOST;"{""Helsinki""}";
+2278;100;HOST;"{""Minneapolis–Saint Paul""}";Saint Paul – miasto w aglomeracji Minneapolis–Saint Paul
+2279;260;HOST;"{""Sztokholm""}";
+2280;95;CANCELLED;"{""Moncton""}";
+2281;213;HOST;"{""Lahti"",""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
+2282;95;HOST;"{""Edmonton""}";
+2283;260;HOST;"{""Sztokholm""}";Huddinge – gmina w aglomeracji Sztokholmu
+2284;95;HOST;"{""Ottawa""}";
+2285;213;HOST;"{""Tampere""}";
+2286;95;HOST;"{""North Bay""}";
+2287;213;HOST;"{""Helsinki""}";
+2288;95;HOST;"{""Toronto""}";Mississauga – miasto w aglomeracji Toronto
+2289;95;HOST;"{""Vancouver""}";Burnaby – miasto w aglomeracji Vancouver
+2290;213;CANCELLED;"{""Helsinki""}";
+2291;213;HOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
+2292;213;HOST;"{""Lahti""}";
+2293;213;HOST;"{""Turku"",""Helsinki""}";Helsinki tylko wg fi.wikipedii | Helsinki – niepewne
+2293;214;COHOST;"{""Colmar""}";
+2293;260;COHOST;"{""Göteborg""}";
+2293;241;COHOST;"{""Osnabrück""}";
+2294;95;HOST;"{""Calgary""}";

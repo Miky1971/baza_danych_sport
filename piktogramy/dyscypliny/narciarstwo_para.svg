@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Narciarstwo para – slalom gigant i biegi (pokazy ZIO 1984 i 1988), paraolimpijskie</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M8 12 L8 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 12 L8 17" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="8" cy="43" rx="3.6" ry="1.4" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M17 12 L17 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 12 L17 17" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="17" cy="43" rx="3.6" ry="1.4" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M6 55 L52 55 Q57 55 58 51" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 51 L50 51 Q55 51 56 47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+  <g transform="translate(21 12) scale(0.55)">
+  <path d="M6 40 L56 53.5 Q59 54.3 60 52" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 44.5 L36 46 L35.5 49.5 L29.5 48 Z" fill="#ffffff"/>
+  <path d="M33 46 L39 41.5 L25 37.5" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 37.5 L40 31" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="45" cy="28.5" r="4.1" fill="#ffffff"/>
+  <path d="M38.5 32.5 L45 35.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 35.5 L12 25" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 36.5 L14 29" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(51 13) scale(0.78) translate(-50 -14)">
+  <circle cx="50" cy="14" r="10" fill="#f2a23a"/>
+  <g fill="none" stroke="#2196f3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 10.5 L48 16 L53 16 L55 20.5"/>
+    <path d="M45 14.2 A4.6 4.6 0 1 0 52 19.8"/>
+  </g>
+  <circle cx="48" cy="7.6" r="1.7" fill="#2196f3"/>
+  </g>
+</svg>

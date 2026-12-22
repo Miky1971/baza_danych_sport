@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Wędkarstwo – zawody przy IO 1900 (Paryż, Sekwana, ok. 600 wędkarzy), nieuznawane przez MKOl</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M8 52 Q30 34 50 10" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 52 L14 47" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="47" r="2.2" fill="none" stroke="#ffffff" stroke-width="1.4"/>
+  <path d="M50 10 L50 41" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="50" cy="44" rx="2.4" ry="4" fill="#f2a23a"/>
+  <path d="M48 43 L52 43" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 49 Q34 46 38 49 Q42 52 46 49 M54 49 Q57 46 60 48" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 56 Q26 53 30 56 Q34 59 38 56 Q42 53 46 56 Q50 59 54 56" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

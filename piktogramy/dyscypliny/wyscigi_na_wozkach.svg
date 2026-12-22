@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Wyścigi na wózkach – DEMO na IO 1984–2004 (1500 m M, 800 m K), paraolimpijskie od 1964</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M4 58.5 L60 58.5" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M3 30 L11 30 M5 36 L12 36 M3 42 L9 42" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <circle cx="22" cy="44" r="13" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="22" cy="44" r="8.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="22" cy="44" r="2" fill="#ffffff"/>
+  <path d="M22 44 L36 46 L55 52" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="55" cy="54.5" r="3.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M20 34 L37 29" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="26.5" r="4" fill="#ffffff"/>
+  <path d="M35 31 L31 40 L27 50" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 37 L33 42 L38 39" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(51 13) scale(0.78) translate(-50 -14)">
+  <circle cx="50" cy="14" r="10" fill="#f2a23a"/>
+  <g fill="none" stroke="#2196f3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 10.5 L48 16 L53 16 L55 20.5"/>
+    <path d="M45 14.2 A4.6 4.6 0 1 0 52 19.8"/>
+  </g>
+  <circle cx="48" cy="7.6" r="1.7" fill="#2196f3"/>
+  </g>
+</svg>

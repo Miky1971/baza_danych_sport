@@ -10,6 +10,8 @@ a???
 /generatory
 /piktogramy/serie/
 /piktogramy/*.html
+/sql/przyrosty/stan/
+/sql/zgodnosc.sql
 *.xlsx
 
 # Python

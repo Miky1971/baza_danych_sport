@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>MotoSurf – deska surfingowa z silnikiem (UIM), WG 2025 (Chengdu)</title>
+  <rect width="64" height="64" rx="10" fill="#2196f3"/>
+  <path d="M2 55 q3 -2.5 6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0 t6 0" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M8 47 Q6 44 9 43 L52 38 Q58 37.5 60 40 Q58 43 53 44 Z" fill="#ffffff"/>
+  <rect x="1" y="35" width="8.5" height="10.5" rx="2" fill="#ffffff"/>
+  <path d="M5.2 45 L5.2 51" stroke="#ffffff" stroke-width="2"/>
+  <ellipse cx="5.2" cy="52" rx="1.8" ry="3.5" fill="#ffffff"/>
+  <circle cx="25" cy="13" r="4" fill="#ffffff"/>
+  <path d="M24 18 L21 30" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 30 L16 42 M21 30 L31 33 L33 40" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 21 L34 26" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 26 L50 38.5" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
