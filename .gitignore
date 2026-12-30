@@ -11,6 +11,7 @@ a???
 /piktogramy/serie/
 /piktogramy/*.html
 /sql/przyrosty/stan/
+/sql/robocze/
 /sql/zgodnosc.sql
 *.xlsx
 

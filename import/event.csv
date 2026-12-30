@@ -4,14 +4,14 @@
 3;1;1904;3;;false;
 4;1;1908;4;;false;
 5;1;1912;5;;false;
-6;1;1916;6;;true;
+6;1;1916;6;;true;IWŚ
 7;1;1920;7;;false;
 8;1;1924;8;;false;
 9;1;1928;9;;false;
 10;1;1932;10;;false;
 11;1;1936;11;;false;
-12;1;1940;12;;true;
-13;1;1944;13;;true;
+12;1;1940;12;;true;IIWŚ
+13;1;1944;13;;true;IIWŚ
 14;1;1948;14;;false;
 15;1;1952;15;;false;
 16;1;1956;16;;false;
@@ -34,13 +34,13 @@
 33;1;2024;33;;false;
 34;1;2028;34;;false;
 35;1;2032;35;;false;
-36;2;1916;;;true;
+36;2;1916;;;true;IWŚ | planowane na początek lutego w Schwarzwaldzie: hokej na lodzie, narciarstwo klasyczne, łyżwiarstwo szybkie i figurowe
 37;2;1924;1;;false;
 38;2;1928;2;;false;
 39;2;1932;3;;false;
 40;2;1936;4;;false;
-41;2;1940;;;true;
-42;2;1944;;;true;
+41;2;1940;;;true;IIWŚ
+42;2;1944;;;true;IIWŚ
 43;2;1948;5;;false;
 44;2;1952;6;;false;
 45;2;1956;7;;false;
@@ -114,9 +114,9 @@
 113;6;2029;13;;false;
 114;7;1906;;Igrzyska Interwałowe 1906;false;
 115;7;1919;;Igrzyska Międzysojusznicze 1919;false;
-116;7;1936;;Olimpiada Ludowa 1936;true;
+116;7;1936;;Olimpiada Ludowa 1936;true;wybuch wojny domowej w Hiszpanii (18 VII 1936)
 117;7;1963;;GANEFO 1963;false;ZSRR wystawił rezerwowe składy, żeby nie mieć zatargu z MKOl
-118;7;1967;;GANEFO 1967;true;
+118;7;1967;;GANEFO 1967;true;przyczyny polityczne (napięcia na Bliskim Wschodzie) | zamiast nich 1. Azjatyckie GANEFO 1966 w Phnom Penh | 2. Azjatyckie GANEFO 1970 (Pekin, potem Pjongjang) też się nie odbyło
 119;7;1980;;Olympic Boycott Games 1980;false;
 120;7;1984;;Przyjaźń-84;false;
 121;8;1986;1;;false;
@@ -125,8 +125,8 @@
 124;8;1998;4;;false;
 125;8;2000;;Zimowe IDW;false;
 126;8;2001;5;;false;
-127;8;2005;6;;true;
-128;8;2005;;Zimowe IDW;true;
+127;8;2005;6;;true;koniec cyklu IDW (XII 2001)
+128;8;2005;;Zimowe IDW;true;koniec cyklu IDW | planowane 2. zimowe IDW (100-lecie prowincji Alberta)
 129;5;2015;1;;false;
 130;5;2019;2;;false;
 131;5;2023;3;;false;
@@ -201,7 +201,7 @@
 200;10;1937;11;;false;
 201;10;1938;12;;false;
 202;10;1939;13;;false;
-203;10;1940;;;true;
+203;10;1940;;;true;IIWŚ
 204;10;1947;14;;false;
 205;10;1949;16;;false;
 206;10;1950;17;;false;
@@ -266,7 +266,7 @@
 265;10;2017;81;;false;
 266;10;2018;82;;false;
 267;10;2019;83;;false;
-268;10;2020;;;true;
+268;10;2020;;;true;COVID-19
 269;10;2021;84;;false;
 270;10;2022;85;;false;
 271;10;2023;86;;false;
@@ -345,7 +345,7 @@
 344;77;2014;22;;false;
 345;77;2016;23;;false;
 346;77;2018;24;;false;
-347;77;2020;;;true;
+347;77;2020;;;true;COVID-19
 348;77;2022;25;;false;
 349;77;2024;26;;false;
 350;77;2026;27;;false;
@@ -540,7 +540,7 @@
 539;11;1999;5;;false;
 540;11;2000;6;;false;
 541;11;2001;7;;false;
-542;11;2003;;;true;
+542;11;2003;;;true;epidemia SARS
 543;11;2004;8;;false;
 544;11;2005;9;;false;
 545;11;2007;10;;false;
@@ -553,7 +553,7 @@
 552;11;2016;17;;false;
 553;11;2017;18;;false;
 554;11;2019;19;;false;
-555;11;2020;;;true;
+555;11;2020;;;true;COVID-19
 556;11;2021;20;;false;
 557;11;2022;21;;false;
 558;11;2023;22;;false;
@@ -591,7 +591,7 @@
 590;81;2016;21;P.4 Narodów 2016;false;
 591;81;2017;22;P.4 Narodów 2017;false;
 592;81;2018;23;P.4 Narodów 2018;false;
-593;81;2019;;P.4 Narodów 2019;true;
+593;81;2019;;P.4 Narodów 2019;true;spór szwedzkiego związku z reprezentantkami
 594;27;1991;1;;false;
 595;27;1994;2;;false;
 596;27;1998;3;;false;
@@ -1093,7 +1093,7 @@
 1113;9;2015;16;;false;
 1114;9;2017;17;;false;
 1115;9;2019;18;;false;
-1116;9;2021;;;true;
+1116;9;2021;;;true;COVID-19
 1117;9;2023;19;;false;
 1118;9;2025;20;;false;
 1119;9;2027;21;;false;
@@ -1161,7 +1161,7 @@
 1181;36;1957;1;;false;
 1182;36;1962;2;;false;
 1183;36;1965;3;;false;
-1184;36;1968;;;true;
+1184;36;1968;;;true;IHF odwołała MŚ po interwencji ZSRR i wojsk Układu Warszawskiego w CS
 1185;36;1971;4;;false;
 1186;36;1973;5;;false;
 1187;36;1975;6;;false;
@@ -1237,7 +1237,7 @@
 1257;37;2014;6;;false;
 1258;37;2016;7;;false;
 1259;37;2018;8;;false;
-1260;37;2020;;;true;
+1260;37;2020;;;true;COVID-19
 1261;37;2022;9;;false;
 1262;37;2024;10;;false;
 1263;37;2026;11;;false;
@@ -1259,11 +1259,11 @@
 1279;38;2022;1;;false;
 1280;38;2024;3;;false;
 1281;38;2026;4;;false;
-1282;39;2020;;;true;
-1283;39;2021;;;true;
+1282;39;2020;;;true;COVID-19
+1283;39;2021;;;true;COVID-19
 1284;39;2022;2;;false;
 1285;122;2019;1;;false;
-1286;122;2023;;;true;
+1286;122;2023;;;true;brak finansowania (miesiąc przed startem)
 1287;89;1979;1;;false;
 1288;89;1981;2;;false;
 1289;89;1983;3;;false;
@@ -1300,7 +1300,7 @@
 1320;91;1985;3;;false;
 1321;91;1986;4;;false;
 1322;91;1988;5;;false;
-1323;25;1972;;MŚ FIEFF 1972;true;
+1323;25;1972;;MŚ FIEFF 1972;true;nacisk hiszpańskiej federacji piłkarskiej na organizatora | FIEFF rozwiązana w 1972?
 1324;65;2025;1;;false;
 1325;106;2022;1;;false;
 1326;106;2023;2;;false;
@@ -1416,7 +1416,7 @@
 1436;93;1996;21;;false;
 1437;93;1998;22;;false;
 1438;93;1999;23;;false;
-1439;57;2020;;;true;odwołane – pandemia COVID-19, planowane etapy nieznane
+1439;57;2020;;;true;COVID-19 | planowane etapy nieznane
 1440;40;1989;1;;false;
 1441;40;1992;2;;false;
 1442;40;1996;3;;false;
@@ -1513,7 +1513,7 @@
 1533;97;2019;9;;false;
 1534;97;2021;10;;false;
 1535;97;2022;11;;false;
-1536;69;2020;;;true;odwołane – pandemia COVID-19
+1536;69;2020;;;true;COVID-19 | planowane 1–6 IX 2020 razem z Superfinałem EBSL
 1537;107;1998;1;;false;
 1538;107;1999;2;;false;
 1539;107;2000;3;;false;
@@ -1634,8 +1634,8 @@
 1654;13;2017;37;;false;
 1655;13;2018;38;;false;
 1656;13;2019;39;;false;
-1657;13;2020;40;;true;odwołane – pandemia COVID-19, rozegrano tylko Dywizję B (miejsca 9+)
-1658;13;2022;41;;true;odwołane – po inwazji Rosji na Ukrainę (Finlandia i Szwecja wycofały się)
+1657;13;2020;40;;false;FIB: tylko Dywizja B (miejsca 9+), turniej o tytuł MŚ (Dywizja A) odwołany – COVID-19
+1658;13;2022;41;;true;inwazja Rosji na Ukrainę (Finlandia i Szwecja wycofały się)
 1659;13;2023;42;;false;
 1660;13;2025;43;;false;
 1661;13;2026;44;;false;
@@ -1778,7 +1778,7 @@
 1798;16;2017;59;;false;
 1799;16;2018;60;;false;
 1800;16;2019;61;;false;
-1801;16;2020;;;true;odwołane – pandemia COVID-19
+1801;16;2020;;;true;COVID-19
 1802;16;2021;62;;false;
 1803;16;2022;63;;false;
 1804;16;2023;64;;false;
@@ -1826,7 +1826,7 @@
 1846;17;2017;39;;false;
 1847;17;2018;40;;false;
 1848;17;2019;41;;false;
-1849;17;2020;;;true;odwołane – pandemia COVID-19
+1849;17;2020;;;true;COVID-19
 1850;17;2021;42;;false;
 1851;17;2022;43;;false;
 1852;17;2023;44;;false;
@@ -1838,12 +1838,12 @@
 1858;18;2017;3;;false;
 1859;18;2018;4;;false;
 1860;18;2019;5;;false;
-1861;18;2020;;;true;odwołane – pandemia COVID-19
-1862;18;2021;;;true;odwołane – pandemia COVID-19
+1861;18;2020;;;true;COVID-19
+1862;18;2021;;;true;COVID-19
 1863;18;2022;6;;false;
 1864;18;2023;7;;false;
 1865;18;2024;8;;false;
-1866;18;2025;;;true;odwołane – nie znaleziono gospodarza
+1866;18;2025;;;true;nie znaleziono gospodarza
 1867;18;2027;9;;false;
 1868;19;2008;1;;false;
 1869;19;2009;2;;false;
@@ -1857,7 +1857,7 @@
 1877;19;2017;10;;false;
 1878;19;2018;11;;false;
 1879;19;2019;12;;false;
-1880;19;2020;;;true;odwołane – pandemia COVID-19
+1880;19;2020;;;true;COVID-19
 1881;19;2021;13;;false;
 1882;19;2022;14;;false;
 1883;19;2023;15;;false;
@@ -1928,7 +1928,7 @@
 1948;74;2017;43;;false;
 1949;74;2018;44;;false;
 1950;74;2019;45;;false;
-1951;74;2020;;;true;odwołane – pandemia COVID-19
+1951;74;2020;;;true;COVID-19
 1952;74;2021;46;;false;
 1953;74;2022;47;;false;
 1954;74;2023;48;;false;
@@ -2021,8 +2021,8 @@
 2041;59;2014;31;;false;
 2042;59;2015;32;;false;
 2043;59;2018;33;;false;
-2044;59;2020;;;true;odwołane – pandemia COVID-19
-2045;59;2023;;;true;odwołane – Francja zrezygnowała z organizacji MŚ 2025, turniej przestał być kwalifikacją
+2044;59;2020;;;true;COVID-19
+2045;59;2023;;;true;Francja zrezygnowała z organizacji MŚ 2025, turniej przestał być kwalifikacją
 2046;60;2022;1;;false;Euro B (ERL) – jedyna edycja ME kobiet: 2 grupy po 3 drużyny, bez finału, czołowe drużyny Europy nie startowały
 2047;61;2015;1;;false;jedyna edycja
 2048;21;1958;1;;false;
@@ -2085,7 +2085,7 @@
 2105;21;2023;53;;false;
 2106;21;2024;54;;false;
 2107;21;2025;55;;false;
-2108;76;1993;;;true;odwołane – brak śniegu
+2108;76;1993;;;true;brak śniegu
 2109;76;1994;1;;false;kategoria U26 (do 2015 także zawody juniorów – pominięte)
 2110;76;1995;2;;false;kategoria U26 (do 2015 także zawody juniorów – pominięte)
 2111;76;1996;3;;false;kategoria U26 (do 2015 także zawody juniorów – pominięte)
@@ -2144,7 +2144,7 @@
 2164;22;2017;22;;false;
 2165;22;2018;23;;false;
 2166;22;2019;24;;false;
-2167;22;2020;25;;true;odwołane – pandemia COVID-19
+2167;22;2020;25;;true;COVID-19
 2168;22;2021;26;;false;
 2169;22;2022;27;;false;
 2170;22;2023;28;;false;
@@ -2252,12 +2252,12 @@
 2272;123;1969;1;;false;organizator FICF (Federazione Italiana Calcio Femminile), FIEFF jeszcze nie istniała (wg RSSSF)
 2273;123;1972;2;1971/72;false;organizator FIFF (Federazione Internazionale di Football Femminile), planowane 2 grupy po 3 drużyny (A: Włochy, Francja, Holandia, B: Austria, Dania, Anglia), mecz i rewanż, finał zwycięzców grup, rozegrany tylko 1 mecz – Włochy – Francja 2:2 (Udine, 28 XI 1971), przerwane – w 1972 połączenie dwóch rywalizujących włoskich związków
 2274;123;1979;3;;false;nieoficjalne ME (bez UEFA), organizator nieznany
-2275;58;2020;;;true;odwołane – pandemia COVID-19, planowane etapy nieznane
+2275;58;2020;;;true;COVID-19 | planowane etapy nieznane
 2276;124;1990;1;;false;Kanada wystawiła 6 drużyn regionalnych (zajęły miejsca 1–6)
 2277;124;1992;2;;false;Kanada wystawiła 2 drużyny (Zachód, Wschód)
 2278;124;1994;3;;false;Kanada wystawiła 2 drużyny (Wschód, Zachód)
 2279;124;1996;4;;false;
-2280;124;1998;;;true;nie odbyły się – zamiast MŚ pokazowa seria 5 meczów Kanada–Finlandia w Europie (Finlandia 3–2)
+2280;124;1998;;;true;zamiast MŚ pokazowa seria 5 meczów Kanada–Finlandia w Europie (Finlandia 3:2)
 2281;124;2000;5;;false;
 2282;124;2002;6;;false;
 2283;124;2004;7;;false;
@@ -2267,8 +2267,8 @@
 2287;124;2016;11;;false;
 2288;124;2017;12;;false;
 2289;124;2019;13;;false;
-2290;124;2021;;;true;odwołane – pandemia COVID-19
+2290;124;2021;;;true;COVID-19
 2291;124;2022;14;;false;
 2292;124;2025;16;;false;w 2023 bez turnieju o tytuł – przełożony na 2025
 2293;125;1998;;;false;pokazowa seria 5 meczów zamiast MŚ 1998 (Moncton)
-2294;124;2023;15;;false;bez turnieju o tytuł (przełożony na 2025) – rozegrano tylko President's Pool
+2294;124;2023;15;;false;IRF: tylko President's Pool (miejsca 3+), turniej o tytuł MŚ przełożony na 2025

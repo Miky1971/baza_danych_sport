@@ -5,19 +5,19 @@
 3;100;MOVED;"{""Chicago""}";przyznane 1901, przeniesione do St. Louis (wystawa światowa)
 3;96;MINE;"{""St. Louis""}";wszystkie konkurencje (Missouri – stan graniczny, gwiazda na fladze CSA)
 4;270;HOST;"{""Londyn"",""Hunters Quay""}";
-4;271;CANCELLED;"{""Rzym""}";przyznane 1904, rezygnacja 1906 (wybuch Wezuwiusza)
+4;271;CANCELLED;"{""Rzym""}";przeniesiono do WB (Londyn) – rezygnacja 1906 po wybuchu Wezuwiusza
 4;258;MINE;"{""Hunters Quay""}";żeglarstwo (klasa 12 m)
 5;260;HOST;"{""Sztokholm""}";
-6;241;CANCELLED;"{""Berlin""}";odwołane – I wojna światowa
+6;241;CANCELLED;"{""Berlin""}";
 7;200;HOST;"{""Antwerpia""}";
 7;223;COHOST;"{""Amsterdam""}";żeglarstwo – dokończenie konkurencji klasy 12 stóp na Buiten IJ
 8;214;HOST;"{""Paryż""}";
 9;223;HOST;"{""Amsterdam""}";
 10;100;HOST;"{""Los Angeles""}";
 11;241;HOST;"{""Berlin""}";
-12;157;CANCELLED;"{""Tokio""}";przyznane 1936, rezygnacja 1938 (wojna z Chinami)
-12;213;CANCELLED;"{""Helsinki""}";przeniesione z Tokio, odwołane – II wojna światowa
-13;270;CANCELLED;"{""Londyn""}";odwołane – II wojna światowa
+12;157;CANCELLED;"{""Tokio""}";przeniesiono do Finlandii (Helsinki) – rezygnacja 1938, wojna z Chinami
+12;213;CANCELLED;"{""Helsinki""}";
+13;270;CANCELLED;"{""Londyn""}";
 14;270;HOST;"{""Londyn""}";
 15;213;HOST;"{""Helsinki""}";
 16;274;HOST;"{""Melbourne""}";
@@ -51,15 +51,15 @@
 33;286;MINE;"{""Teahupo'o""}";własna federacja surfingu i komitet stowarzyszony w ONOC, ale poza MKOl
 34;100;HOST;"{""Los Angeles""}";
 35;274;HOST;"{""Brisbane""}";
-36;241;CANCELLED;"{""Schwarzwald""}";Na początku lutego w Schwarzwaldzie miały się odbyć zawody sportów zimowych, w tym: hokej na lodzie, narciarstwo klasyczne, łyżwiarstwo szybkie i łyżwiarstwo figurowe
+36;241;CANCELLED;"{""Schwarzwald""}";
 37;214;HOST;"{""Chamonix""}";
 38;259;HOST;"{""Sankt Moritz""}";
 39;100;HOST;"{""Lake Placid""}";
 40;241;HOST;"{""Garmisch-Partenkirchen""}";
-41;157;CANCELLED;"{""Sapporo""}";przyznane 1937, rezygnacja 1938 (wojna z Chinami)
-41;259;CANCELLED;"{""Sankt Moritz""}";przeniesione z Sapporo, rezygnacja 1939 (spór o narciarstwo alpejskie)
-41;241;CANCELLED;"{""Garmisch-Partenkirchen""}";przyznane 1939, odwołane – II wojna światowa
-42;271;CANCELLED;"{""Cortina d'Ampezzo""}";odwołane – II wojna światowa
+41;157;CANCELLED;"{""Sapporo""}";przeniesiono do Szwajcarii (St. Moritz) – rezygnacja 1938, wojna z Chinami
+41;259;CANCELLED;"{""Sankt Moritz""}";przeniesiono do Niemiec (Garmisch-Partenkirchen) – rezygnacja 1939 po sporze o narciarstwo alpejskie
+41;241;CANCELLED;"{""Garmisch-Partenkirchen""}";
+42;271;CANCELLED;"{""Cortina d'Ampezzo""}";
 43;259;HOST;"{""Sankt Moritz""}";
 44;243;HOST;"{""Oslo""}";
 45;271;HOST;"{""Cortina d'Ampezzo""}";
@@ -68,7 +68,7 @@
 48;214;HOST;"{""Grenoble""}";
 49;157;HOST;"{""Sapporo""}";
 50;199;HOST;"{""Innsbruck""}";
-50;100;CANCELLED;"{""Denver""}";przyznane 1970, rezygnacja 1972 (referendum w Kolorado)
+50;100;CANCELLED;"{""Denver""}";przeniesiono do Austrii (Innsbruck) – rezygnacja 1972 po referendum w Kolorado
 51;100;HOST;"{""Lake Placid""}";
 52;228;HOST;"{""Sarajewo""}";
 52;204;MINE;"{""Sarajewo""}";wszystkie konkurencje – BiH wtedy w Jugosławii
@@ -93,7 +93,7 @@
 71;223;HOST;"{""Arnhem""}";
 72;100;HOST;"{""Nowy Jork""}";Long Island: Uniondale (Hofstra University), Mitchel Park
 72;270;COHOST;"{""Stoke Mandeville""}";zawodnicy na wózkach
-72;100;MOVED;"{""Champaign""}";zawody na wózkach, rezygnacja Uniwersytetu Illinois III 1984 (finanse), przeniesione do Stoke Mandeville
+72;100;CANCELLED;"{""Champaign""}";przeniesiono do WB (Stoke Mandeville) – rezygnacja Uniwersytetu Illinois III 1984 (finanse) | zawody na wózkach
 73;165;HOST;"{""Seul""}";
 74;222;HOST;"{""Barcelona"",""Madryt""}";Madryt – igrzyska dla niepełnosprawnych intelektualnie (po Barcelonie)
 74;229;MINE;"{""Barcelona""}";
@@ -113,7 +113,7 @@
 86;243;HOST;"{""Geilo""}";
 87;199;HOST;"{""Innsbruck""}";
 88;199;HOST;"{""Innsbruck""}";
-88;95;CANCELLED;"{""Calgary""}";rezygnacja – trudności finansowe i rekrutacyjne
+88;95;CANCELLED;"{""Calgary""}";przeniesiono do Austrii (Innsbruck) – rezygnacja: trudności finansowe i rekrutacyjne
 89;214;HOST;"{""Tignes"",""Albertville""}";
 90;243;HOST;"{""Lillehammer""}";
 91;157;HOST;"{""Nagano""}";
@@ -131,7 +131,7 @@
 103;247;HOST;"{""Karlsruhe""}";
 104;223;HOST;"{""Haga""}";
 105;213;HOST;"{""Lahti""}";
-105;55;CANCELLED;"{""Port Elizabeth""}";rezygnacja VIII 1994 – sytuacja polityczna w kraju
+105;55;CANCELLED;"{""Port Elizabeth""}";przeniesiono do Finlandii (Lahti) – rezygnacja VIII 1994: sytuacja polityczna w kraju
 106;157;HOST;"{""Akita""}";
 107;241;HOST;"{""Duisburg""}";
 108;186;HOST;"{""Kaohsiung""}";
@@ -144,10 +144,10 @@
 113;241;HOST;"{""Karlsruhe""}";
 114;220;HOST;"{""Ateny""}";
 115;214;HOST;"{""Paryż""}";
-116;222;CANCELLED;"{""Barcelona""}";odwołane 18 VII 1936 – wybuch wojny domowej
+116;222;CANCELLED;"{""Barcelona""}";
 116;229;MINE;"{""Barcelona""}";
 117;153;HOST;"{""Dżakarta""}";
-118;26;CANCELLED;"{""Kair""}";odwołane (przyczyny polityczne, napięcia na Bliskim Wschodzie), zamiast nich odbyły się w Phnom Penh (Kambodża) 1966 jako 1. Azjatyckie GANEFO, planowane 2. Azjatyckie GANEFO 1970 w Pekinie, potem w Pjongjangu, też się nie odbyło
+118;26;CANCELLED;"{""Kair""}";
 119;100;HOST;"{""Filadelfia"",""Hartford""}";Liberty Bell Classic (LA w Filadelfii) & USGF International Invitational (gimnastyka w Hartford)
 119;270;COHOST;"{""Goodwood""}";ujeżdżenie
 119;214;COHOST;"{""Fontainebleau""}";WKKW
@@ -172,11 +172,11 @@
 124;100;HOST;"{""Nowy Jork""}";
 125;100;HOST;"{""Lake Placid""}";
 126;274;HOST;"{""Brisbane""}";
-127;100;CANCELLED;"{""Phoenix""}";odwołane XII 2001 – koniec cyklu IDW
-128;95;CANCELLED;"{""Calgary""}";planowane 2. zimowe IDW (100-lecie prowincji Alberta), odwołane razem z całym cyklem
+127;100;CANCELLED;"{""Phoenix""}";
+128;95;CANCELLED;"{""Calgary""}";
 129;139;HOST;"{""Baku""}";
 130;202;HOST;"{""Mińsk""}";
-130;223;CANCELLED;"{""Amsterdam"",""Haga"",""Eindhoven""}";kandydatura ogólnokrajowa, zatwierdzona przez EOC V 2015, rezygnacja VI 2015 – brak gwarancji finansowych (57,5 mln euro) i słabe zainteresowanie federacji
+130;223;CANCELLED;"{""Amsterdam"",""Haga"",""Eindhoven""}";przeniesiono do Białorusi (Mińsk) – rezygnacja VI 2015: brak gwarancji finansowych (57,5 mln euro), słabe zainteresowanie federacji | kandydatura ogólnokrajowa, zatwierdzona przez EOC V 2015
 131;245;HOST;"{""Kraków"",""Tarnów"",""Małopolska"",""Chorzów"",""Bielsko-Biała"",""Wrocław""}";Kraków: ceremonie, rugby 7, koszykówka 3×3 i inne, Tarnów: piłka ręczna plażowa, piłka nożna plażowa i inne, reszta w Małopolsce (i Rzeszów)
 131;216;MINE;"{""Kraków"",""Tarnów"",""Małopolska""}";teren dawnej Galicji i Lodomerii
 131;261;MINE;"{""Chorzów"",""Bielsko-Biała"",""Wrocław""}";Chorzów: lekkoatletyka (Stadion Śląski), Bielsko-Biała: karate, Wrocław: strzelectwo
@@ -184,7 +184,7 @@
 133;90;HOST;"{""Montevideo""}";
 134;271;HOST;"{""Rzym"",""Bolonia"",""Florencja"",""Genua"",""Mediolan"",""Neapol"",""Triest"",""Turyn""}";
 134;262;MINE;"{""Triest""}";teren dawnego Wolnego Terytorium Triestu
-135;214;HOST;"{""Paryż"",""Antibes"",""Bordeaux"",""Hawr"",""Lille"",""Marsylia"",""Reims"",""Strasburg"",""Tuluza""}";Colombes – miasto w aglomeracji Paryża, mecz w Lyonie odwołany (wycofanie Austrii)
+135;214;HOST;"{""Paryż"",""Antibes"",""Bordeaux"",""Hawr"",""Lille"",""Marsylia"",""Reims"",""Strasburg"",""Tuluza""}";Colombes – miasto w aglomeracji Paryża | mecz w Lyonie odwołany (wycofanie Austrii)
 136;79;HOST;"{""Rio de Janeiro"",""São Paulo"",""Belo Horizonte"",""Porto Alegre"",""Recife"",""Kurytyba""}";
 137;259;HOST;"{""Berno"",""Bazylea"",""Genewa"",""Lozanna"",""Lugano"",""Zurych""}";
 138;260;HOST;"{""Sztokholm"",""Borås"",""Eskilstuna"",""Göteborg"",""Halmstad"",""Helsingborg"",""Malmö"",""Norrköping"",""Örebro"",""Sandviken"",""Uddevalla"",""Västerås""}";Solna – miasto w aglomeracji Sztokholmu
@@ -199,7 +199,7 @@
 144;231;MINE;"{""Bilbao""}";
 144;215;MINE;"{""Vigo"",""A Coruña""}";
 145;97;HOST;"{""Meksyk"",""Guadalajara"",""Irapuato"",""León"",""Monterrey"",""Puebla"",""Querétaro"",""Toluca""}";Nezahualcóyotl – miasto w aglomeracji miasta Meksyk
-145;86;CANCELLED;"{""Bogota"",""Medellín"",""Cali"",""Bucaramanga"",""Barranquilla"",""Pereira""}";przyznane 1974, rezygnacja 1982 (koszty), miasta planowane i/lub niepotwierdzone wg wszystkich źródeł: Pereira?, Barranquilla
+145;86;CANCELLED;"{""Bogota"",""Medellín"",""Cali"",""Bucaramanga"",""Barranquilla"",""Pereira""}";przeniesiono do Meksyku – rezygnacja 1982 (koszty) | miasta planowane i/lub niepotwierdzone wg wszystkich źródeł: Pereira?, Barranquilla
 146;271;HOST;"{""Rzym"",""Bari"",""Bolonia"",""Cagliari"",""Florencja"",""Genua"",""Mediolan"",""Neapol"",""Palermo"",""Turyn"",""Udine"",""Werona""}";
 147;100;HOST;"{""Los Angeles"",""Chicago"",""Nowy Jork"",""Boston"",""Detroit"",""Zatoka San Francisco"",""Waszyngton"",""Dallas"",""Orlando""}";Pasadena – miasto w aglomeracji Los Angeles, East Rutherford (New Jersey) – gmina w aglomeracji Nowego Jorku, Foxborough – gmina w aglomeracji Bostonu, Pontiac – miasto w aglomeracji Detroit, Stanford – miejscowość w aglomeracji Zatoki San Francisco
 147;96;MINE;"{""Dallas"",""Orlando""}";
@@ -211,8 +211,8 @@
 151;55;HOST;"{""Johannesburg"",""Bloemfontein"",""Durban"",""Kapsztad"",""Nelspruit"",""Polokwane"",""Port Elizabeth"",""Pretoria"",""Rustenburg""}";
 152;79;HOST;"{""Rio de Janeiro"",""Belo Horizonte"",""Brasília"",""Cuiabá"",""Fortaleza"",""Kurytyba"",""Manaus"",""Natal"",""Porto Alegre"",""Recife"",""Salvador"",""São Paulo""}";
 153;248;HOST;"{""Moskwa"",""Jekaterynburg"",""Kaliningrad"",""Kazań"",""Niżny Nowogród"",""Rostów nad Donem"",""Samara"",""Sankt Petersburg"",""Sarańsk"",""Soczi"",""Wołgograd""}";
-154;162;HOST;"{""Doha"",""Al-Chaur""}";Lusajl, Ar-Rajjan, Al-Wakra – miasta w aglomeracji Dohy, rozegrane XI–XII 2022
-155;100;HOST;"{""Nowy Jork"",""Boston"",""Filadelfia"",""Los Angeles"",""Zatoka San Francisco"",""Seattle"",""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";San Francisco – miasto w aglomeracji Zatoki San Francisco, finał w East Rutherford (New Jersey)
+154;162;HOST;"{""Doha"",""Al-Chaur""}";Lusajl, Ar-Rajjan, Al-Wakra – miasta w aglomeracji Dohy | rozegrane XI–XII 2022
+155;100;HOST;"{""Nowy Jork"",""Boston"",""Filadelfia"",""Los Angeles"",""Zatoka San Francisco"",""Seattle"",""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";San Francisco – miasto w aglomeracji Zatoki San Francisco | finał w East Rutherford (New Jersey)
 155;95;COHOST;"{""Toronto"",""Vancouver""}";
 155;97;COHOST;"{""Meksyk"",""Guadalajara"",""Monterrey""}";mecz otwarcia w Meksyku
 155;96;MINE;"{""Atlanta"",""Dallas"",""Houston"",""Kansas City"",""Miami""}";Kansas City – stadion w Missouri
@@ -242,7 +242,7 @@
 161;214;COHOST;"{""Paryż"",""Béziers"",""Bordeaux"",""Lens"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 161;225;MINE;"{""Belfast""}";
 162;274;HOST;"{""Sydney"",""Adelajda"",""Brisbane"",""Canberra"",""Gosford"",""Launceston"",""Melbourne"",""Perth"",""Townsville"",""Wollongong""}";
-162;283;CANCELLED;{};odebrane 2002 – spór o reklamy na stadionach | brak danych o miastach
+162;283;CANCELLED;{};przeniesiono do Australii – odebrano 2002 po sporze o reklamy na stadionach | brak danych o miastach
 163;214;HOST;"{""Paryż"",""Bordeaux"",""Lens"",""Lyon"",""Marsylia"",""Montpellier"",""Nantes"",""Saint-Étienne"",""Tuluza""}";Saint-Denis – miasto w aglomeracji Paryża
 163;268;COHOST;"{""Cardiff""}";
 163;258;COHOST;"{""Edynburg""}";
@@ -265,7 +265,7 @@
 179;95;HOST;"{""Edmonton""}";
 180;214;HOST;"{""Paryż""}";Saint-Denis – miasto w aglomeracji Paryża
 181;213;HOST;"{""Helsinki""}";
-181;270;CANCELLED;"{""Londyn""}";rząd zrezygnował ze stadionu Picketts Lock (koszty), IAAF odebrała imprezę
+181;270;CANCELLED;"{""Londyn""}";przeniesiono do Finlandii (Helsinki) – rząd zrezygnował ze stadionu Picketts Lock (koszty)
 182;157;HOST;"{""Osaka""}";
 183;241;HOST;"{""Berlin""}";
 184;165;HOST;"{""Daegu""}";
@@ -290,7 +290,7 @@
 200;270;HOST;"{""Londyn""}";
 201;208;HOST;"{""Praga""}";
 202;259;HOST;"{""Bazylea"",""Zurych""}";
-203;241;CANCELLED;"{""Garmisch-Partenkirchen""}";odwołane – II wojna światowa
+203;241;CANCELLED;"{""Garmisch-Partenkirchen""}";
 204;208;HOST;"{""Praga""}";
 205;260;HOST;"{""Sztokholm""}";
 206;270;HOST;"{""Londyn""}";
@@ -365,13 +365,13 @@
 265;214;COHOST;"{""Paryż""}";
 266;211;HOST;"{""Kopenhaga"",""Herning""}";
 267;256;HOST;"{""Bratysława"",""Koszyce""}";
-268;259;CANCELLED;"{""Zurych"",""Lozanna""}";odwołane – pandemia COVID-19
+268;259;CANCELLED;"{""Zurych"",""Lozanna""}";
 269;235;HOST;"{""Ryga""}";
-269;202;CANCELLED;"{""Mińsk""}";współgospodarz (z Łotwą) odebrany I 2021 – protesty po wyborach na Białorusi
+269;202;CANCELLED;"{""Mińsk""}";odebrano I 2021 – protesty po wyborach na Białorusi
 270;213;HOST;"{""Tampere"",""Helsinki""}";
 271;213;HOST;"{""Tampere""}";
 271;235;COHOST;"{""Ryga""}";
-271;248;CANCELLED;"{""Sankt Petersburg""}";odebrane IV 2022 – agresja Rosji na Ukrainę
+271;248;CANCELLED;"{""Sankt Petersburg""}";przeniesiono do Finlandii i Łotwy – odebrano IV 2022 po agresji Rosji na Ukrainę
 272;209;HOST;"{""Praga"",""Ostrawa""}";
 272;261;MINE;"{""Ostrawa""}";Ostrawa-Witkowice
 273;260;HOST;"{""Sztokholm""}";
@@ -443,9 +443,9 @@
 318;250;COHOST;"{""Bukareszt""}";
 318;269;COHOST;"{""Budapeszt""}";
 318;271;COHOST;"{""Rzym""}";mecz otwarcia
-318;222;MOVED;"{""Bilbao""}";usunięte IV 2021 – brak gwarancji kibiców (COVID-19), mecze do Sewilli
-318;200;CANCELLED;"{""Bruksela""}";usunięta 2017 – brak nowego stadionu
-318;224;CANCELLED;"{""Dublin""}";usunięty IV 2021 – brak gwarancji kibiców (COVID-19)
+318;222;MOVED;"{""Bilbao""}";przeniesiono do Sewilli – brak gwarancji kibiców (COVID-19)
+318;200;CANCELLED;"{""Bruksela""}";przeniesiono do Anglii (Londyn) – odebrano 2017, brak nowego stadionu
+318;224;CANCELLED;"{""Dublin""}";przeniesiono do Rosji i Anglii (Sankt Petersburg, Londyn) – brak gwarancji kibiców (COVID-19)
 318;231;MINE;"{""Bilbao""}";
 319;241;HOST;"{""Berlin"",""Dortmund"",""Düsseldorf"",""Frankfurt nad Menem"",""Gelsenkirchen"",""Hamburg"",""Kolonia"",""Monachium"",""Stuttgart"",""Lipsk""}";
 319;244;MINE;"{""Lipsk""}";teren byłej NRD
@@ -453,7 +453,7 @@
 320;258;COHOST;"{""Glasgow""}";
 320;268;COHOST;"{""Cardiff""}";
 320;224;COHOST;"{""Dublin""}";
-320;225;CANCELLED;"{""Belfast""}";Casement Park usunięty z listy 2024 – brak stadionu
+320;225;CANCELLED;"{""Belfast""}";odebrano 2024 – Casement Park nie zostanie przebudowany na czas (koszty)
 321;271;HOST;{};HOST tymczasowo – finał nieustalony | na razie brak danych o miastach
 321;188;COHOST;{};na razie brak danych o miastach
 322;271;HOST;"{""Turyn""}";tylko mężczyźni
@@ -484,7 +484,7 @@
 344;259;HOST;"{""Zurych""}";
 345;223;HOST;"{""Amsterdam""}";
 346;241;HOST;"{""Berlin""}";
-347;214;CANCELLED;"{""Paryż""}";odwołane – pandemia COVID-19
+347;214;CANCELLED;"{""Paryż""}";
 348;241;HOST;"{""Monachium""}";
 349;271;HOST;"{""Rzym""}";
 350;270;HOST;"{""Birmingham""}";
@@ -614,7 +614,7 @@
 496;19;HOST;"{""Gaborone""}";
 497;104;HOST;"{""Nassau""}";
 498;197;HOST;"{""Londyn""}";
-499;214;HOST;"{""Lille""}";Roubaix – miasto w aglomeracji Lille, w ramach wystawy Nord 1911, nieoficjalne ME UIAFA (związek konkurencyjny wobec FIFA)
+499;214;HOST;"{""Lille""}";Roubaix – miasto w aglomeracji Lille | w ramach wystawy Nord 1911, nieoficjalne ME UIAFA (związek konkurencyjny wobec FIFA)
 500;200;HOST;"{""Bruksela""}";turniej LIHG przy kongresie, obok ME
 501;259;HOST;"{""Sankt Moritz""}";turniej LIHG przy kongresie, obok ME
 502;214;HOST;"{""Chamonix""}";turniej LIHG przy kongresie, obok ME, nazywany też Coupe de Chamonix
@@ -668,7 +668,7 @@
 539;213;HOST;"{""Helsinki""}";Espoo, Vantaa – miasta w aglomeracji Helsinek
 540;95;HOST;"{""Toronto"",""Barrie"",""Kitchener"",""London"",""Niagara Falls"",""Oshawa"",""Peterborough""}";Mississauga – miasto w aglomeracji Toronto
 541;100;HOST;"{""Minneapolis–Saint Paul"",""Rochester"",""St. Cloud""}";Minneapolis, Blaine, Fridley, Plymouth (Minnesota) – miasta w aglomeracji Minneapolis–Saint Paul
-542;145;CANCELLED;"{""Pekin""}";odwołane – epidemia SARS
+542;145;CANCELLED;"{""Pekin""}";
 543;95;HOST;"{""Halifax""}";Dartmouth – dzielnica Halifaksu
 544;260;HOST;"{""Linköping"",""Norrköping""}";
 545;95;HOST;"{""Winnipeg"",""Selkirk""}";
@@ -681,7 +681,7 @@
 552;95;HOST;"{""Kamloops""}";
 553;100;HOST;"{""Detroit""}";Plymouth (Michigan) – miasto w aglomeracji Detroit
 554;213;HOST;"{""Helsinki""}";Espoo – miasto w aglomeracji Helsinek
-555;95;CANCELLED;"{""Halifax"",""Truro""}";odwołane – pandemia COVID-19
+555;95;CANCELLED;"{""Halifax"",""Truro""}";
 556;95;HOST;"{""Calgary""}";
 557;211;HOST;"{""Herning"",""Frederikshavn""}";
 558;95;HOST;"{""Toronto""}";Brampton – miasto w aglomeracji Toronto
@@ -724,7 +724,7 @@
 591;100;HOST;"{""Tampa""}";
 591;96;MINE;"{""Tampa""}";Floryda
 592;95;HOST;"{""Saskatoon""}";
-593;260;CANCELLED;"{""Luleå""}";odwołany – spór szwedzkiego związku z reprezentantkami
+593;260;CANCELLED;"{""Luleå""}";
 594;268;HOST;"{""Cardiff"",""Aberavon"",""Llanharan"",""Pontypool"",""Swansea""}";
 595;258;HOST;"{""Edynburg"",""Galashiels"",""Kirkcaldy"",""Melrose"",""Glasgow"",""Stirling""}";Milngavie – miasto w aglomeracji Glasgow
 596;223;HOST;"{""Amsterdam""}";
@@ -964,7 +964,7 @@
 983;214;HOST;"{""Paryż""}";
 984;270;HOST;"{""Gateshead""}";
 985;241;HOST;"{""Brema""}";
-985;271;CANCELLED;"{""Florencja""}";stadion nie gotowy – organizację przeniesiono do Bremy
+985;271;CANCELLED;"{""Florencja""}";przeniesiono do Niemiec (Brema) – stadion niegotowy
 986;214;HOST;"{""Annecy""}";
 987;271;HOST;"{""Florencja""}";
 988;245;HOST;"{""Bydgoszcz""}";
@@ -1027,7 +1027,7 @@
 1061;250;HOST;"{""Bukareszt""}";
 1062;195;HOST;"{""Tirana""}";
 1088;241;HOST;"{""Berlin"",""Dessau"",""Lipsk"",""Magdeburg"",""Weißenfels""}";
-1088;199;CANCELLED;{};pierwotny gospodarz, MŚ przeniesione do Niemiec po Anschlussie (III 1938) | brak danych o miastach
+1088;199;CANCELLED;{};przeniesiono do Niemiec – Anschluss (III 1938) | brak danych o miastach
 1089;214;HOST;{};brak danych o miastach
 1090;259;HOST;{};brak danych o miastach
 1091;247;HOST;{};brak danych o miastach
@@ -1055,7 +1055,7 @@
 1113;226;HOST;"{""Reykjavík""}";
 1114;252;HOST;"{""San Marino""}";
 1115;207;HOST;"{""Budva""}";
-1116;196;CANCELLED;"{""Andora""}";odwołane – COVID-19
+1116;196;CANCELLED;"{""Andora""}";
 1117;237;HOST;"{""Valletta""}";
 1118;196;HOST;"{""Andora""}";
 1119;239;HOST;"{""Monako""}";
@@ -1139,7 +1139,7 @@
 1181;206;MINE;"{""Virovitica""}";
 1182;250;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
 1183;247;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
-1184;273;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – interwencja wojsk Układu Warszawskiego w Czechosłowacji
+1184;273;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";
 1185;223;HOST;"{""(miasta nieznane – do sprawdzenia)""}";
 1186;228;HOST;"{""Sarajewo"",""Šibenik"",""Varaždin"",""Zavidovići""}";pozostałe miasta nieznane
 1186;204;MINE;"{""Sarajewo"",""Zavidovići""}";
@@ -1150,10 +1150,10 @@
 1188;208;HOST;"{""Bratysława"",""Cheb"",""Trnawa"",""Zlín""}";
 1188;256;MINE;"{""Bratysława"",""Trnawa""}";
 1189;269;HOST;"{""Szolnok"",""Budapeszt"",""Debreczyn"",""Eger"",""Győr"",""Miszkolc"",""Pecz"",""Veszprém""}";
-1190;223;HOST;"{""Rotterdam"",""Almere"",""Amsterdam"",""Apeldoorn"",""Arnhem"",""Breda"",""Delft"",""Enschede"",""Groningen"",""Haga"",""Heerlen"",""Hoorn"",""Leeuwarden"",""Sittard"",""Utrecht"",""Veenendaal"",""Weert""}";Schiedam – miasto w aglomeracji Rotterdamu, pozostałe miasta nieznane
+1190;223;HOST;"{""Rotterdam"",""Almere"",""Amsterdam"",""Apeldoorn"",""Arnhem"",""Breda"",""Delft"",""Enschede"",""Groningen"",""Haga"",""Heerlen"",""Hoorn"",""Leeuwarden"",""Sittard"",""Utrecht"",""Veenendaal"",""Weert""}";Schiedam – miasto w aglomeracji Rotterdamu | pozostałe miasta nieznane
 1191;165;HOST;"{""Seul""}";
 1192;243;HOST;"{""Oslo"",""Bergen""}";pozostałe miasta nieznane
-1193;199;HOST;"{""Wiedeń"",""Krems an der Donau"",""Sankt Pölten"",""Wiener Neustadt""}";Stockerau – miasto w aglomeracji Wiednia, pozostałe miasta nieznane
+1193;199;HOST;"{""Wiedeń"",""Krems an der Donau"",""Sankt Pölten"",""Wiener Neustadt""}";Stockerau – miasto w aglomeracji Wiednia | pozostałe miasta nieznane
 1193;269;COHOST;"{""Budapeszt"",""Győr""}";
 1194;241;HOST;"{""Berlin"",""Hamburg"",""Hanower"",""Neubrandenburg"",""Rotenburg an der Fulda"",""Saarbrücken"",""Stuttgart""}";Sindelfingen – miasto w aglomeracji Stuttgartu
 1194;244;MINE;"{""Neubrandenburg""}";teren byłej NRD
@@ -1229,7 +1229,7 @@
 1243;260;HOST;"{""Göteborg"",""Helsingborg"",""Kristianstad"",""Malmö"",""Sztokholm""}";
 1244;214;HOST;"{""Paryż"",""Brest"",""Montbéliard"",""Nancy"",""Nantes""}";
 1245;211;HOST;"{""Herning"",""Kolding""}";
-1245;243;CANCELLED;"{""Oslo"",""Stavanger"",""Trondheim""}";zrezygnowała ze współorganizacji – pandemia COVID-19
+1245;243;CANCELLED;"{""Oslo"",""Stavanger"",""Trondheim""}";rezygnacja ze współorganizacji – COVID-19
 1246;257;HOST;"{""Lublana"",""Celje""}";
 1246;207;COHOST;"{""Podgorica""}";
 1246;236;COHOST;"{""Skopje""}";
@@ -1258,7 +1258,7 @@
 1257;79;HOST;"{""Recife""}";
 1258;269;HOST;"{""Budapeszt""}";
 1259;248;HOST;"{""Kazań""}";
-1260;271;CANCELLED;"{""Pescara""}";odwołane – pandemia COVID-19
+1260;271;CANCELLED;"{""Pescara""}";
 1261;220;HOST;"{""Kreta""}";
 1262;145;HOST;"{""Pingtan""}";
 1263;206;HOST;"{""Zagrzeb""}";
@@ -1282,12 +1282,12 @@
 1280;26;HOST;"{""Kair""}";
 1281;222;HOST;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
 1281;229;MINE;"{""Barcelona""}";Granollers – miasto w aglomeracji Barcelony
-1282;260;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – pandemia COVID-19
-1283;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane – pandemia COVID-19
+1282;260;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";
+1283;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";
 1284;246;HOST;"{""Leiria""}";mistrzostwa świata i Europy naraz – liczone jako MŚ
 1285;162;HOST;"{""Doha""}";
-1285;100;CANCELLED;"{""San Diego""}";przyznane San Diego, organizator zrezygnował – brak sponsorów
-1286;153;CANCELLED;"{""Bali""}";odwołane miesiąc przed startem – brak finansowania
+1285;100;CANCELLED;"{""San Diego""}";przeniesiono do Kataru (Doha) – rezygnacja organizatora, brak sponsorów
+1286;153;CANCELLED;"{""Bali""}";
 1287;247;HOST;"{""Dortmund"",""Bochum"",""Duisburg""}";
 1288;247;HOST;"{""Dortmund"",""Essen"",""Münster""}";
 1289;247;HOST;"{""Dortmund"",""Essen"",""Kilonia"",""Minden"",""Münster"",""Unna""}";
@@ -1329,7 +1329,7 @@
 1320;271;HOST;"{""Caorle"",""Jesolo""}";
 1321;271;HOST;"{""Jesolo""}";
 1322;271;HOST;"{""Arco"",""Riva del Garda""}";
-1323;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";odwołane pod naciskiem hiszpańskiej federacji, FIEFF rozwiązana w 1972?
+1323;222;CANCELLED;"{""(miasta nieznane – do sprawdzenia)""}";
 1324;233;HOST;"{""Wilno""}";
 1325;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
 1326;214;HOST;"{""Lyon""}";Écully – gmina w aglomeracji Lyonu
@@ -1455,7 +1455,7 @@
 1390;268;COHOST;"{""Cardiff""}";
 1390;145;COHOST;"{""Szanghaj""}";
 1390;173;COHOST;"{""Kuala Lumpur""}";
-1390;274;CANCELLED;"{""Brisbane""}";etap odwołany
+1390;274;CANCELLED;"{""Brisbane""}";odebrano – sankcje Australii wobec Fidżi po zamachu stanu 2000 (odmowa wiz)
 1391;274;COHOST;"{""Brisbane""}";
 1391;55;COHOST;"{""Durban""}";
 1391;283;COHOST;"{""Wellington""}";
@@ -1467,7 +1467,7 @@
 1391;145;COHOST;"{""Pekin""}";
 1391;173;COHOST;"{""Kuala Lumpur""}";
 1391;80;COHOST;"{""Santiago""}";
-1391;194;CANCELLED;"{""Dubaj""}";turniej w Dubaju wyłączony z cyklu (wycofanie drużyn po 11 IX 2001)
+1391;194;CANCELLED;"{""Dubaj""}";wyłączony z cyklu – wycofanie drużyn po 11 IX 2001
 1392;274;COHOST;"{""Brisbane""}";
 1392;194;COHOST;"{""Dubaj""}";
 1392;55;COHOST;"{""George""}";
@@ -1475,10 +1475,10 @@
 1392;151;COHOST;"{""Hongkong""}";
 1392;197;COHOST;"{""Londyn""}";
 1392;268;COHOST;"{""Cardiff""}";
-1392;181;CANCELLED;"{""Singapur""}";etap odwołany
-1392;145;CANCELLED;"{""Pekin""}";etap odwołany
-1392;173;CANCELLED;"{""Kuala Lumpur""}";etap odwołany
-1392;80;CANCELLED;"{""Santiago""}";etap odwołany
+1392;181;CANCELLED;"{""Singapur""}";epidemia SARS
+1392;145;CANCELLED;"{""Pekin""}";epidemia SARS
+1392;173;CANCELLED;"{""Kuala Lumpur""}";powód nieznany
+1392;80;CANCELLED;"{""Santiago""}";wycofanie głównego sponsora
 1393;194;COHOST;"{""Dubaj""}";
 1393;55;COHOST;"{""George""}";
 1393;283;COHOST;"{""Wellington""}";
@@ -1562,7 +1562,7 @@
 1402;258;COHOST;"{""Glasgow""}";
 1402;145;COHOST;"{""Kanton""}";
 1402;223;COHOST;"{""Amsterdam""}";
-1402;77;CANCELLED;"{""La Plata""}";etap odwołany
+1402;77;CANCELLED;"{""La Plata""}";rezygnacja – problemy logistyczne
 1402;96;MINE;"{""Houston""}";Teksas
 1403;274;COHOST;"{""Gold Coast""}";
 1403;194;COHOST;"{""Dubaj""}";
@@ -1576,7 +1576,7 @@
 1403;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
 1403;145;COHOST;"{""Kanton""}";
 1403;223;COHOST;"{""Amsterdam""}";
-1403;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1403;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty | Georgia
 1404;274;COHOST;"{""Gold Coast""}";
 1404;194;COHOST;"{""Dubaj""}";
 1404;55;COHOST;"{""Port Elizabeth""}";
@@ -1589,7 +1589,7 @@
 1404;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
 1404;95;COHOST;"{""Victoria""}";Langford – miasto w aglomeracji Victorii
 1404;223;COHOST;"{""Amsterdam""}";
-1404;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1404;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty | Georgia
 1405;274;COHOST;"{""Sydney""}";
 1405;194;COHOST;"{""Dubaj""}";
 1405;55;COHOST;"{""Kapsztad""}";
@@ -1601,7 +1601,7 @@
 1405;214;COHOST;"{""Paryż"",""Clermont-Ferrand""}";
 1405;181;COHOST;"{""Singapur""}";
 1405;79;COHOST;"{""São Paulo""}";Barueri – miasto w aglomeracji São Paulo
-1405;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty, Georgia
+1405;96;MINE;"{""Atlanta""}";Kennesaw – miasto w aglomeracji Atlanty | Georgia
 1406;274;COHOST;"{""Sydney""}";
 1406;194;COHOST;"{""Dubaj""}";
 1406;55;COHOST;"{""Kapsztad""}";
@@ -1641,11 +1641,11 @@
 1409;274;COHOST;"{""Sydney""}";
 1409;100;COHOST;"{""Los Angeles"",""Denver""}";Glendale – miasto w aglomeracji Denver
 1409;95;COHOST;"{""Vancouver""}";
-1409;151;CANCELLED;"{""Hongkong""}";etap odwołany
-1409;181;CANCELLED;"{""Singapur""}";etap odwołany
-1409;197;CANCELLED;"{""Londyn""}";etap odwołany
-1409;214;CANCELLED;"{""Paryż""}";etap odwołany
-1409;95;CANCELLED;"{""Victoria""}";Langford – miasto w aglomeracji Victorii, etap odwołany
+1409;151;CANCELLED;"{""Hongkong""}";COVID-19
+1409;181;CANCELLED;"{""Singapur""}";COVID-19
+1409;197;CANCELLED;"{""Londyn""}";COVID-19
+1409;214;CANCELLED;"{""Paryż""}";COVID-19
+1409;95;CANCELLED;"{""Victoria""}";Langford – miasto w aglomeracji Victorii | COVID-19
 1410;95;COHOST;"{""Vancouver"",""Edmonton""}";
 1411;194;COHOST;"{""Dubaj""}";
 1411;222;COHOST;"{""Malaga"",""Sewilla""}";
@@ -1758,7 +1758,7 @@
 1479;79;HOST;"{""Brusque""}";
 1480;41;HOST;"{""Trypolis""}";
 1481;79;HOST;"{""Caxias do Sul""}";
-1481;86;CANCELLED;{};brak danych o miastach
+1481;86;CANCELLED;{};przeniesiono do Brazylii (Caxias do Sul) – rezygnacja | brak danych o miastach
 1482;168;HOST;"{""Kuwejt""}";
 1483;79;HOST;"{""Rio de Janeiro""}";
 1484;79;HOST;"{""Rio de Janeiro""}";
@@ -1815,7 +1815,7 @@
 1533;194;HOST;"{""Dubaj""}";
 1534;194;HOST;"{""Dubaj""}";
 1535;194;HOST;"{""Dubaj""}";
-1536;246;CANCELLED;"{""Nazaré""}";planowane 1–6 IX 2020 (razem z Superfinałem EBSL), przełożone, nierozegrane
+1536;246;CANCELLED;"{""Nazaré""}";
 1537;271;COHOST;"{""Syrakuzy""}";
 1537;259;COHOST;"{""Zurych""}";
 1537;255;COHOST;"{""Budva""}";
@@ -1931,14 +1931,14 @@
 1556;269;COHOST;"{""Siófok""}";
 1556;241;COHOST;"{""Rostock""}";Warnemünde – dzielnica Rostocku
 1556;271;COHOST;"{""Terracina""}";
-1556;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku, teren byłej NRD
+1556;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku | teren byłej NRD
 1557;139;COHOST;"{""Baku""}";
 1557;246;COHOST;"{""Nazaré""}";
 1557;248;COHOST;"{""Moskwa""}";
 1557;202;COHOST;"{""Mińsk""}";
 1557;241;COHOST;"{""Rostock""}";Warnemünde – dzielnica Rostocku
 1557;271;COHOST;"{""Alghero""}";
-1557;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku, teren byłej NRD
+1557;244;MINE;"{""Rostock""}";Warnemünde – dzielnica Rostocku | teren byłej NRD
 1558;246;COHOST;"{""Nazaré"",""Figueira da Foz""}";
 1558;271;COHOST;"{""Katania""}";
 1559;246;COHOST;"{""Nazaré""}";
@@ -2059,7 +2059,7 @@
 1654;260;HOST;"{""Sandviken""}";
 1655;248;HOST;"{""Chabarowsk""}";
 1656;260;HOST;"{""Vänersborg""}";
-1657;248;CANCELLED;"{""Irkuck""}";
+1657;248;HOST;"{""Irkuck""}";
 1658;248;CANCELLED;"{""Syktywkar""}";
 1659;260;HOST;"{""Växjö""}";
 1660;260;HOST;"{""Lidköping""}";
@@ -2440,16 +2440,16 @@
 1978;283;COHOST;"{""Auckland"",""Christchurch""}";
 1978;214;COHOST;"{""Carcassonne"",""Perpignan""}";
 1978;285;COHOST;"{""Port Moresby"",""Goroka""}";
-1979;197;HOST;"{""Londyn"",""Newcastle"",""Huddersfield"",""Hull"",""Keighley"",""Leeds"",""Manchester"",""St Helens"",""Warrington"",""Wigan""}";Gateshead – miasto w aglomeracji Newcastle, finał na Wembley
+1979;197;HOST;"{""Londyn"",""Newcastle"",""Huddersfield"",""Hull"",""Keighley"",""Leeds"",""Manchester"",""St Helens"",""Warrington"",""Wigan""}";Gateshead – miasto w aglomeracji Newcastle | finał na Wembley
 1979;268;COHOST;"{""Cardiff"",""Swansea""}";
-1980;197;HOST;"{""Manchester"",""Barrow-in-Furness"",""Bolton"",""Castleford"",""Newcastle"",""Gloucester"",""Huddersfield"",""Hull"",""Leeds"",""Londyn"",""Reading"",""St Helens"",""Watford"",""Widnes"",""Workington""}";Gateshead – miasto w aglomeracji Newcastle, finał na Old Trafford
+1980;197;HOST;"{""Manchester"",""Barrow-in-Furness"",""Bolton"",""Castleford"",""Newcastle"",""Gloucester"",""Huddersfield"",""Hull"",""Leeds"",""Londyn"",""Reading"",""St Helens"",""Watford"",""Widnes"",""Workington""}";Gateshead – miasto w aglomeracji Newcastle | finał na Old Trafford
 1980;268;COHOST;"{""Cardiff"",""Llanelli"",""Wrexham""}";
 1980;258;COHOST;"{""Edynburg"",""Glasgow""}";
 1980;224;COHOST;"{""Dublin"",""Belfast""}";
 1980;214;COHOST;"{""Paryż"",""Albi"",""Carcassonne"",""Tuluza""}";
 1980;225;MINE;"{""Belfast""}";
 1981;274;HOST;"{""Brisbane"",""Canberra"",""Gold Coast"",""Gosford"",""Melbourne"",""Newcastle"",""Rockhampton"",""Sydney"",""Townsville"",""Wollongong""}";
-1982;197;HOST;"{""Manchester"",""Bristol"",""Halifax"",""Huddersfield"",""Hull"",""Leeds"",""Leigh"",""Londyn"",""Rochdale"",""St Helens"",""Warrington"",""Wigan"",""Workington""}";Salford – miasto w aglomeracji Manchesteru, finał na Old Trafford
+1982;197;HOST;"{""Manchester"",""Bristol"",""Halifax"",""Huddersfield"",""Hull"",""Leeds"",""Leigh"",""Londyn"",""Rochdale"",""St Helens"",""Warrington"",""Wigan"",""Workington""}";Salford – miasto w aglomeracji Manchesteru | finał na Old Trafford
 1982;268;COHOST;"{""Cardiff"",""Neath"",""Wrexham""}";
 1982;224;COHOST;"{""Limerick""}";
 1982;214;COHOST;"{""Awinion"",""Perpignan""}";
@@ -2473,7 +2473,7 @@
 1994;100;HOST;{};część turnieju na wyspach Pacyfiku – miasta nieustalone | na razie brak danych o miastach
 1995;274;HOST;"{""Sydney""}";
 1996;197;HOST;"{""Gillingham""}";
-1996;214;COHOST;"{""Paryż""}";Nanterre – miasto w aglomeracji Paryża, mecz otwarcia
+1996;214;COHOST;"{""Paryż""}";Nanterre – miasto w aglomeracji Paryża | mecz otwarcia
 1997;214;HOST;"{""Tuluza"",""Albi"",""Carcassonne"",""Limoux"",""Pamiers"",""Perpignan""}";Saint-Jory, Saint-Orens – gminy w aglomeracji Tuluzy
 1998;197;HOST;"{""Manchester"",""Londyn"",""Sheffield""}";przełożone o rok – pandemia COVID-19
 1999;274;HOST;"{""Wollongong""}";
@@ -2647,7 +2647,7 @@
 2272;271;HOST;"{""Turyn"",""Novara"",""Aosta""}";
 2274;271;HOST;"{""Neapol"",""Rimini""}";
 2275;1;CANCELLED;{};brak danych o miastach
-2276;95;HOST;"{""Ottawa""}";Gloucester – dzielnica Ottawy, wtedy osobne miasto (do 2001)
+2276;95;HOST;"{""Ottawa""}";Gloucester – dzielnica Ottawy | wtedy osobne miasto (do 2001)
 2277;213;HOST;"{""Helsinki""}";
 2278;100;HOST;"{""Minneapolis–Saint Paul""}";Saint Paul – miasto w aglomeracji Minneapolis–Saint Paul
 2279;260;HOST;"{""Sztokholm""}";

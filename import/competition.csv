@@ -15,9 +15,9 @@
 14;2;190;M;EXHIBITION;
 15;2;210;M;EXHIBITION;
 16;3;2;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
-17;3;87;M;DEMO;Wg MKOl oficjalnie | 4 mile, startowały 2 kluby z USA, liczono wszystkich 5 zawodników
-18;3;134;M;DEMO;Wg MKOl oficjalnie, drużyny klubowe (Kanada, USA) | startowały tylko 3 drużyny
-19;3;166;M;DEMO;Wg MKOl oficjalnie | kluby z USA
+17;3;87;M;DEMO;MKOl: oficjalnie | 4 mile, startowały 2 kluby z USA, liczono wszystkich 5 zawodników
+18;3;134;M;DEMO;MKOl: oficjalnie, drużyny klubowe (Kanada, USA) | startowały tylko 3 drużyny
+19;3;166;M;DEMO;MKOl: oficjalnie | kluby z USA
 20;4;2;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 21;4;87;M;OFFICIAL;3 mile
 22;4;89;M;OFFICIAL;startowały tylko 3 drużyny
@@ -76,7 +76,7 @@
 75;15;90;W;OFFICIAL;
 76;15;91;M;OFFICIAL;
 77;15;134;M;OFFICIAL;
-78;15;140;M;DEMO;Wg MKOl pokazowo, jeden mecz
+78;15;140;M;DEMO;MKOl: pokazowo, jeden mecz
 79;16;2;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 80;16;90;M;OFFICIAL;
 81;16;90;W;OFFICIAL;
@@ -231,19 +231,19 @@
 230;37;335;M;OFFICIAL;
 231;38;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 232;38;311;M;OFFICIAL;
-233;38;335;M;DEMO;Wg MKOl pokazowo
+233;38;335;M;DEMO;MKOl: pokazowo
 234;39;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 235;39;301;M;EXHIBITION;drużyny regionalne Kanady i USA (8)
 236;39;311;M;OFFICIAL;
 237;40;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 238;40;305;M;EXHIBITION;drużyny regionalne Niemiec i Austrii
 239;40;311;M;OFFICIAL;
-240;40;335;M;DEMO;Wg MKOl pokazowo
+240;40;335;M;DEMO;MKOl: pokazowo
 241;43;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 242;43;311;M;OFFICIAL;
-243;43;335;M;DEMO;Wg MKOl pokazowo
+243;43;335;M;DEMO;MKOl: pokazowo
 244;44;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
-245;44;293;M;DEMO;Wg MKOl pokazowo | startowały tylko 3 drużyny
+245;44;293;M;DEMO;MKOl: pokazowo | startowały tylko 3 drużyny
 246;44;311;M;OFFICIAL;
 247;45;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 248;45;311;M;OFFICIAL;
@@ -269,14 +269,14 @@
 268;52;311;M;OFFICIAL;
 269;53;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 270;53;224;M;OFFICIAL;
-271;53;301;M;DEMO;Wg MKOl pokazowo
-272;53;301;W;DEMO;Wg MKOl pokazowo
+271;53;301;M;DEMO;MKOl: pokazowo
+272;53;301;W;DEMO;MKOl: pokazowo
 273;53;311;M;OFFICIAL;
 274;54;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 275;54;224;M;OFFICIAL;
 276;54;224;W;OFFICIAL;
-277;54;301;M;DEMO;Wg MKOl pokazowo
-278;54;301;W;DEMO;Wg MKOl pokazowo
+277;54;301;M;DEMO;MKOl: pokazowo
+278;54;301;W;DEMO;MKOl: pokazowo
 279;54;311;M;OFFICIAL;
 280;55;5;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 281;55;224;M;OFFICIAL;
@@ -695,8 +695,8 @@
 694;283;1;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 695;283;81;M;OFFICIAL;
 696;283;81;W;OFFICIAL;
-697;283;83;M;DEMO;Wg IAAF pokazowo | konkurencja pozamistrzowska – medale poza klasyfikacją medalową
-698;283;83;W;DEMO;Wg IAAF pokazowo | konkurencja pozamistrzowska – medale poza klasyfikacją medalową | startowały tylko 3 drużyny
+697;283;83;M;DEMO;IAAF: pokazowo | konkurencja pozamistrzowska – medale poza klasyfikacją medalową
+698;283;83;W;DEMO;IAAF: pokazowo | konkurencja pozamistrzowska – medale poza klasyfikacją medalową | startowały tylko 3 drużyny
 699;284;1;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 700;284;81;M;OFFICIAL;
 701;284;81;W;OFFICIAL;
@@ -1177,7 +1177,7 @@
 1176;509;134;W;OFFICIAL;
 1177;510;134;W;OFFICIAL;
 1178;511;134;W;OFFICIAL;
-1179;515;134;W;DEMO;Wg FIFA turniej próbny przed pierwszymi MŚ kobiet (1991)
+1179;515;134;W;DEMO;FIFA: turniej próbny przed pierwszymi MŚ kobiet (1991)
 1180;516;137;W;OFFICIAL;
 1181;517;137;W;OFFICIAL;
 1182;518;134;W;OFFICIAL;
@@ -1264,22 +1264,22 @@
 1263;609;170;W;OFFICIAL;
 1264;610;170;W;OFFICIAL;
 1265;611;170;W;OFFICIAL;
-1266;612;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1267;613;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1268;614;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
+1266;612;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1267;613;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1268;614;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
 1269;615;170;W;OFFICIAL;
-1270;616;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1271;617;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1272;618;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
+1270;616;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1271;617;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1272;618;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
 1273;619;170;W;OFFICIAL;
-1274;620;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1275;621;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1276;622;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
+1274;620;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1275;621;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1276;622;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
 1277;623;170;W;OFFICIAL;
-1278;624;170;W;DEMO;Wg FIRA-AER bez tytułu mistrzyń Europy
-1279;625;170;W;DEMO;Wg Rugby Europe bez tytułu mistrzyń Europy
-1280;626;170;W;DEMO;Wg Rugby Europe bez tytułu mistrzyń Europy
-1281;627;170;W;DEMO;Wg Rugby Europe bez tytułu mistrzyń Europy
+1278;624;170;W;DEMO;FIRA-AER: bez tytułu mistrzyń Europy
+1279;625;170;W;DEMO;Rugby Europe: bez tytułu mistrzyń Europy
+1280;626;170;W;DEMO;Rugby Europe: bez tytułu mistrzyń Europy
+1281;627;170;W;DEMO;Rugby Europe: bez tytułu mistrzyń Europy
 1282;628;170;W;OFFICIAL;
 1283;629;170;W;OFFICIAL;
 1284;630;170;W;OFFICIAL;startowały tylko 3 drużyny
@@ -1293,8 +1293,8 @@
 1292;638;2;X;OFFICIAL;klasyfikacja wg en.wikipedia, stan na 2026-10-27
 1293;638;90;X;OFFICIAL;
 1294;638;91;X;OFFICIAL;
-1295;639;170;M;DEMO;Wg FIRA Trophée européen (fr.wikipedia liczy jako tytuł ME, de.wikipedia jako kwalifikacje do MŚ)
-1296;640;170;M;DEMO;Wg FIRA Trophée européen (fr.wikipedia liczy jako tytuł ME, de.wikipedia jako kwalifikacje do MŚ)
+1295;639;170;M;DEMO;FIRA: Trophée européen (fr.wikipedia liczy jako tytuł ME, de.wikipedia jako kwalifikacje do MŚ)
+1296;640;170;M;DEMO;FIRA: Trophée européen (fr.wikipedia liczy jako tytuł ME, de.wikipedia jako kwalifikacje do MŚ)
 1297;641;311;M;OFFICIAL;
 1298;642;311;M;OFFICIAL;
 1299;643;311;M;OFFICIAL;
@@ -1349,10 +1349,10 @@
 1348;692;311;M;OFFICIAL;
 1349;693;311;M;OFFICIAL;
 1350;694;311;M;OFFICIAL;
-1351;695;311;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR (przed EHT)
-1352;696;311;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR (przed EHT)
-1353;697;311;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR (przed EHT)
-1354;698;311;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR (przed EHT)
+1351;695;311;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR (przed EHT)
+1352;696;311;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR (przed EHT)
+1353;697;311;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR (przed EHT)
+1354;698;311;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR (przed EHT)
 1355;699;170;M;OFFICIAL;
 1356;700;170;M;OFFICIAL;
 1357;701;170;M;OFFICIAL;turniej niedokończony – Anglia i Szkocja odmówiły gry ze sobą (spór o sędziowanie z 1884), Walia i Irlandia nie zagrały (spory związków)
@@ -2437,7 +2437,7 @@
 2436;1448;133;M;OFFICIAL;
 2437;1449;133;M;OFFICIAL;
 2438;1450;133;W;OFFICIAL;
-2439;1451;133;M;DEMO;Wg UEFA turniej eksperymentalny (ME od 1999)
+2439;1451;133;M;DEMO;UEFA: turniej eksperymentalny (ME od 1999)
 2440;1452;133;M;OFFICIAL;
 2441;1453;133;M;OFFICIAL;
 2442;1454;133;M;OFFICIAL;
@@ -2572,7 +2572,7 @@
 2571;1584;136;M;OFFICIAL;
 2572;1585;136;M;OFFICIAL;
 2573;1586;136;M;OFFICIAL;
-2574;1587;136;W;DEMO;Wg AMF turniej pilotażowy (MŚ kobiet od 2008)
+2574;1587;136;W;DEMO;AMF: turniej pilotażowy (MŚ kobiet od 2008)
 2575;1588;136;W;OFFICIAL;
 2576;1589;136;W;OFFICIAL;
 2577;1590;136;W;OFFICIAL;
@@ -2611,7 +2611,7 @@
 2610;1616;90;W;OFFICIAL;
 2611;1616;137;W;OFFICIAL;
 2612;1616;139;W;OFFICIAL;Polska odpadła w kwalifikacji (Jugosławia – Polska 10–3, Zagrzeb, 8 VII 1934)
-2613;1617;293;M;DEMO;Wg organizatora turniej towarzyski 4 państw, przed założeniem IBF (1955)
+2613;1617;293;M;DEMO;Organizator: turniej towarzyski 4 państw, przed założeniem IBF (1955)
 2614;1618;293;M;OFFICIAL;startowały tylko 3 drużyny
 2615;1619;293;M;OFFICIAL;
 2616;1620;293;M;OFFICIAL;
@@ -2678,17 +2678,17 @@
 2677;1683;293;M;OFFICIAL;
 2678;1684;293;M;OFFICIAL;
 2679;1685;293;M;OFFICIAL;
-2680;1686;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2681;1687;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2682;1688;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2683;1689;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2684;1690;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2685;1691;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2686;1692;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2687;1693;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2688;1694;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2689;1695;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
-2690;1696;293;M;DEMO;Wg organizatora turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2680;1686;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2681;1687;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2682;1688;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2683;1689;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2684;1690;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2685;1691;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2686;1692;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2687;1693;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2688;1694;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2689;1695;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
+2690;1696;293;M;DEMO;Organizator: turniej towarzyski, po rozpadzie ZSRR, także drugie składy i drużyny regionów
 2691;1697;305;M;OFFICIAL;
 2692;1697;305;W;OFFICIAL;
 2693;1698;305;M;OFFICIAL;
@@ -3123,7 +3123,7 @@
 3122;2041;168;M;OFFICIAL;
 3123;2042;168;M;OFFICIAL;
 3124;2043;168;M;OFFICIAL;
-3125;2046;168;W;DEMO;Wg ERL turniej Euro B
+3125;2046;168;W;DEMO;ERL: turniej Euro B
 3126;2047;169;X;OFFICIAL;
 3127;2048;3;X;OFFICIAL;
 3128;2048;5;X;OFFICIAL;
@@ -3143,7 +3143,7 @@
 3142;2053;3;X;OFFICIAL;
 3143;2053;5;X;OFFICIAL;
 3144;2053;223;M;OFFICIAL;
-3145;2053;224;M;DEMO;Wg UIPMB sztafeta nieoficjalna
+3145;2053;224;M;DEMO;UIPMB: sztafeta nieoficjalna
 3146;2054;3;X;OFFICIAL;
 3147;2054;5;X;OFFICIAL;
 3148;2054;224;M;OFFICIAL;
@@ -3503,7 +3503,7 @@
 3502;2141;5;X;OFFICIAL;
 3503;2141;224;M;OFFICIAL;
 3504;2141;224;W;OFFICIAL;
-3505;2142;2;X;DEMO;Wg UIPMB nieoficjalne MŚ
+3505;2142;2;X;DEMO;UIPMB: nieoficjalne MŚ
 3506;2143;2;X;OFFICIAL;
 3507;2144;2;X;OFFICIAL;
 3508;2144;3;X;OFFICIAL;
@@ -3840,11 +3840,11 @@
 3839;2265;335;M;OFFICIAL;
 3840;2266;335;M;OFFICIAL;
 3841;2267;335;M;OFFICIAL;
-3842;2268;335;M;DEMO;Wg FIS anulowane w 1946
+3842;2268;335;M;DEMO;FIS: anulowane w 1946
 3843;2272;137;W;OFFICIAL;
 3844;2273;137;W;OFFICIAL;
 3845;2274;137;W;OFFICIAL;
-3846;2276;336;W;DEMO;Wg IRF oficjalnie, ale 6 z 8 drużyn to drużyny regionalne Kanady
+3846;2276;336;W;DEMO;IRF: oficjalnie, ale 6 z 8 drużyn to drużyny regionalne Kanady
 3847;2277;336;W;OFFICIAL;
 3848;2278;336;W;OFFICIAL;
 3849;2279;336;W;OFFICIAL;
@@ -3860,5 +3860,6 @@
 3859;2291;336;W;OFFICIAL;
 3860;2292;336;W;OFFICIAL;
 3861;2293;336;W;OFFICIAL;startowały tylko 2 drużyny
-3862;2294;336;W;DEMO;Wg IRF tylko President's Pool, bez turnieju o tytuł mistrzyń świata | startowały tylko 3 drużyny
+3862;2294;336;W;DEMO;IRF: tylko President's Pool (miejsca 3+), turniej o tytuł MŚ przełożony na 2025 | startowały tylko 3 drużyny
 3863;1248;141;W;OFFICIAL;
+3864;1657;293;M;DEMO;FIB: tylko Dywizja B (miejsca 9+), turniej o tytuł MŚ (Dywizja A) odwołany – COVID-19
