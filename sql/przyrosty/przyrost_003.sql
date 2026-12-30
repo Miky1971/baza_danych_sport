@@ -4,10 +4,10 @@
 --
 -- JAK (psql / PSQL Tool w pgAdminie, baza sports):
 --   1) PRÓBA – nic nie zapisuje (na końcu ROLLBACK); sprawdź, czy nie ma błędów i czy KONTROLA na końcu pokazuje same OK:
---        \i 'C:/Users/Marek/Documents/Firmatic/CSharp/baza_danych_sport/sql/przyrosty/przyrost_003.sql'
+--        \i 'C:/Users/Marek/Documents/Firmatic/multi/baza_danych_sport/sql/przyrosty/przyrost_003.sql'
 --   2) ZAPIS – to samo, ale na końcu liczniki IDENTITY (setval) i COMMIT:
 --        \set zapisz
---        \i 'C:/Users/Marek/Documents/Firmatic/CSharp/baza_danych_sport/sql/przyrosty/przyrost_003.sql'
+--        \i 'C:/Users/Marek/Documents/Firmatic/multi/baza_danych_sport/sql/przyrosty/przyrost_003.sql'
 --        \unset zapisz
 -- Wszystko w jednej transakcji: błąd w dowolnym kroku = nic nie zostaje zapisane.
 --

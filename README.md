@@ -51,7 +51,7 @@ Kolumny `id` służą tylko do połączeń i nie zmieniają się między wersjam
    ```
    \i 'ścieżka/do/repo/sql/schema_db_sports.sql'
    ```
-2. **Zmień ścieżki.** `sql/import.sql`, `import/pictograms.sql` i przyrosty zawierają ścieżkę autora `C:/Users/Marek/Documents/Firmatic/CSharp/baza_danych_sport/`. Zamień ją na ścieżkę swojej kopii repozytorium (znajdź i zamień w edytorze tekstu).
+2. **Zmień ścieżki.** `sql/import.sql`, `import/pictograms.sql` i przyrosty zawierają ścieżkę autora `C:/Users/Marek/Documents/Firmatic/multi/baza_danych_sport/`. Zamień ją na ścieżkę swojej kopii repozytorium (znajdź i zamień w edytorze tekstu).
 3. Uruchom import, połączony z bazą `sports`:
    ```
    \i 'ścieżka/do/repo/sql/import.sql'
